@@ -721,7 +721,11 @@
       "title": "Herbal Essences Argan Oil Morocco Repair Smooth Hair 95 ml | For smooth and shiny hair. Penetrates Deeply To Nourish, Strengthen And Repair. Lightweight and vegan formula.",
       "url": "https://www.amazon.fr/dp/B0GNZND3RF",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Herbal Essences",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.fr/dp/B0GNZND3RF",
+      "additional_brand_evidence_url": "https://herbalessencesarabia.com/en/our-products/argan-oil-collection/",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 90,

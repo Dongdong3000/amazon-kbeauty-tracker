@@ -659,7 +659,11 @@
       "title": "Thader Pharma Atopic Probiotic Body Wash with Prebiotics and Probiotics, Ideal for Atopic Skin, 750 ml",
       "url": "https://www.amazon.es/dp/B0GKG8FCQ5",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Thader Pharma",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.es/dp/B0GKG8FCQ5",
+      "additional_brand_evidence_url": "https://www.docmorris.fr/fr/thader-pharma-gel-corporel-probiotic-atopic-750-ml/p-793690",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 83,
