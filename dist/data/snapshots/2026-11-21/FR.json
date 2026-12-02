@@ -578,8 +578,8 @@
       "asin": "B0GVQ6NYR3",
       "title": "PDRN Collagen Guasha Neck Cream (90g/90g.)",
       "url": "https://www.amazon.fr/dp/B0GVQ6NYR3",
-      "canonical_brand": null,
-      "brand": "미분류 후보"
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
     },
     {
       "rank": 73,
@@ -594,8 +594,8 @@
       "asin": "B0G38FGSKL",
       "title": "PDRN Pink Caffeine Collagen Eye Patch (60 Patches)",
       "url": "https://www.amazon.fr/dp/B0G38FGSKL",
-      "canonical_brand": null,
-      "brand": "미분류 후보"
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
     },
     {
       "rank": 75,
@@ -924,6 +924,22 @@
       "asin": "B0DGTMR754",
       "title": "medicube PDRN Pink Collagen Salmon DNA Gel Mask x4 | Night Mask, Glass Skin Effect, Hydration, Elasticity, Firmness, Collagen, Korean Care, 28g x 4",
       "url": "https://www.amazon.fr/dp/B0DGTMR754",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 72,
+      "asin": "B0GVQ6NYR3",
+      "title": "PDRN Collagen Guasha Neck Cream (90g/90g.)",
+      "url": "https://www.amazon.fr/dp/B0GVQ6NYR3",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 74,
+      "asin": "B0G38FGSKL",
+      "title": "PDRN Pink Caffeine Collagen Eye Patch (60 Patches)",
+      "url": "https://www.amazon.fr/dp/B0G38FGSKL",
       "canonical_brand": "메디큐브",
       "brand": "메디큐브"
     }
