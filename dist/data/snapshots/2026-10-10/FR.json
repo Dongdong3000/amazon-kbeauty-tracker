@@ -59,7 +59,10 @@
       "title": "Essence I Love Extreme Volume Crazy Mascara | Extreme Volume, Curling, Lengthening, Long-lasting, Mascara",
       "url": "https://www.amazon.fr/dp/B00GSUCEJ6",
       "canonical_brand": null,
-      "brand": "Essence"
+      "brand": "Essence Cosmetics",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.fr/-/en/stores/essence/page/35AA190E-5005-4BB5-8145-5FB5F9B49274?lp_asin=B00GSUCEJ6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 8,
@@ -411,7 +414,10 @@
       "title": "Essence 8h MATTE comfort lipliner, long lasting, instant result, matte (0.2 g)",
       "url": "https://www.amazon.fr/dp/B09YRQ49PZ",
       "canonical_brand": null,
-      "brand": "Essence"
+      "brand": "Essence Cosmetics",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.fr/-/en/stores/essence/page/35AA190E-5005-4BB5-8145-5FB5F9B49274?lp_asin=B09YRQ49PZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 52,
@@ -715,7 +721,11 @@
       "title": "LOVEA - Multi-purpose Body Massage Oil - Monoï - Nourishes - All Skin Types - 97% Natural Origin - No Dyes - Vegan - Made in France - 50ml | Tous Types de Peaux, 97% d'ingrédients d'Origine Naturelle, Sans Colorant, Vegan, Fabriqué en France",
       "url": "https://www.amazon.fr/dp/B0BYF9L893",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Lovea",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.fr/dp/B0BYF9L893",
+      "additional_brand_evidence_url": "https://www.cosmetics-insiders.com/showroom/lovea/produits-services/huile-de-massage-corps-multi-usages-monoi-nourrit-tous-types-de-peaux-97-dorigine-naturelle-sans-colorant-vegan-fabrique-en-france-50-ml",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 90,

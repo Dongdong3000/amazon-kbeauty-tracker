@@ -499,7 +499,10 @@
       "title": "Ess. I Love Extreme Mascara Crazy Volume",
       "url": "https://www.amazon.it/dp/B00GSUCEJ6",
       "canonical_brand": null,
-      "brand": "Ess. I Love"
+      "brand": "Essence Cosmetics",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.fr/-/en/stores/essence/page/35AA190E-5005-4BB5-8145-5FB5F9B49274?lp_asin=B00GSUCEJ6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 63,
@@ -739,7 +742,10 @@
       "title": "Rowenta x Karl Lagerfeld Studio Dry, Hair Dryer, Black, CV581L | With Thermo Control Setting, 6 Speed and Temperature Combinations, 12 mm Concentrator, 2100W",
       "url": "https://www.amazon.it/dp/B09TW215N7",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Rowenta",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.it/-/en/stores/Rowenta/page/2FFCA3F5-1E5B-4BD9-BDC6-F0C2B3DB287C?lp_asin=B09TW215N7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 93,

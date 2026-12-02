@@ -371,7 +371,11 @@
       "title": "Boss Bottled Eau de Toilette für Männer",
       "url": "https://www.amazon.de/dp/B000RPLZAM",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "HUGO BOSS",
+      "brand_source": "archived_title_and_verified_store",
+      "brand_evidence_url": "https://www.amazon.de/dp/B000RPLZAM",
+      "additional_brand_evidence_url": "https://www.amazon.de/-/en/stores/LOVEYOURSHELF/page/AB4B0271-93A5-47E7-A0F4-7EB926AB0D43?lp_asin=B000RPHLQE&ref_=ast_bln",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 47,
@@ -427,7 +431,10 @@
       "title": "9 Sheets Halloween Fake Scar Tattoos Women Men Adults Fake Wound Blood Injury Cut Scratch Stitches Temporary Tattoos Stickers Vampire Face Halloween Zombie Make Up Kit Accessories",
       "url": "https://www.amazon.de/dp/B0FC5TQ7Y8",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "COKTAK",
+      "brand_source": "amazon_brand_field",
+      "brand_evidence_url": "https://www.amazon.co.uk/dp/B0FC5TQ7Y8?th=1",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 54,
@@ -619,7 +626,11 @@
       "title": "Sebamed Protective Lip Balm, Lip Balm with SPF 30, for Dry and Cracked Lips, Intensively Nourishes with Vegetable Oils, No Mineral Oils",
       "url": "https://www.amazon.de/dp/B0FX39F8HQ",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Sebamed",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.de/dp/B0FX39F8HQ",
+      "additional_brand_evidence_url": "https://geizblitz.de/deals/sebamed-schuetzende-lippenpflege-lippenpflegestift-mit-lichtschutzfaktor-30-fuer-trockene-und-rissige-lippen-spar-abo-fuer-1e-24/",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 78,
@@ -659,7 +670,10 @@
       "title": "DOONAILS® Press On Nails Ballerina Square Short Set of 30 | Soft Gel Salon Quality Pink, Adhesive Stickers Set, HEMA Free & Vegan, 15 Sizes 7-14mm",
       "url": "https://www.amazon.de/dp/B0FJHJ3LQC",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Doonails",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/Doonails/page/8B847C23-34C3-4D77-A3AB-D8D034418EE7?lp_asin=B0FJHJ3LQC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 83,

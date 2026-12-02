@@ -243,7 +243,10 @@
       "title": "Amika Perk Up Dry Shampoo",
       "url": "https://www.amazon.com/dp/B07H349CVV",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "amika",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.com/stores/amika/page/62B95917-A41F-4C15-8250-67F05E5ED06D?lp_asin=B07H349CVV&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 31,
@@ -339,7 +342,10 @@
       "title": "ChapStick Candy Cane Flavored Lip Balm Sticks, Holiday Gift Set, 4-Pack | 0.15 oz Each, Limited Edition Seasonal Stocking Stuffer, Peppermint Flavored, 24 Hour Moisture to Hydrate Dry, Chapped Lips",
       "url": "https://www.amazon.com/dp/B0GCQKBZMC",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "ChapStick",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.com/stores/ChapStick/page/2D3E2D32-F6F5-4D71-AB20-F481767ADA19?lp_asin=B0GCQKBZMC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 43,

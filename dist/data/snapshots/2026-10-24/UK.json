@@ -275,7 +275,10 @@
       "title": "Fake Blood 15ml Halloween SFX Pro Horror Make up for Vampire Zombie Theatre Special Effects Realistic Blood (1 x 15ml)",
       "url": "https://www.amazon.co.uk/dp/B0BSXW7GT9",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Spook Fest",
+      "brand_source": "amazon_brand_field",
+      "brand_evidence_url": "https://www.amazon.co.uk/dp/B0BSXW7GT9?th=1",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 35,
@@ -355,7 +358,10 @@
       "title": "GLOW RIOT Green Temporary Colour Hairspray, Wash Out, Made in the UK | Spray On Wash Out Formula, Made in the UK, Certified Cruelty Free, Skin, Hair, Clothing and Child Safe",
       "url": "https://www.amazon.co.uk/dp/B0GXT198GP",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "GLOW RIOT",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/GLOWRIOTTEMPORARYHAIRSPRAY/page/AE56DAE8-CF89-4F3B-A358-3D856DA0951E?lp_asin=B0GXQHSZSS&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 45,
@@ -531,7 +537,10 @@
       "title": "O'Keeffe's Working Hands Hand Cream, 80ml Tube | For Extremely Dry, Cracked Hands, Instantly Boosts Moisture Levels, Creates a Protective Layer, Prevents Moisture Loss",
       "url": "https://www.amazon.co.uk/dp/B011KMZ2WW",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "O'Keeffe's",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/OKeeffes/page/A5BCEF94-C9C6-4466-B6E1-5F63A2F57012?lp_asin=B011KMZ2WW&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 67,
@@ -555,7 +564,10 @@
       "title": "133ml Temporary Hair Colour Spray Washout - Made in UK (Black HairSpray, 1) | Spray on, washout formula, Made in the UK, Hair safe, Temporary colour",
       "url": "https://www.amazon.co.uk/dp/B0BTZCQRXD",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Party Buz WE VALUE YOUR TRUST",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/PartyBuz/page/3F942AD7-2D91-4AD2-BF7C-BC37C0FA65FE?lp_asin=B0BTZCQRXD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 70,
@@ -667,7 +679,10 @@
       "title": "Fake Blood by Moon Terror (10ml) Special FX Halloween Makeup Washable Fake Blood Realistic Halloween Makeup for Face & Body, Special Effects Stage & Costume Prop for Scary Looks",
       "url": "https://www.amazon.co.uk/dp/B015NF9YD0",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Moon Terror",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/MoonTerror/page/59C9EFF5-EC03-409F-A1DD-189D2A8660AA?lp_asin=B015NF9YD0&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 84,
@@ -731,7 +746,11 @@
       "title": "Imperial Leather Mandarin & Neroli Body Wash Shower Gel, Rich Creamy Lather & Long-lasting Luxury Fragrance, Vegan & Cruelty Free (6 x 235ml)",
       "url": "https://www.amazon.co.uk/dp/B0GGRS39D1",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Imperial Leather",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.co.uk/dp/B0GGRS39D1",
+      "additional_brand_evidence_url": "https://www.ubuy.qa/en/productuk/TMQCR0T14-mandarin-neroli-body",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 92,

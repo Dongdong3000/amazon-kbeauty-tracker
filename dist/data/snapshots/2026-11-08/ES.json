@@ -763,7 +763,10 @@
       "title": "iLamvie 2 Pieces Silk Hat, Sleeping Silk Cap for Curly Hair with Elastic Wide Band for Women and Girls, Satin for Sleeping Curly Hair (Pink+Black)",
       "url": "https://www.amazon.es/dp/B0F1FTS182",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "iLamvie",
+      "brand_source": "amazon_brand_field",
+      "brand_evidence_url": "https://www.amazon.es/dp/B0F1FTS182",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 96,
@@ -795,7 +798,10 @@
       "title": "Fanola Nutri Care Restructuring Mask, 1500 ml, 50.7 Ounce",
       "url": "https://www.amazon.es/dp/B00CGPMLDG",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "FANOLA",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.es/-/en/stores/FANOLA/page/15F83A2F-B0E8-4BC8-A629-E802DE3E9C16?lp_asin=B00CGPMLDG&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 100,

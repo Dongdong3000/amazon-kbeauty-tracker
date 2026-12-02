@@ -147,7 +147,10 @@
       "title": "Kérastase Genesis Serum ml | Anti-Chute Fortifiant für geschwächtes Haar",
       "url": "https://www.amazon.de/dp/B083JKPCFB",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Kérastase",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/K%C3%A9rastase/page/387CA990-E200-4D8C-A0BE-0CB02D32B54A?lp_asin=B083JKPCFB&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 19,
@@ -203,7 +206,11 @@
       "title": "Sebamed Protective Lip Balm, Lip Balm with SPF 30, for Dry and Cracked Lips, Intensively Nourishes with Vegetable Oils, No Mineral Oils",
       "url": "https://www.amazon.de/dp/B0FX39F8HQ",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Sebamed",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.de/dp/B0FX39F8HQ",
+      "additional_brand_evidence_url": "https://geizblitz.de/deals/sebamed-schuetzende-lippenpflege-lippenpflegestift-mit-lichtschutzfaktor-30-fuer-trockene-und-rissige-lippen-spar-abo-fuer-1e-24/",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 26,
@@ -227,7 +234,10 @@
       "title": "Lip Smacker - Coca-Cola Collection - Lip Balm for Children with Fanta Orange Flavour - Fanta Orange Flavour - Sweet Gift for Your Friends",
       "url": "https://www.amazon.de/dp/B0BSHFDZK2",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Lip Smacker",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/LipSmacker/page/38695F69-B4D8-4C68-BE0A-EC2C951EB894?lp_asin=B0BSHFDZK2&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 29,
@@ -307,7 +317,10 @@
       "title": "Yeaxy Energy Elixir Eye Pad Mask - Anti-Ageing Eye Pads with Vitamin C | Cooling eye mask against dark circles and swelling - with hyaluronic and grapefruit for radiant skin and intense moisture",
       "url": "https://www.amazon.de/dp/B0D9WDQ5SC",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "YEAUTY",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/Yeauty/page/5589CB69-976E-4004-9506-43B41D79E60A?lp_asin=B0D9WDQ5SC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 39,
@@ -379,7 +392,10 @@
       "title": "ILLUMINA COLOR Professionale 5- Castano Chiaro hair care products",
       "url": "https://www.amazon.de/dp/B0773R4X2R",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Wella Professionals",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/WellaProfessionals/page/DBA96E75-3874-4476-9985-11EDFD86EC8B?lp_asin=B0773R4X2R&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 48,
@@ -411,7 +427,10 @@
       "title": "Embryolisse Lait-crème Concentré 30 ml",
       "url": "https://www.amazon.de/dp/B004KELK4C",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Embryolisse",
+      "brand_source": "amazon_brand_field",
+      "brand_evidence_url": "https://www.amazon.de/dp/B004KELK4C?th=1",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 52,
@@ -443,7 +462,10 @@
       "title": "ess. The Holiday Tree Advent Calendar | acetonfrei, ohne Parabene",
       "url": "https://www.amazon.de/dp/B0H39657V5",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Essence Cosmetics",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/essence/page/97C33A52-E1F3-4BDB-B9C3-634895A49D1D?lp_asin=B0H39657V5&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 56,
@@ -723,7 +745,10 @@
       "title": "Pocvaim Bedazzler Kit, 45,000 Pieces, 3 mm Resin Rhinestones Set, 56 | Bedazzling Flat Back Rhinestones for Nail Design, Face DIY Crafts, Clothing, Textiles",
       "url": "https://www.amazon.de/dp/B0H71D12C6",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Pocvaim",
+      "brand_source": "amazon_brand_field",
+      "brand_evidence_url": "https://www.amazon.de/dp/B0H71D12C6?th=1",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 91,

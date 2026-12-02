@@ -795,7 +795,10 @@
       "title": "iLamvie 2 Pieces Silk Hat, Sleeping Silk Cap for Curly Hair with Elastic Wide Band for Women and Girls, Satin for Sleeping Curly Hair (Pink+Black)",
       "url": "https://www.amazon.es/dp/B0F1FTS182",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "iLamvie",
+      "brand_source": "amazon_brand_field",
+      "brand_evidence_url": "https://www.amazon.es/dp/B0F1FTS182",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 100,
@@ -803,7 +806,10 @@
       "title": "Neositrin Protect Spray Conditioner Protection and Lice Repellent 100ml | Anti lice hair protection for children from 1 year old",
       "url": "https://www.amazon.es/dp/B01ADEMJFQ",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Neositrín",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.es/-/en/stores/Neositrin/page/B361E219-B6EF-45D6-A23D-642BA2FAF11F?lp_asin=B01ADEMJFQ&ref_=ast_bln",
+      "k_beauty_status": "unverified"
     }
   ],
   "products": [

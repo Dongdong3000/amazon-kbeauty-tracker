@@ -483,7 +483,10 @@
       "title": "Acne Purifying Foam Gel Cleans 8oz 236 ml | Reduces blemishes and prevents the formation of blemishes. It is formulated with 2% salicylic acid.",
       "url": "https://www.amazon.es/dp/B0B7RQ46LD",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "CeraVe",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.es/-/en/stores/CeraVe/page/2E1C867A-3042-4AF8-950E-3B756277AE18?lp_asin=B0B7RQ46LD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 61,
@@ -491,7 +494,10 @@
       "title": "BOSS Bottled Eau de Toilette para hombre | Fragancia masculina con notas amaderadas y canela | larga duración",
       "url": "https://www.amazon.es/dp/B01F2LAUGU",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "HUGO BOSS",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.es/-/en/stores/HUGOBOSS-WritingGifts/page/55F44A36-7700-4EE8-AA57-5F47BF98B15D?lp_asin=B01F2LAUGU&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 62,
@@ -795,7 +801,10 @@
       "title": "Yves Rocher Cosmetic & Beauty Advent Calendar 24 Surprises | 2026 Edition - Facial, Body & Hair Care, Makeup & Perfumes - Gift for Women - Christmas",
       "url": "https://www.amazon.es/dp/B0GX2DMTH1",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Yves Rocher",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.de/-/en/stores/YvesRocher/page/307FDD3F-5A4A-45A9-A35F-94CAF83BB143?lp_asin=B0GX2DMTH1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 100,

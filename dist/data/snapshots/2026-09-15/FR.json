@@ -81,7 +81,10 @@
       "url": "https://www.amazon.fr/Essence-M%C3%A1scara-pesta%C3%B1as-Extreme-Crazy/dp/B00GSUCEJ6/ref=zg_bs_g_beauty_d_sccl_10/525-3065586-3265651?psc=1",
       "canonical_brand": null,
       "brand_name": "Essence Cosmetics",
-      "brand": "Essence"
+      "brand": "Essence Cosmetics",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.fr/-/en/stores/essence/page/35AA190E-5005-4BB5-8145-5FB5F9B49274?lp_asin=B00GSUCEJ6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 11,

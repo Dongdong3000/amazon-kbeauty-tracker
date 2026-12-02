@@ -267,7 +267,10 @@
       "title": "Jimmy Choo Flash Eau de Parfum",
       "url": "https://www.amazon.co.uk/dp/B00BJ0QHFW",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Jimmy Choo",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/JimmyChoo/page/B1CE09BC-CC03-446B-96B9-819B36B9F175?lp_asin=B00BJ0QHFW&ref_=ast_bln",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 34,
@@ -387,7 +390,10 @@
       "title": "Linkax Shower Steamers Aromatherapy 8 Pcs, Dad Christmas Gift for Him Men | Stocking Fillers Stuffers Presents for Men Teenage Boys Dad Husband Boyfriend, Stress Relief Small Relaxation Self Care Gifts",
       "url": "https://www.amazon.co.uk/dp/B0F5MNF8KS",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Linkax",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/Linkax/page/57E1702B-FE81-4B7C-8831-9924F7EC0B73?lp_asin=B0CQC9RZ51&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 49,
@@ -515,7 +521,10 @@
       "title": "Lil-Lets Baby Cotton Wool Oval Pads, Certified Organic, 100% Pure Cotton Wool, Soft and Absorbent, Gentle on Baby's Delicate Skin, Dermatologically Tested, Ideal for Newborns, Pack of 50 Oval Pads",
       "url": "https://www.amazon.co.uk/dp/B0CRL76CCK",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Lil-Lets",
+      "brand_source": "amazon_store_link",
+      "brand_evidence_url": "https://www.amazon.co.uk/stores/Lil-Lets/page/0363AD1B-9956-429C-9530-12371A6F1D95?lp_asin=B0CRL76CCK&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 65,
@@ -707,7 +716,11 @@
       "title": "Cerruti 1881 Femme Eau De Toilette Spray For Women",
       "url": "https://www.amazon.co.uk/dp/B000JCDV32",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Cerruti 1881",
+      "brand_source": "amazon_title_and_external_source",
+      "brand_evidence_url": "https://www.amazon.co.uk/dp/B000JCDV32",
+      "additional_brand_evidence_url": "https://www.parfum-kontor.de/damenparfum/cerruti-damenparfum-eau-de-toilette-blumenmuster",
+      "k_beauty_status": "unverified"
     },
     {
       "rank": 89,
