@@ -1,0 +1,971 @@
+{
+  "collected_at_utc": "2026-12-03T20:34:26.487Z",
+  "market_code": "DE",
+  "complete": true,
+  "checked_ranks": 100,
+  "all_products_complete": true,
+  "all_products": [
+    {
+      "rank": 1,
+      "asin": "B08P4YPB8Q",
+      "title": "Maybelline New York Black Mascara for Extremely Long Eyelashes, Lash Sensational Sky High Mascara, Very Black, 7.2 ml",
+      "url": "https://www.amazon.de/dp/B08P4YPB8Q",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 2,
+      "asin": "B0B2RM68G2",
+      "title": "Biodance Bio-Collagen Real Deep Mask Pack of 4 - Face Masks, Face Mask, Women, Face Mask, Face Mask, Pore Refining, Wrinkle Treatment",
+      "url": "https://www.amazon.de/dp/B0B2RM68G2",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 3,
+      "asin": "B0DK4Y2YP3",
+      "title": "celimax The Vita A Retinal Shot Tightening Booster | 0.1% retinal, 3% matryxyl, highly effective retinoid, anti-ageing, pore refinement, fine lines, skin tightening",
+      "url": "https://www.amazon.de/dp/B0DK4Y2YP3",
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스"
+    },
+    {
+      "rank": 4,
+      "asin": "B09V8JNGD4",
+      "title": "Mixa Cream for Dry, Rough & Uneven Skin, Urea Cica Repair + Jar, 400 ml | With 10% urea & amino acid, repairing body lotion, face cream and hand cream, highly compatible, for men and women",
+      "url": "https://www.amazon.de/dp/B09V8JNGD4",
+      "canonical_brand": null,
+      "brand": "Mixa"
+    },
+    {
+      "rank": 5,
+      "asin": "B000RPLZAM",
+      "title": "Boss Bottled Eau de Toilette für Männer",
+      "url": "https://www.amazon.de/dp/B000RPLZAM",
+      "canonical_brand": null,
+      "brand": "HUGO BOSS"
+    },
+    {
+      "rank": 6,
+      "asin": "B09V7Z4TJG",
+      "title": "medicube Zero Pore Pad 2.0 Peeling Toner Pads for Pore Care | Double-sided face pad with 4.5% AHA & 0.45% BHA, lactic acid, salicylic acid, exfoliating care, for all skin types, 70 pieces",
+      "url": "https://www.amazon.de/dp/B09V7Z4TJG",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 7,
+      "asin": "B01MDTVZTZ",
+      "title": "The Ordinary Niacinamide 10% + Zinc 1%, 30 ml",
+      "url": "https://www.amazon.de/dp/B01MDTVZTZ",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 8,
+      "asin": "B0BJFLVCZK",
+      "title": "La Roche-Posay Cicaplast Baume B5+ for Irritated Sensitive Skin, 100ml | For damaged, irritated skin, SOS care without fragrances. With dexpanthenol and madecassoside, no. 1 pharmacy*",
+      "url": "https://www.amazon.de/dp/B0BJFLVCZK",
+      "canonical_brand": null,
+      "brand": "La Roche-Posay"
+    },
+    {
+      "rank": 9,
+      "asin": "B0BFQ9RD5B",
+      "title": "d'alba Piedmont Italian White Truffle First Spray Serum (100 ml) | Moisturizing Facial Spray Radiant Skin Soothing Vegan Korean Skin Care",
+      "url": "https://www.amazon.de/dp/B0BFQ9RD5B",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    },
+    {
+      "rank": 10,
+      "asin": "B0DCZXV6HL",
+      "title": "Tangle Teezer Ultimate Detangler Hair Brush - Wet & Dry Hair - Detangling Brush for All Hair Types - Two-Stage Bristles Reduce Hair Breakage & Knots - Champagne Gold with Chrome Finish",
+      "url": "https://www.amazon.de/dp/B0DCZXV6HL",
+      "canonical_brand": null,
+      "brand": "Tangle Teezer"
+    },
+    {
+      "rank": 11,
+      "asin": "B07H3GLW6Q",
+      "title": "Wella Professionals KOLESTON PERFECT Pure Naturals - 6/0 Dark Blonde (60 ml | Permanent hair colour, professional colouring with up to 100% grey coverage and Me+ colour technology",
+      "url": "https://www.amazon.de/dp/B07H3GLW6Q",
+      "canonical_brand": null,
+      "brand": "Wella Professionals"
+    },
+    {
+      "rank": 12,
+      "asin": "B00017Y63O",
+      "title": "Biotherm Lait Corporel L'Original Moisturising Body Lotion with Life Plankton for Smooth Skin, Gentle Body Care with Delicate Fragrance, Body Lotion for Hydrated Skin | Mit Life Plankton, feuchtigkeitsspendende Bodylotion, 48h Feuchtigkeit & Zitrus-Duft, für trockene Haut",
+      "url": "https://www.amazon.de/dp/B00017Y63O",
+      "canonical_brand": null,
+      "brand": "Biotherm"
+    },
+    {
+      "rank": 13,
+      "asin": "B093VK76NH",
+      "title": "KIKO Milano 3D Hydra Lip Gloss - Shade 32 Pearly Natural Rose | Moisturising | 3D volume effect | non sticky | flocked applicator | long-lasting",
+      "url": "https://www.amazon.de/dp/B093VK76NH",
+      "canonical_brand": null,
+      "brand": "KIKO Milano"
+    },
+    {
+      "rank": 14,
+      "asin": "B09SZ5JX2Y",
+      "title": "d'alba Piedmont White Truffle Double Serum All-in-One Multi Balm | Vegan Skin Care, 3-in-1 Eye Care with White Truffle Against Wrinkles, Stick Eye Treatment Balm, Korean Skin Care",
+      "url": "https://www.amazon.de/dp/B09SZ5JX2Y",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    },
+    {
+      "rank": 15,
+      "asin": "B09JVNZVH3",
+      "title": "Beauty of Joseon Rice Probiotics Sunscreen, SPF 50+, Sunscreen with Rice Extracts",
+      "url": "https://www.amazon.de/dp/B09JVNZVH3",
+      "canonical_brand": "조선미녀",
+      "brand": "조선미녀"
+    },
+    {
+      "rank": 16,
+      "asin": "B0C466CNT2",
+      "title": "Lip Smacker, Coca Cola Tin Collection Lip Balm Set | 6 flavours of Coca-Cola, Fanta and Sprite in collector's box",
+      "url": "https://www.amazon.de/dp/B0C466CNT2",
+      "canonical_brand": null,
+      "brand": "Lip Smacker"
+    },
+    {
+      "rank": 17,
+      "asin": "B00CZCD63O",
+      "title": "REVLON PROFESSIONAL Equave Hydro Instant Detangling Conditioner, 200 ml, Detangling Leave in Spray Conditioner for Normal to Dry Hair, Hair Care with 2-Phase Formula & Heat Protection",
+      "url": "https://www.amazon.de/dp/B00CZCD63O",
+      "canonical_brand": null,
+      "brand": "Revlon"
+    },
+    {
+      "rank": 18,
+      "asin": "B08DJ18C85",
+      "title": "Remington D3198 Ionic Hair Dryer, 2200 W, Ion Care Ceramic Ring: Gentle Styling & Even Heat Distribution, 3 Heat Settings & 2 Separate Blower Settings + Cool Setting, 2 Attachments [Amazon Exclusive]",
+      "url": "https://www.amazon.de/dp/B08DJ18C85",
+      "canonical_brand": null,
+      "brand": "Remington"
+    },
+    {
+      "rank": 19,
+      "asin": "B0B7RQ46LD",
+      "title": "CeraVe Blemish Control Cleanser for Blemish-Prone Oily Skin, 236 ml | For blemish-prone skin. Frees pores with salicylic acid and clay. Dermatologically tested. No perfume.",
+      "url": "https://www.amazon.de/dp/B0B7RQ46LD",
+      "canonical_brand": null,
+      "brand": "CeraVe"
+    },
+    {
+      "rank": 20,
+      "asin": "B07FTXBNVL",
+      "title": "REAL TECHNIQUES Real Techniques Essentials Miracle Complexion Sponge | Brush set with make-up sponge for foundation, blush and eye shadow, suitable for all make-up formulas, cruelty free, vegan",
+      "url": "https://www.amazon.de/dp/B07FTXBNVL",
+      "canonical_brand": null,
+      "brand": "Real Techniques"
+    },
+    {
+      "rank": 21,
+      "asin": "B083JKPCFB",
+      "title": "Kérastase Genesis Serum ml | Anti-Chute Fortifiant für geschwächtes Haar",
+      "url": "https://www.amazon.de/dp/B083JKPCFB",
+      "canonical_brand": null,
+      "brand": "Kérastase"
+    },
+    {
+      "rank": 22,
+      "asin": "B07FFGQY8V",
+      "title": "Wella Professionals KOLESTON OPTIMAL Pure Naturals - 8/0 Light Blonde (60 | Colouration with up to 100% grey coverage and Me plus colour technology - permanent hair colour",
+      "url": "https://www.amazon.de/dp/B07FFGQY8V",
+      "canonical_brand": null,
+      "brand": "Wella Professionals"
+    },
+    {
+      "rank": 23,
+      "asin": "B0F2TQW9QD",
+      "title": "BIONOBLE Rosemary Oil Hair Organic - Hair Oil Growth, Scalp Oil | 100% natural, hexane-free, rosemary oil, rosemary oil for hair growth, scalp oil, made in Germany, glass bottle, pipette",
+      "url": "https://www.amazon.de/dp/B0F2TQW9QD",
+      "canonical_brand": null,
+      "brand": "BIONOBLE"
+    },
+    {
+      "rank": 24,
+      "asin": "B0GD6R7CFJ",
+      "title": "Biodance Collagen Peptide Eye Pads, Anti-Wrinkle Pads for Face and Laughter Wrinkles, Eye Mask for Fine Lines, Bags and Wrinkles, Korean Skin Care (Pack of 60)",
+      "url": "https://www.amazon.de/dp/B0GD6R7CFJ",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 25,
+      "asin": "B078VBX61T",
+      "title": "Jean & Len Rosemary & Ginger Paraben Free Hand Soap 250ml | Cleans stressed hands, for daily use, liquid soap in refillable pump dispenser, without silicone",
+      "url": "https://www.amazon.de/dp/B078VBX61T",
+      "canonical_brand": null,
+      "brand": "Jean & Len"
+    },
+    {
+      "rank": 26,
+      "asin": "B0HHN5815F",
+      "title": "Rituals Sakura Small Gift Set Cherry Blossom Bath and Body Care | Premium Luxury Set | Cherry Blossom & Rice Milk Fragrance | Travel Size Transformation Essentials",
+      "url": "https://www.amazon.de/dp/B0HHN5815F",
+      "canonical_brand": null,
+      "brand": "Rituals"
+    },
+    {
+      "rank": 27,
+      "asin": "B00M9B66BU",
+      "title": "UniqOne Hair Treatment Classic, 150 ml, Spray Treatment for More Volume, Smoothness & Easier Combing, Hair Care without Rinsing, Spray Helps Prevent Split Ends",
+      "url": "https://www.amazon.de/dp/B00M9B66BU",
+      "canonical_brand": null,
+      "brand": "REVLON PROFESSIONAL"
+    },
+    {
+      "rank": 28,
+      "asin": "B09QXNHHK5",
+      "title": "Ninabella Hair Brush without Pulling, Detangler Brush, Detangling Brush & Curling Brush for Fine and Long Hair, Hair Brush for Women, Men, Children, for Wet and Dry Hair, Black",
+      "url": "https://www.amazon.de/dp/B09QXNHHK5",
+      "canonical_brand": null,
+      "brand": "Ninabella"
+    },
+    {
+      "rank": 29,
+      "asin": "B003JSEGNC",
+      "title": "Effaclar Schäumendes Reinigungsgel für zu Akne neigende Haut | Reinigungsgel gegen Pickel & Mitesser. Reguliert Talg, mattiert & verfeinert das Hautbild. Sanft & beruhigend",
+      "url": "https://www.amazon.de/dp/B003JSEGNC",
+      "canonical_brand": null,
+      "brand": "La Roche-Posay"
+    },
+    {
+      "rank": 30,
+      "asin": "B0DWFLY18Y",
+      "title": "Anua PDRN Hyaluronic Acid 100 Moisturising Cream, 60 ml | Lightweight Moisturizing Face Cream with Salmon DNA for Glass Skin, Korean Skincare",
+      "url": "https://www.amazon.de/dp/B0DWFLY18Y",
+      "canonical_brand": "아누아",
+      "brand": "아누아"
+    },
+    {
+      "rank": 31,
+      "asin": "B0FVT77ZLL",
+      "title": "Anua PDRN Collagen Glow Facial Serum Spray, Feuchtigkeitsspendender Gesichtsspray, Mit Hyaluronsäure, Für Alle Hauttypen, Feuchtigkeit & aufpolsternde, Straffende Pflege, Korean Skincare, 100ml | Feuchtigkeitsspendender Gesichtsspray, mit Hyaluronsäure, für Alle Hauttypen, Feuchtigkeit & Aufpolsternde, Straffende Pflege",
+      "url": "https://www.amazon.de/dp/B0FVT77ZLL",
+      "canonical_brand": "아누아",
+      "brand": "아누아"
+    },
+    {
+      "rank": 32,
+      "asin": "B086GHJFJY",
+      "title": "Remington Proluxe Midnight AC9140B Hair Dryer | 150 km/h air flow for quick drying, OPTIheat technology, ion care - anti-frizz, durable AC motor",
+      "url": "https://www.amazon.de/dp/B086GHJFJY",
+      "canonical_brand": null,
+      "brand": "Remington"
+    },
+    {
+      "rank": 33,
+      "asin": "B0FKGJYFC8",
+      "title": "Dr.Althea 345 Relief Cream | Tägliche Feuchtigkeitscreme für das Gesicht zur Beruhigung, Regeneration und Behandlung von Hautunreinheiten mit PDRN und Niacinamid, 50ml (Ver.2 – 1er-Pack)",
+      "url": "https://www.amazon.de/dp/B0FKGJYFC8",
+      "canonical_brand": "닥터엘시아",
+      "brand": "닥터엘시아"
+    },
+    {
+      "rank": 34,
+      "asin": "B071914GGL",
+      "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Aufhellender und glättender täglicher Toner für einen gleichmäßigeren Hautton",
+      "url": "https://www.amazon.de/dp/B071914GGL",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 35,
+      "asin": "B07D395945",
+      "title": "Tangle Teezer Ultimate Detangler Haarbürste – Für Nasses & Trockenes Haar – Entwirrungsbürste für Alle Haartypen – Zweistufige Borsten Reduzieren Haarbruch & Entfernen Knoten – Millennial Rosa",
+      "url": "https://www.amazon.de/dp/B07D395945",
+      "canonical_brand": null,
+      "brand": "Tangle Teezer"
+    },
+    {
+      "rank": 36,
+      "asin": "B0DRCQ4PBG",
+      "title": "Wavytalk Thermal Round Brush, Blowout Boost, Sakura Pink | For blowouts, waves & bangs styling, ion technology lowers hair damage, 38 mm, 5 temperature levels, dual voltage",
+      "url": "https://www.amazon.de/dp/B0DRCQ4PBG",
+      "canonical_brand": null,
+      "brand": "Wavytalk"
+    },
+    {
+      "rank": 37,
+      "asin": "B01MYEZPC8",
+      "title": "The Ordinary Hyaluronic Acid 2% + B5-30ml",
+      "url": "https://www.amazon.de/dp/B01MYEZPC8",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 38,
+      "asin": "B0DBF65JYY",
+      "title": "medicube PDRN Pink Peptide Serum with Salmon DNA 30 ml | Glow Serum, Peptides, Niacinamide, Moisture, Firming Care, Even Complexion, Korean Skin Care",
+      "url": "https://www.amazon.de/dp/B0DBF65JYY",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 39,
+      "asin": "B0CN4YS3PT",
+      "title": "Kneipp Aroma Shower Gel with Natural Extracts of Cornflower, Mallow and Naturally Nourishing Oil, Delicate and Smooth Skin Feeling, 200 ml",
+      "url": "https://www.amazon.de/dp/B0CN4YS3PT",
+      "canonical_brand": null,
+      "brand": "Kneipp"
+    },
+    {
+      "rank": 40,
+      "asin": "B0BBXZ2LYF",
+      "title": "Neutrogena Instant Absorbing Hand Cream 75ml | Light and non-greasy moisturiser, hand cream with glycerine + vitamin E, for dry, cracked hands",
+      "url": "https://www.amazon.de/dp/B0BBXZ2LYF",
+      "canonical_brand": null,
+      "brand": "Neutrogena"
+    },
+    {
+      "rank": 41,
+      "asin": "B06Y1YBBMV",
+      "title": "Wella Professionals Fusion Intense Repair Shampoo (1L) | Deep cleansing shampoo, hair shampoo for better combability, hair care - for broken hair",
+      "url": "https://www.amazon.de/dp/B06Y1YBBMV",
+      "canonical_brand": null,
+      "brand": "Wella Professionals"
+    },
+    {
+      "rank": 42,
+      "asin": "B01LEJ5MSK",
+      "title": "Cosrx Advanced Snail 92 All-in-One Creme 100 g",
+      "url": "https://www.amazon.de/dp/B01LEJ5MSK",
+      "canonical_brand": "코스알엑스",
+      "brand": "코스알엑스"
+    },
+    {
+      "rank": 43,
+      "asin": "B0CX9CW6B1",
+      "title": "Kneipp Gift Set Bubble Bath Favourites – Gift Pack with 3 Popular Bath Additives from Kneipp – Contains 2 x Aroma Care Foam Bath & 1 x Cream Bath 100 ml Each",
+      "url": "https://www.amazon.de/dp/B0CX9CW6B1",
+      "canonical_brand": null,
+      "brand": "Kneipp"
+    },
+    {
+      "rank": 44,
+      "asin": "B0D9WDQ5SC",
+      "title": "Yeauty Energy Elixir Eye Pad Mask - Anti-Ageing Eye Pads with Vitamin C | Cooling eye mask against dark circles and swelling - with hyaluronic and grapefruit for radiant skin and intense moisture",
+      "url": "https://www.amazon.de/dp/B0D9WDQ5SC",
+      "canonical_brand": null,
+      "brand": "YEAUTY"
+    },
+    {
+      "rank": 45,
+      "asin": "B0DX122DHW",
+      "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 30 ml | Facial Serum for Blemished & Sensitive Skin, Hydrating Skin Care for Impurities, Hyaluronic Serum, Korean Skincare",
+      "url": "https://www.amazon.de/dp/B0DX122DHW",
+      "canonical_brand": "아누아",
+      "brand": "아누아"
+    },
+    {
+      "rank": 46,
+      "asin": "B01N5QC1CL",
+      "title": "M.Asam Magic Finish, 30 ml | 4-in-1 primer, make-up, powder & concealer, concealed, balances, beautifies and perfected, for light to medium skin",
+      "url": "https://www.amazon.de/dp/B01N5QC1CL",
+      "canonical_brand": null,
+      "brand": "M. Asam"
+    },
+    {
+      "rank": 47,
+      "asin": "B0D1G7XF9X",
+      "title": "medicube Zero Pore Blackhead Mud Mask for Pore Cleansing | AHA BHA PHA Clay Mask, Pore & Blackhead Care, Cooling Skin Feeling, 3 Minutes Quick drying, Korean skin care",
+      "url": "https://www.amazon.de/dp/B0D1G7XF9X",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 48,
+      "asin": "B07S9JFN7W",
+      "title": "KIKO Milano LIP Volume | Lip care, volume effect, natural colour, long-lasting",
+      "url": "https://www.amazon.de/dp/B07S9JFN7W",
+      "canonical_brand": null,
+      "brand": "KIKO Milano"
+    },
+    {
+      "rank": 49,
+      "asin": "B0B45LL4DD",
+      "title": "Beauty of Joseon Revive Eye Serum Ginseng + Retinal Daily Korean Skin Care for a Firmer Eye Area, Korean Eye Cream for Visible Signs of Ageing, 30 ml",
+      "url": "https://www.amazon.de/dp/B0B45LL4DD",
+      "canonical_brand": "조선미녀",
+      "brand": "조선미녀"
+    },
+    {
+      "rank": 50,
+      "asin": "B0G3XVV4SY",
+      "title": "L'OCCITANE - Handcreme - Leichte Textur und zarter Duft - Made in France",
+      "url": "https://www.amazon.de/dp/B0G3XVV4SY",
+      "canonical_brand": null,
+      "brand": "L'OCCITANE"
+    },
+    {
+      "rank": 51,
+      "asin": "B0DHKSF81K",
+      "title": "Celimax Pore+Dark Spot Brightening Cream, 35 ml | Niacinamide, Tranexamic Acid, TXA Cream, Pore Refining, Moisturising, Anti-pigment Spots for Face",
+      "url": "https://www.amazon.de/dp/B0DHKSF81K",
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스"
+    },
+    {
+      "rank": 52,
+      "asin": "B0HJRQXNH4",
+      "title": "RITUALS The Ritual of Ayurveda Small Indian Rose Gift Set | Luxury Gift Set, Bath and Personal Care, Ready to Give as a Gift, Self-Care",
+      "url": "https://www.amazon.de/dp/B0HJRQXNH4",
+      "canonical_brand": null,
+      "brand": "Rituals"
+    },
+    {
+      "rank": 53,
+      "asin": "B01D4M09VA",
+      "title": "L'Oréal Paris Root Concealer Spray for Smooth and Natural Transitions, Conceals Roots Until Washed Out, Magic Retouch, Dark Brown to Black Brown, 1x 75 ml",
+      "url": "https://www.amazon.de/dp/B01D4M09VA",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 54,
+      "asin": "B0FL19R14K",
+      "title": "MERODA Changing Foundation SPF 30 [Light to Medium Skin] - Foundation Colour Changing - Colour-Changing Foundation for Mature Skin - Make Up Skin Tone Matching - Foundation Face Make Up",
+      "url": "https://www.amazon.de/dp/B0FL19R14K",
+      "canonical_brand": null,
+      "brand": "MERODA"
+    },
+    {
+      "rank": 55,
+      "asin": "B0CS68SFRB",
+      "title": "Sensitive Hand Soap Refill Pack, 2 x 1000 ml, by Amazon",
+      "url": "https://www.amazon.de/dp/B0CS68SFRB",
+      "canonical_brand": null,
+      "brand": "Amazon PB"
+    },
+    {
+      "rank": 56,
+      "asin": "B001AO0WCG",
+      "title": "Moroccanoil-Behandlung Haar-Öl",
+      "url": "https://www.amazon.de/dp/B001AO0WCG",
+      "canonical_brand": null,
+      "brand": "Moroccanoil"
+    },
+    {
+      "rank": 57,
+      "asin": "B005MQNX2Y",
+      "title": "JOOP! HOMME Eau de Toilette",
+      "url": "https://www.amazon.de/dp/B005MQNX2Y",
+      "canonical_brand": null,
+      "brand": "JOOP!"
+    },
+    {
+      "rank": 58,
+      "asin": "B07C5XYT19",
+      "title": "CeraVe - Moisturising night cream for normal to dry skin",
+      "url": "https://www.amazon.de/dp/B07C5XYT19",
+      "canonical_brand": null,
+      "brand": "CeraVe"
+    },
+    {
+      "rank": 59,
+      "asin": "B0CCJ3SRB9",
+      "title": "COSRX 6 Peptide Collagen Serum with Copper Peptides, Anti-Ageing Toner | Toner Face for Skin Renewal & Firming, with Niacinamide & Hyaluronic Acid, Skin Care Booster, Korean Skincare 150 ml",
+      "url": "https://www.amazon.de/dp/B0CCJ3SRB9",
+      "canonical_brand": "코스알엑스",
+      "brand": "코스알엑스"
+    },
+    {
+      "rank": 60,
+      "asin": "B0FWK57DL4",
+      "title": "COSRX PDRN Exosome Overnight Wrapping Mask, Face Mask for Glass Skin | Collagen mask with salmon DNA PDRN and exosomes, refines the complexion, glow up must haves, Korean skincare, 50 ml",
+      "url": "https://www.amazon.de/dp/B0FWK57DL4",
+      "canonical_brand": "코스알엑스",
+      "brand": "코스알엑스"
+    },
+    {
+      "rank": 61,
+      "asin": "B0FPDB8ZGS",
+      "title": "by Amazon 200 x 100% Cotton Buds",
+      "url": "https://www.amazon.de/dp/B0FPDB8ZGS",
+      "canonical_brand": null,
+      "brand": "Amazon PB"
+    },
+    {
+      "rank": 62,
+      "asin": "B0FXLX85D7",
+      "title": "L'Oréal Paris Glass Skin Hydrogel Mask Box for Padded & Glowy Skin | K-Beauty Inspired, Hyaluronic Acid, Moisturising, Anti-Aging, Value Set, Revitalift Filler",
+      "url": "https://www.amazon.de/dp/B0FXLX85D7",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 63,
+      "asin": "B0DFY92NDB",
+      "title": "Centellian 24 Madeca Cream Time Reverse Teca Anti-Ageing Moisturiser | Korean Firming Facial Care with TECA and Centella for Elasticity, Deep Hydration and Skin Barrier Care 50ml",
+      "url": "https://www.amazon.de/dp/B0DFY92NDB",
+      "canonical_brand": "센텔리안24",
+      "brand": "센텔리안24"
+    },
+    {
+      "rank": 64,
+      "asin": "B09TRKPCT1",
+      "title": "Satin Naturel 4 Luxury Organic Bath Bombs Wellness Gift Set | Vegan premium bath bombs with organic shea butter - a pampering wellness gift.",
+      "url": "https://www.amazon.de/dp/B09TRKPCT1",
+      "canonical_brand": null,
+      "brand": "Satin Naturel"
+    },
+    {
+      "rank": 65,
+      "asin": "B0BQJBFZT2",
+      "title": "Old Spice Captain 3-in-1 Shower Gel & Shampoo for Men, 1L, Long-Lasting | Long-lasting freshness, fragrance in perfume quality, deep cleansing",
+      "url": "https://www.amazon.de/dp/B0BQJBFZT2",
+      "canonical_brand": null,
+      "brand": "Old Spice"
+    },
+    {
+      "rank": 66,
+      "asin": "B00PFCSXD4",
+      "title": "Maybelline Lash Sensational Lash Multiplying Mascara 9.5ml Intense Black | 2-in-1 eyelash defalter brush, sensational eyelash fan, volume without gluing, ophthalmologically tested",
+      "url": "https://www.amazon.de/dp/B00PFCSXD4",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 67,
+      "asin": "B000RPHLQE",
+      "title": "Hugo Boss Bottled Shower Gel for Men, 1 Pack, (1x 150 ml)",
+      "url": "https://www.amazon.de/dp/B000RPHLQE",
+      "canonical_brand": null,
+      "brand": "HUGO BOSS"
+    },
+    {
+      "rank": 68,
+      "asin": "B09RN8Q4CW",
+      "title": "Remington Professional Hair Straightener [Heat Protection Sensor to Reduce | For gentle styling, keratin ceramic coating with almond oil, 160-230 °C, digital display",
+      "url": "https://www.amazon.de/dp/B09RN8Q4CW",
+      "canonical_brand": null,
+      "brand": "Remington"
+    },
+    {
+      "rank": 69,
+      "asin": "B00CDO12Z8",
+      "title": "Maybelline New York Instant Anti-Age Effect Eraser Concealer Against Dark Circles & Wrinkles, with Goji Berry & Haloxyl, Micro Erase Applicator for Precise Covering, No. 01 Light, 6.8 ml",
+      "url": "https://www.amazon.de/dp/B00CDO12Z8",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 70,
+      "asin": "B0B18RNMDZ",
+      "title": "Wella Professionals Shinefinity Glaze Haarschonende Tönung – demi-permanent | pH-neutral & ohne Ammoniak - Für natürlichen Glanz bis zu 20 Haarwäschen – vegan",
+      "url": "https://www.amazon.de/dp/B0B18RNMDZ",
+      "canonical_brand": null,
+      "brand": "Wella Professionals"
+    },
+    {
+      "rank": 71,
+      "asin": "B0CJYCSGZP",
+      "title": "Garnier SkinActive Cloth Mask Set for All Skin Types, Pack of 7 | With hyaluronic acid, 7 effects for all skin types, nourishing, Hydra Bomb and Nutri Bomb, SkinActive",
+      "url": "https://www.amazon.de/dp/B0CJYCSGZP",
+      "canonical_brand": null,
+      "brand": "Garnier"
+    },
+    {
+      "rank": 72,
+      "asin": "B0G52CKKMT",
+      "title": "Maybelline New York Sky Tubes Mascara Mascara Black 7.2ml | Mask with tube effect, definition and extreme length, with sheath and castor oil, black",
+      "url": "https://www.amazon.de/dp/B0G52CKKMT",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 73,
+      "asin": "B0B2DD16TC",
+      "title": "Tangle Teezer Large Ultimate Detangler Hair Brush - Wet & Dry Hair - Detangling Brush for Thick, Curly & Long Hair - Two-Stage Bristles Reduce Hair Breakage & Knots - Pink Velvet",
+      "url": "https://www.amazon.de/dp/B0B2DD16TC",
+      "canonical_brand": null,
+      "brand": "Tangle Teezer"
+    },
+    {
+      "rank": 74,
+      "asin": "B00AI7COA4",
+      "title": "Rexona Maximum Protection Anti Perspirant Deodorant Cream Clean Scent 45 ml | Deodorant with 96 hour protection against sweat and body odour",
+      "url": "https://www.amazon.de/dp/B00AI7COA4",
+      "canonical_brand": null,
+      "brand": "Rexona"
+    },
+    {
+      "rank": 75,
+      "asin": "B0CCYPDLCQ",
+      "title": "ghd Gold Hair Straighteners: Hair Straightener & Multistyler | Essential Straightener, for Straightening, Curling & Waving, for All Hair Types, 26 mm Plates, More Shine",
+      "url": "https://www.amazon.de/dp/B0CCYPDLCQ",
+      "canonical_brand": null,
+      "brand": "ghd"
+    },
+    {
+      "rank": 76,
+      "asin": "B0FJLNLKSJ",
+      "title": "d'Alba White Truffle Intensive The Real Eye Patch (68 Patches) | Against bags and dark circles, anti-ageing, moisturising, brightening, Korean skin care",
+      "url": "https://www.amazon.de/dp/B0FJLNLKSJ",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    },
+    {
+      "rank": 77,
+      "asin": "B07PQSRXR6",
+      "title": "Paula's Choice 2% BHA Liquid Exfoliating Blackheads and Pores 118ml | Clinically proven face scrub with salicylic acid - for an even complexion and healthy glow - for oily skin",
+      "url": "https://www.amazon.de/dp/B07PQSRXR6",
+      "canonical_brand": null,
+      "brand": "Paula's Choice"
+    },
+    {
+      "rank": 78,
+      "asin": "B0CR88KDYQ",
+      "title": "ILLUMINA COLOR Professionale 5- Castano Chiaro hair care products",
+      "url": "https://www.amazon.de/dp/B0CR88KDYQ",
+      "canonical_brand": null,
+      "brand": "Wella Professionals"
+    },
+    {
+      "rank": 79,
+      "asin": "B07ZHKTQL3",
+      "title": "OLAPLEX °7 Bonding Hair Oil | High Shine, 450°F Heat Protectant",
+      "url": "https://www.amazon.de/dp/B07ZHKTQL3",
+      "canonical_brand": null,
+      "brand": "OLAPLEX"
+    },
+    {
+      "rank": 80,
+      "asin": "B0CZ63J96Q",
+      "title": "NYX Professional Makeup Buttermelt Blush, Blush, Creamy Texture with Shea Butter, Almond Butter & Mango Butter, Easy to Blend for a Fresh Look, Colour: 02 Butta Together",
+      "url": "https://www.amazon.de/dp/B0CZ63J96Q",
+      "canonical_brand": null,
+      "brand": "NYX Professional Makeup"
+    },
+    {
+      "rank": 81,
+      "asin": "B09BD7L35V",
+      "title": "Garnier Face Serum Vitamin C+ Glow Booster Serum Instant Glow 30 ml | With vitamin C, niacinamide and melasyl, reduces pigment spots, for all skin types, SkinActive Glow Booster",
+      "url": "https://www.amazon.de/dp/B09BD7L35V",
+      "canonical_brand": null,
+      "brand": "Garnier"
+    },
+    {
+      "rank": 82,
+      "asin": "B0FHQ1L3DS",
+      "title": "UNA GELLA Soft Gel Nail Glue 15 ml Extra Strong | Nail glue for artificial nails, UV/LED required, nail glue for nail tips and press on nails, long-lasting",
+      "url": "https://www.amazon.de/dp/B0FHQ1L3DS",
+      "canonical_brand": null,
+      "brand": "UNA GELLA"
+    },
+    {
+      "rank": 83,
+      "asin": "B01G3NW5UK",
+      "title": "Sagrotan No Touch Hand Soap Refill Aloe Vera 250 ml (Pack of 5)",
+      "url": "https://www.amazon.de/dp/B01G3NW5UK",
+      "canonical_brand": null,
+      "brand": "Sagrotan"
+    },
+    {
+      "rank": 84,
+      "asin": "B0CWV72MHN",
+      "title": "bedrop Propolis Nail Serum for Nail Problems - 10 ml | High-dose treatment of the skin and nail, nail care formula for nail fungus, quick and intense effect",
+      "url": "https://www.amazon.de/dp/B0CWV72MHN",
+      "canonical_brand": null,
+      "brand": "bedrop"
+    },
+    {
+      "rank": 85,
+      "asin": "B07CG2TD9F",
+      "title": "CeraVe Feuchtigkeitslotion für trockene Haut, Körper & Gesicht | Leichte Lotion mit Hyaluron und 3 Essenziellen Ceramiden, 48H Feuchtigkeit, ohne Duftstoffe",
+      "url": "https://www.amazon.de/dp/B07CG2TD9F",
+      "canonical_brand": null,
+      "brand": "CeraVe"
+    },
+    {
+      "rank": 86,
+      "asin": "B07BYPW7LZ",
+      "title": "Kanzy Jojoba Oil Cold Pressed 100% Pure Gold, 120 ml for Skin, Hair and Nails, Face Oil and Body Oil, Vegan & Hexane Free, Jojoba Oil, Anti-Wrinkle, Natural Intensive Moisturiser",
+      "url": "https://www.amazon.de/dp/B07BYPW7LZ",
+      "canonical_brand": null,
+      "brand": "Kanzy"
+    },
+    {
+      "rank": 87,
+      "asin": "B0HFRLKV6Q",
+      "title": "Kneipp Small Winter Magic Gift Set – 1 Piece",
+      "url": "https://www.amazon.de/dp/B0HFRLKV6Q",
+      "canonical_brand": null,
+      "brand": "Kneipp"
+    },
+    {
+      "rank": 88,
+      "asin": "B0HKST6MWL",
+      "title": "DOONAILS® Press On Nails Ballerina Square Extra Short Set of 30 | Soft Gel Salon Quality Pink, Adhesive Stickers Set, HEMA Free & Vegan, 15 Sizes 6-14mm",
+      "url": "https://www.amazon.de/dp/B0HKST6MWL",
+      "canonical_brand": null,
+      "brand": "Doonails"
+    },
+    {
+      "rank": 89,
+      "asin": "B0FLQ9F7H9",
+      "title": "Kneipp Bath Crystals Sweet Winter Time - Bath Additive Pistachio & Tonka - Bath Salt with Valuable Pistachio Seed Oil and High-Quality Tonka Bean Extract - Vegan - 60 g",
+      "url": "https://www.amazon.de/dp/B0FLQ9F7H9",
+      "canonical_brand": null,
+      "brand": "Kneipp"
+    },
+    {
+      "rank": 90,
+      "asin": "B0GTRFKFV5",
+      "title": "W7 Beauty Blast Makeup Advent Calendar 2026 with 24 Cosmetic Products | Beauty Advent Calendar for Women, 24 Doors with Make-up in Full and Travel Size, Cruelty Free",
+      "url": "https://www.amazon.de/dp/B0GTRFKFV5",
+      "canonical_brand": null,
+      "brand": "W7"
+    },
+    {
+      "rank": 91,
+      "asin": "B0BSHFDZK2",
+      "title": "Lip Smacker - Coca-Cola Collection - Lip Balm for Children with Fanta Orange Flavour - Fanta Orange Flavour - Sweet Gift for Your Friends",
+      "url": "https://www.amazon.de/dp/B0BSHFDZK2",
+      "canonical_brand": null,
+      "brand": "Lip Smacker"
+    },
+    {
+      "rank": 92,
+      "asin": "B0BPSWK6Y5",
+      "title": "Mixa Cream Against Ezema for Sensitive Skin, Panthenol Comfort, 400 ml | Provides intensive moisture, supports the skin barrier, formula with panthenol, glycerine and omega 6 and 9",
+      "url": "https://www.amazon.de/dp/B0BPSWK6Y5",
+      "canonical_brand": null,
+      "brand": "Mixa"
+    },
+    {
+      "rank": 93,
+      "asin": "B0C6XJMSGP",
+      "title": "Botanic Hearth Rosemary Oil for Hair with Biotin, Jojoba Oil, and Castor Oil 198 ml | Leichte Formel spendet Feuchtigkeit, verbessert die Kämmbarkeit und verleiht natürlichen Glanz, ohne zu fetten",
+      "url": "https://www.amazon.de/dp/B0C6XJMSGP",
+      "canonical_brand": null,
+      "brand": "Botanic Hearth"
+    },
+    {
+      "rank": 94,
+      "asin": "B07MSG1HPK",
+      "title": "La Roche-Posay Cicaplast Lips 7.5ml | For brittle lips and corners of the mouth - soothes immediately. With panthenol and shea butter, dermatologically tested",
+      "url": "https://www.amazon.de/dp/B07MSG1HPK",
+      "canonical_brand": null,
+      "brand": "La Roche-Posay"
+    },
+    {
+      "rank": 95,
+      "asin": "B0G1YQ59D5",
+      "title": "UNA GELLA Nail Glue Remover for Press On Nails 30 ml | Nail glue remover with lever, acetone-free, soak-off for nail tip glue, DIY at home (not for UV gel nail polish)",
+      "url": "https://www.amazon.de/dp/B0G1YQ59D5",
+      "canonical_brand": null,
+      "brand": "UNA GELLA"
+    },
+    {
+      "rank": 96,
+      "asin": "B0CB121J49",
+      "title": "Wella Professionals Welloxon Perfect Developer 6% (1L) | Hydrogen Peroxide for Hair Colour & Tint - Oxidant for Koleston, Illumina & Magma",
+      "url": "https://www.amazon.de/dp/B0CB121J49",
+      "canonical_brand": null,
+      "brand": "Wella Professionals"
+    },
+    {
+      "rank": 97,
+      "asin": "B08GBLSDCZ",
+      "title": "Nivea Creme Eau de Toilette, Perfume with the Iconic Fragrance of Nivea Cream, Fresh and Gentle Unisex Fragrance in Iconic Perfume Bottle (30 ml)",
+      "url": "https://www.amazon.de/dp/B08GBLSDCZ",
+      "canonical_brand": null,
+      "brand": "NIVEA"
+    },
+    {
+      "rank": 98,
+      "asin": "B0FH3SR2RG",
+      "title": "by Amazon Double Texture 100% Cotton Pads, 120 Pads",
+      "url": "https://www.amazon.de/dp/B0FH3SR2RG",
+      "canonical_brand": null,
+      "brand": "Amazon PB"
+    },
+    {
+      "rank": 99,
+      "asin": "B0GWN2TBJN",
+      "title": "RITUALS Jing Lotus Flower Shower Foam Value Pack 3 x 200ml | Rich Shower Foam Luxury Cleansing Signature Fragrance Value Pack",
+      "url": "https://www.amazon.de/dp/B0GWN2TBJN",
+      "canonical_brand": null,
+      "brand": "Rituals"
+    },
+    {
+      "rank": 100,
+      "asin": "B0D2KNGFZP",
+      "title": "BLOOMORA Mixed Eye Pads (30 Pairs) - Eye Pads with Niacinamide & Hyaluronic - Eye Pads Against Dark Circles - Remove Dark Circles - Eye Patches",
+      "url": "https://www.amazon.de/dp/B0D2KNGFZP",
+      "canonical_brand": null,
+      "brand": "BLOOMORA"
+    }
+  ],
+  "products": [
+    {
+      "rank": 2,
+      "asin": "B0B2RM68G2",
+      "title": "Biodance Bio-Collagen Real Deep Mask Pack of 4 - Face Masks, Face Mask, Women, Face Mask, Face Mask, Pore Refining, Wrinkle Treatment",
+      "url": "https://www.amazon.de/dp/B0B2RM68G2",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 3,
+      "asin": "B0DK4Y2YP3",
+      "title": "celimax The Vita A Retinal Shot Tightening Booster | 0.1% retinal, 3% matryxyl, highly effective retinoid, anti-ageing, pore refinement, fine lines, skin tightening",
+      "url": "https://www.amazon.de/dp/B0DK4Y2YP3",
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스"
+    },
+    {
+      "rank": 6,
+      "asin": "B09V7Z4TJG",
+      "title": "medicube Zero Pore Pad 2.0 Peeling Toner Pads for Pore Care | Double-sided face pad with 4.5% AHA & 0.45% BHA, lactic acid, salicylic acid, exfoliating care, for all skin types, 70 pieces",
+      "url": "https://www.amazon.de/dp/B09V7Z4TJG",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 9,
+      "asin": "B0BFQ9RD5B",
+      "title": "d'alba Piedmont Italian White Truffle First Spray Serum (100 ml) | Moisturizing Facial Spray Radiant Skin Soothing Vegan Korean Skin Care",
+      "url": "https://www.amazon.de/dp/B0BFQ9RD5B",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    },
+    {
+      "rank": 14,
+      "asin": "B09SZ5JX2Y",
+      "title": "d'alba Piedmont White Truffle Double Serum All-in-One Multi Balm | Vegan Skin Care, 3-in-1 Eye Care with White Truffle Against Wrinkles, Stick Eye Treatment Balm, Korean Skin Care",
+      "url": "https://www.amazon.de/dp/B09SZ5JX2Y",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    },
+    {
+      "rank": 15,
+      "asin": "B09JVNZVH3",
+      "title": "Beauty of Joseon Rice Probiotics Sunscreen, SPF 50+, Sunscreen with Rice Extracts",
+      "url": "https://www.amazon.de/dp/B09JVNZVH3",
+      "canonical_brand": "조선미녀",
+      "brand": "조선미녀"
+    },
+    {
+      "rank": 24,
+      "asin": "B0GD6R7CFJ",
+      "title": "Biodance Collagen Peptide Eye Pads, Anti-Wrinkle Pads for Face and Laughter Wrinkles, Eye Mask for Fine Lines, Bags and Wrinkles, Korean Skin Care (Pack of 60)",
+      "url": "https://www.amazon.de/dp/B0GD6R7CFJ",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 30,
+      "asin": "B0DWFLY18Y",
+      "title": "Anua PDRN Hyaluronic Acid 100 Moisturising Cream, 60 ml | Lightweight Moisturizing Face Cream with Salmon DNA for Glass Skin, Korean Skincare",
+      "url": "https://www.amazon.de/dp/B0DWFLY18Y",
+      "canonical_brand": "아누아",
+      "brand": "아누아"
+    },
+    {
+      "rank": 31,
+      "asin": "B0FVT77ZLL",
+      "title": "Anua PDRN Collagen Glow Facial Serum Spray, Feuchtigkeitsspendender Gesichtsspray, Mit Hyaluronsäure, Für Alle Hauttypen, Feuchtigkeit & aufpolsternde, Straffende Pflege, Korean Skincare, 100ml | Feuchtigkeitsspendender Gesichtsspray, mit Hyaluronsäure, für Alle Hauttypen, Feuchtigkeit & Aufpolsternde, Straffende Pflege",
+      "url": "https://www.amazon.de/dp/B0FVT77ZLL",
+      "canonical_brand": "아누아",
+      "brand": "아누아"
+    },
+    {
+      "rank": 33,
+      "asin": "B0FKGJYFC8",
+      "title": "Dr.Althea 345 Relief Cream | Tägliche Feuchtigkeitscreme für das Gesicht zur Beruhigung, Regeneration und Behandlung von Hautunreinheiten mit PDRN und Niacinamid, 50ml (Ver.2 – 1er-Pack)",
+      "url": "https://www.amazon.de/dp/B0FKGJYFC8",
+      "canonical_brand": "닥터엘시아",
+      "brand": "닥터엘시아"
+    },
+    {
+      "rank": 38,
+      "asin": "B0DBF65JYY",
+      "title": "medicube PDRN Pink Peptide Serum with Salmon DNA 30 ml | Glow Serum, Peptides, Niacinamide, Moisture, Firming Care, Even Complexion, Korean Skin Care",
+      "url": "https://www.amazon.de/dp/B0DBF65JYY",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 42,
+      "asin": "B01LEJ5MSK",
+      "title": "Cosrx Advanced Snail 92 All-in-One Creme 100 g",
+      "url": "https://www.amazon.de/dp/B01LEJ5MSK",
+      "canonical_brand": "코스알엑스",
+      "brand": "코스알엑스"
+    },
+    {
+      "rank": 45,
+      "asin": "B0DX122DHW",
+      "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 30 ml | Facial Serum for Blemished & Sensitive Skin, Hydrating Skin Care for Impurities, Hyaluronic Serum, Korean Skincare",
+      "url": "https://www.amazon.de/dp/B0DX122DHW",
+      "canonical_brand": "아누아",
+      "brand": "아누아"
+    },
+    {
+      "rank": 47,
+      "asin": "B0D1G7XF9X",
+      "title": "medicube Zero Pore Blackhead Mud Mask for Pore Cleansing | AHA BHA PHA Clay Mask, Pore & Blackhead Care, Cooling Skin Feeling, 3 Minutes Quick drying, Korean skin care",
+      "url": "https://www.amazon.de/dp/B0D1G7XF9X",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 49,
+      "asin": "B0B45LL4DD",
+      "title": "Beauty of Joseon Revive Eye Serum Ginseng + Retinal Daily Korean Skin Care for a Firmer Eye Area, Korean Eye Cream for Visible Signs of Ageing, 30 ml",
+      "url": "https://www.amazon.de/dp/B0B45LL4DD",
+      "canonical_brand": "조선미녀",
+      "brand": "조선미녀"
+    },
+    {
+      "rank": 51,
+      "asin": "B0DHKSF81K",
+      "title": "Celimax Pore+Dark Spot Brightening Cream, 35 ml | Niacinamide, Tranexamic Acid, TXA Cream, Pore Refining, Moisturising, Anti-pigment Spots for Face",
+      "url": "https://www.amazon.de/dp/B0DHKSF81K",
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스"
+    },
+    {
+      "rank": 59,
+      "asin": "B0CCJ3SRB9",
+      "title": "COSRX 6 Peptide Collagen Serum with Copper Peptides, Anti-Ageing Toner | Toner Face for Skin Renewal & Firming, with Niacinamide & Hyaluronic Acid, Skin Care Booster, Korean Skincare 150 ml",
+      "url": "https://www.amazon.de/dp/B0CCJ3SRB9",
+      "canonical_brand": "코스알엑스",
+      "brand": "코스알엑스"
+    },
+    {
+      "rank": 60,
+      "asin": "B0FWK57DL4",
+      "title": "COSRX PDRN Exosome Overnight Wrapping Mask, Face Mask for Glass Skin | Collagen mask with salmon DNA PDRN and exosomes, refines the complexion, glow up must haves, Korean skincare, 50 ml",
+      "url": "https://www.amazon.de/dp/B0FWK57DL4",
+      "canonical_brand": "코스알엑스",
+      "brand": "코스알엑스"
+    },
+    {
+      "rank": 63,
+      "asin": "B0DFY92NDB",
+      "title": "Centellian 24 Madeca Cream Time Reverse Teca Anti-Ageing Moisturiser | Korean Firming Facial Care with TECA and Centella for Elasticity, Deep Hydration and Skin Barrier Care 50ml",
+      "url": "https://www.amazon.de/dp/B0DFY92NDB",
+      "canonical_brand": "센텔리안24",
+      "brand": "센텔리안24"
+    },
+    {
+      "rank": 76,
+      "asin": "B0FJLNLKSJ",
+      "title": "d'Alba White Truffle Intensive The Real Eye Patch (68 Patches) | Against bags and dark circles, anti-ageing, moisturising, brightening, Korean skin care",
+      "url": "https://www.amazon.de/dp/B0FJLNLKSJ",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    }
+  ]
+}
