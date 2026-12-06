@@ -1,0 +1,1603 @@
+{
+  "collected_at_utc": "2026-12-05T14:30:16Z",
+  "market_code": "ES",
+  "complete": false,
+  "checked_ranks": 100,
+  "all_products_complete": false,
+  "source": "phone_capture_ocr",
+  "all_products": [
+    {
+      "rank": 1,
+      "asin": null,
+      "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Sérum con Péptidas y Niacinamida para Hidratacion y una Piel de...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 2,
+      "asin": null,
+      "title": "d’alba Piedmont Trufa Blanca Italiana First Spray Serum (100ml) | Cuidado de la piel vegano, Bruma facial hidratante, Spray...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BFQ9RD5B",
+          "match": "title_prefix",
+          "canonical_brand": "달바",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "asin": "B0DGPSZVW3",
+      "title": "medicube Collagen Jelly Cream | Crema Facial con Colageno Hidrolizado, Hidratacion y Glow 24 Horas, Piel Mas Rellena y Firme, 50 ml",
+      "url": "https://www.amazon.es/dp/B0DGPSZVW3",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-10-08/ES.json",
+      "historical_candidates": [
+        {
+          "asin": "B0DGPSZVW3",
+          "match": "full_title",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "asin": null,
+      "title": "Maybelline New York Lash Sensational Sky High Volumen y Longitud, Negro | Cepillo Flexible, Longitud sin Limites, Volumen...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B08P4YPB8Q",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "asin": null,
+      "title": "Erborian - CC Creme con Centella Asiatica - Crema Facial Iluminadora de Alta Definicion y Maquillaje - Proteccidn Solar SPF 30 - ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 6,
+      "asin": null,
+      "title": "medicube Capsule Cream with Salmon DNA PORN Pink Collagen | Crema Hidratante Ligera con PDRN y Niacinamida, Mejora el Tana y la ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 7,
+      "asin": null,
+      "title": "medicube NAD EGF Firming Serum for Face & Neck | Serum Antiedad con Peptidos y Colageno, Reduce Signos de la Edad y Mejora...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GCC2JV65",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "asin": null,
+      "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Retinoide de Alta Potencia, Anti-Edad,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DK4Y2YP3",
+          "match": "title_prefix",
+          "canonical_brand": "셀리맥스",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "asin": null,
+      "title": "BIODANCE Bio-Collagen Real Deep Mask - Mascarilla Nocturna Hidratante, Minimiza Poros y Mejora la Elasticidad - Mascarilla Fact...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 10,
+      "asin": null,
+      "title": "d’alba Piedmont Trufa Blanca Double Serum All-in-one Multi Balm | Cuidado de la piel vegano, Tratamiento 3 en 1, Balsamo para...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09SZ5JX2Y",
+          "match": "title_prefix",
+          "canonical_brand": "달바",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "asin": null,
+      "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick | PDRN yColageno, Balsamo Multiusos en Barra para Rostro, Ojos y Cuello...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GHMZXX8Y",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "asin": null,
+      "title": "medicube Toner Pads Zero Pore Pad 2 0 | Discos Tdnicos de Doble Textura para Exfoliaci6n y Poros con AHA y BHA, Todo Tip .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 13,
+      "asin": null,
+      "title": "REVLON PROFESSIONAL UniqOne All in One Protector Térmico Pelo, Hidratacian Profunda Cabello, Tratamiento en Spray sin Aclarado,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 14,
+      "asin": null,
+      "title": "La Roche-Pasay, Cicaplast Baume B5+, Balsamo Calmante Reparador, 40 ml | Balsamo ultrarreparador, pieles irritadas o fragilizadas...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 15,
+      "asin": null,
+      "title": "medicube Eye Serum with Salmon DNA PDRN & Pink Peptides | Retinol al 99% para Lineas Finas, PORN y Niacinamida para el Tono de la...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 16,
+      "asin": null,
+      "title": "Maybelline New York Instant Anti-Age Corrector de Ojeras, 02 Nude | Corrector Multiusos, Cobertura Modulable, Enriquecida...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00NPXEEC4",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-09-30/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "asin": null,
+      "title": "Dr. Althea 345 Relief Cream | Crema hidratante calmante con PDRN y niacinamida | Cuidado facial vegano coreano para todo tipo de piel...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07PK2P2XB",
+          "match": "title_prefix",
+          "canonical_brand": "닥터엘시아",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "asin": null,
+      "title": "CeraVe, Cerave Locidn Hidratante de Rastro, Crema hidratante noche, 52 ml | Hidrata y ayuda a restaurar la barrera protectora del...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 19,
+      "asin": null,
+      "title": "medicube Jelly Gel Mask with Salmon DNA PORN Pink Collagen | medicube Jelly Gel Mask with Salmon ONA PDRN Pink Collagen",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 20,
+      "asin": null,
+      "title": "CeraVe, Limpiador Control Imperfecciones, Con un 2% acido salicilico 236 ml | Reduce las imperfecciones y previene la formacion de...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 21,
+      "asin": null,
+      "title": "Neutrogena Hydro Boost Gel de Agua Crema Hidratante Facial ligera, 50 ml | Con Acido Hialurdnico y Aminoacidos, 72h de...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 22,
+      "asin": null,
+      "title": "Cecotec Cepilla moldeador de pelo con aire AirGlisse 141n] Champagne Ice | Tecnologia coanda, Todo tipo de peinadas con aire, 14...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 23,
+      "asin": null,
+      "title": "UOréal Paris Revitalift Filler Serum Facial Acido Hialuronico y PORN, 30ml | Acido Hialuronico y PDRN, Rellena Arrugas Profundas en 1H,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 24,
+      "asin": null,
+      "title": "BIODANCE Parches de Ojas con Péptidas de Colageno, Antiarrugas para Lineas de Expresion y Bolsas, Contorno de Ojos, Cuidad...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 25,
+      "asin": null,
+      "title": "Philips OneBlade 360 Auténtico Barbero, afeitadora y recortadora eléctrica facial y corporal, 3x $60 cuchillas, 3x peine para bar...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 26,
+      "asin": null,
+      "title": "medicube Eye Patch PORN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Patches fo...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 27,
+      "asin": null,
+      "title": "Cecotec Cortapelos Bamba PrecisionCare Wet&Dry. Cuchillas Acero Inoxidable con Revestimienta de Titanio, Bateria de litia,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 28,
+      "asin": null,
+      "title": "medicube Zero Pore Blackhead Mud Facial Mask | Mascarilla de Barro Coreana Refrescante, Reafirma los Poros, Formula...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0D1G7XF9X",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "asin": null,
+      "title": "d‘alba Locion Solar Tonificante Waterfull SPF50+PA++++ de Trufa Blanca italiana, Crema Solar Tefiida con Filtros UV YVeganos, Locion. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 30,
+      "asin": null,
+      "title": "U’Gréal Paris Revitalift Filler Crema Hidratante Dia N21 con SPF 50, 50ml | Acido Hialurdnico, Crema Hidratante con Proteccion Solar Facial. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 31,
+      "asin": null,
+      "title": "Kerastase, Genesis, Serum Anti-caida, Fortificante, Activador y Fortalecedor Diario, Para Pelo Débil o Fragil, Serum Anti-Chute...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B083JKPCFB",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "asin": null,
+      "title": "Neutrogena Hydro Boost Limpiador Facial Gel de Agua, 200 ml | Con Acide Hialurénico y Glicerina, Hidratante, No Comedogénico,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 33,
+      "asin": null,
+      "title": "COréal Paris Elvive Growth Booster Serum Tratamiento Anticaida, 100ml | Formulado con Aminexil-R™, Estimula el Crecimienta del Pel. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 34,
+      "asin": null,
+      "title": "L'Oréal Paris Infaillible Spray Fijador de Maquillaye hasta 36 Horas, 75ml | Fijacion hasta 36 horas, ayuda a mantener el..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 35,
+      "asin": null,
+      "title": "Eucerin Aquaphor Pomada Reparadora 45 ml - Crema Corporal Hidratante para Piel Seca y Agrietada - Pomada Cicatrizante can Panten ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 36,
+      "asin": "B08R9NZ65K",
+      "title": "Axe Dark Temptation Desodorante - 150 ml - Pack de 6, El embalaje puede variar",
+      "url": "https://www.amazon.es/dp/B08R9NZ65K",
+      "canonical_brand": null,
+      "brand": "Axe",
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-10-08/ES.json",
+      "historical_candidates": [
+        {
+          "asin": "B08R9NZ65K",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "asin": null,
+      "title": "Alpecin Caffeine Shampoo C1 2x 375ml | Champu anticaida hombre y con cafeina | Tratamiento para la caida del cabello | Alpeci...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B087R9HVRR",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "asin": null,
+      "title": "U'Oréal Paris Elvive Aceite Extraordinario Serum Nutritivo Multiuses, 100ml | Serum Enriquecido Con Aceites de Camellia y Marul...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 39,
+      "asin": null,
+      "title": "L'Oreal Paris Revitalift Laser Crema SPF25 N21 AntiEdad y AntiManchas, 50ml | Pro Retinol, Acido Hialurénico y Vitamina Cg, Ayuda a...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 40,
+      "asin": null,
+      "title": "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Hidrata y Reafirma, Ayuda a Mejorar la Firmeza y Luminosidad d...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BRMYHMS5",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "asin": null,
+      "title": "celimax Pore+Dark Spot Brightening Cream | Niacinamida, Acido Tranexamico, Crema TXA, Minimizador de Poros, Hidratante, Eliminado ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 42,
+      "asin": null,
+      "title": "Iroha Nature - Parches para Granos con Acido Salicilico, Arbol de Té y Centella Asiatica, reduce los granos en 8h Parches para acneé {. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 43,
+      "asin": null,
+      "title": "Beter - Cepillo de pelo esqueleto antitiranes Natural Fiber hecho a base de fibras de trigo, Cepillo Desenredante Antienredos y Antirotu...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 44,
+      "asin": null,
+      "title": "Cecotec Secador de Pelo I6nico Bamba loniCare 5200 Aura Black. 2300W, Concentrador y Oifusor, Cabello Sin...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 45,
+      "asin": null,
+      "title": "NYX PROFESSIONAL MAKEUP Rubor en polva Buttermelt, resistente a la decoloracian y a la transferencia, hasta 12 horas de uso, formul...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 46,
+      "asin": null,
+      "title": "CALVIN KLEIN CK ONE Eau de Toilette",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 47,
+      "asin": null,
+      "title": "ghd Gold - Plancha de Pelo Profesional Avanzada | Cabello mas liso, brillante y sin encrespamiento, Tecnologia Dual-Zone - Par. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0CCYPDLCQ",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-12-04/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "asin": null,
+      "title": "Gillette FusionS Maquinilla de Afeitar Hombre con 5 Recambios, Azul/Negro | 1 Mango UEFA Champions League Special Edition + 5...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 49,
+      "asin": null,
+      "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Tanico Exfoliante con Acido Glicélico, Ténico diario iluminador y suavizante para u...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 50,
+      "asin": null,
+      "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, Facial Serum for Sensitive skin, Hyaluronic Acid, Niacinamide, Spot Care...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DX122DHW",
+          "match": "title_prefix",
+          "canonical_brand": "아누아",
+          "source_snapshot": "dist/data/snapshots/2026-12-04/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "asin": null,
+      "title": "La Roche Posay Gel Purificante Micro- Exfoliante, Anti-Imperfecciones, Limpia y Exfolia, Enriquecide con Acido Salicilico, Para...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 52,
+      "asin": null,
+      "title": "Gel Limpiador Espumoso 236 ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 53,
+      "asin": null,
+      "title": "Cantabria Labs - lraltone AGA Plus - 60 Capsulas - Formulado para abordar la caida capilar cronica severa - Fortalece el cabello -...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 54,
+      "asin": null,
+      "title": "OLAPLEX No 7? Aceite Reparador De Enlaces Capilares, Aloe, 30 Mililitro | Heat Protection Up to 450°F/232°C, Use on Wet or Dry Hair,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07ZHKTQL3",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "asin": null,
+      "title": "CALVIN KLEIN CK Be Eau de Toilette unisex | Perfume unisex con notas de bergamota, lavanda, especias blancas y sandalo | Fraganc .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B000Q6KKSA",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-12-04/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "asin": null,
+      "title": "Maybelline New York Super Lock Gel Fijador de Cejas Acabado Transparente | Acabado Transparente, Sin Sensacién Pegajosa, Cejas...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 57,
+      "asin": null,
+      "title": "Neutrogena Formula Noruega Fast Absorbing Crema Manos Secas, 75 ml, 2 uds | Hidrata, Nutre y Repara, Con Vitamina E y Glicerina....",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 58,
+      "asin": null,
+      "title": "Maybelline New York Lash Sensational Sky Tubes Mascara, Very Black | Manteca de Karité y Aceite de Ricino, Formula Vegana, Hasta 24...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0G52CKKMT",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "asin": null,
+      "title": "LANCASTER EAU DE LANCASTER - Desodorante en crema para hombre y mujer - Para todo tipo de pieles - 125 ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 60,
+      "asin": null,
+      "title": "The Ordinary Hyaluronic Acid 2% + BS (with Ceramides), Acido hialurénico + B5 {con Ceramidas}, Sérum hidratante...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 61,
+      "asin": null,
+      "title": "Tulipan Negro Gel de Bano Fresa y Nata, 650 ml | Gel de Ducha Nutritivo e Hidratante con Extracto de Fresa y Fragancia a Nata para un...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B017WK9A3I",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "asin": null,
+      "title": "Vichy, Dercos Technique, Champu anticaspa, Para cabello graso, 390 ml | Doble eficacia contra la caspa adherente y su reaparicion; .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00WN2BY7G",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-09-16/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "asin": null,
+      "title": "L'Oreal Paris Accord Parfait Serum con Color, Light (2 - 3), 30ml | Acido Hialuronico*, Glicerina, Piel mas Lisa y Luminosa, Acabado. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B097WL6QWT",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-07/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "asin": null,
+      "title": "Neutrogena Formula Noruega Pack Balsamo Labial SPF 20, 4,8 g, 2 uds | Para Labios Agrietados, Proteccidn UVA/UVB, Repara,..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 65,
+      "asin": null,
+      "title": "Philips OneBlade Original 360 cuchillas, compatibles con todos los mangos OneBlade y Pro, 4 unidades {modelo QP440/50}",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 66,
+      "asin": null,
+      "title": "Garnier Vitamina C Sérum AntiManchas Pieles Sensible, N21 del mundo, 30 ml | 4% Niacinamida, Vitamina C, Acido Salicilico y...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 67,
+      "asin": null,
+      "title": "Kerastase Nutritive, Serum Reparador de Noche, Para Cabello seco, Revitaliza, nutre y repara, Con niacinamida anti-sequedad, 8H...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BZZJWGPQ",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-05/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "asin": null,
+      "title": "Maybelline New York Lifter Gloss con Acido Hialuronico, Tono 03 Moon | Labios mas Hidratados, Rellenos y Jugosos, Brillo de Lar...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 69,
+      "asin": null,
+      "title": "Philips OneBlade 360 Autentico Barbero, Afeitadora y recortadora eléctrica facial y corporal Conectado, cuchilla 369, cuchilla...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 70,
+      "asin": null,
+      "title": "Philips OneBlade Original 360 cuchillas, compatibles con todos los mangos OneBlade y Pro, 5 unidades (modelo OP450/50)",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 71,
+      "asin": null,
+      "title": "L'Oreal Paris Panorama Mascara de Pestafias Voluminizadora, Black | Cepillo Panoramico para un Volumen de 3602, para Todo Tipo de ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 72,
+      "asin": null,
+      "title": "Vichy Champu Anticaida, Efecto Estimulante, Apto Para Todo Tipo de Cabello, Cuero Cabelludo Sano y Detoxificado, Con Aminexil...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B004SBLR4U",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-12-04/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "asin": null,
+      "title": "khadi CASTANO OSCURDO Tinte vegetal para el cabello - Tinte para un color marron oscuro intenso y brillante hasta un marron negro .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 74,
+      "asin": null,
+      "title": "Cecotec Secador de Pelo Compacto y Ligero DryNova 3in] Berry 16500W, 119000RPM, Motor Brushless, Voluminizador, Difusor y .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 75,
+      "asin": null,
+      "title": "CeraVe, Locién Hidratante de Rostro SPF 50, Para Piel Normal a Seca, Hidratacion y Alta Proteccion Contra los Rayos UVB/UVA,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 76,
+      "asin": null,
+      "title": "Cecotec Secador Difusor DryWave Nebula CottonCandy | 2 Cabezales | 1200W, 2 Velocidades, 3 Temperaturas, Modo Soft,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 77,
+      "asin": null,
+      "title": "Just For Men Control GX Champu Anticanas 118ml | Reduce canas gradualmente con cada uso, para todos los tonos y aporta un aspect...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09697WX16",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-07/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "asin": null,
+      "title": "VALQUER Agua Oxigenada en Crema Estabilizada 20 Volumenes 6% | 1 L | Oxidante para Coloracion Capilar Permanente y...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B084S5V22N",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-07/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "asin": null,
+      "title": "Philips Recortadora Todo En Uno series 3000, Kit 7 en 1, Afeitadora y cortapelos Hombre para Rostro y Pelo, Barba, Cuchillas..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 80,
+      "asin": null,
+      "title": "Maybelline New York SupersStay Matte Ink de Larga Duracion, 65 Seductres | Pintalabios, Color Altamente Pigmentado, Liquide Mate,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 81,
+      "asin": null,
+      "title": "Just Far Men Tinte en Gel para Hombre Moreno M45 | Gel para barba/bigote, elimina canas en 5 min, aspecto denso, sin amoniacc...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 82,
+      "asin": null,
+      "title": "Ourmed Life Toallitas Desechables Faciales Biodegradables - Perfectas para Limpieza, Cuidado de la Piel y Desmaquillado, Adecuad...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BQ6TBD3Z",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-07/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "asin": null,
+      "title": "BOSS Bottled Eau de Toilette para hombre | Fragancia masculina con notas amaderadas y canela | larga duracion",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "ambiguous_historical_candidates",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00007KQF8",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-12-01/ES.json"
+        },
+        {
+          "asin": "B01F2LA0ZG",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-12-04/ES.json"
+        },
+        {
+          "asin": "B01F2LAUGU",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-30/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "asin": null,
+      "title": "Neutrogena Hydro Boost Fluido Hidratante SPF 50, Crema Solar Facial, 50 ml | Con Acido Hialuronico y Niacinamida, Sin Fragancia, No...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0D9NL89YN",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "asin": null,
+      "title": "Kanzy Aceite de Rosa Mosqueta 120ml Prensado en Frio sin Refinar Rosa Mosqueta para Cicatrices y Estrias, usado como. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07BYMJMJZ",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-07/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "asin": null,
+      "title": "medicube Triple Collagen Cream | Crema Hidratante con Acido Hialurénico, Manteca de Karité, Efecto Reafirmante , Cosmética...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 87,
+      "asin": "B07QL8WW2G",
+      "title": "Rexona Invisible Desodorante Aerosol Antitranspirante para hombre Ice 200ml - Pack de 6, El embalaje puede variar",
+      "url": "https://www.amazon.es/dp/B07QL8WW2G",
+      "canonical_brand": null,
+      "brand": "Rexona",
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-10-08/ES.json",
+      "historical_candidates": [
+        {
+          "asin": "B07QL8WW2G",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "asin": null,
+      "title": "Catwalk by TIGI Curls Rock Amplifier, Crema de Peinado, 150ml | Definidor hidratante antiencrespamiento para cabello rizado y...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0007506U2",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "asin": null,
+      "title": "Cecotec Secador de Pelo de Viaje Plegable loniCare Power&Go Heaven. 2000W, 2 Temperaturas, 2 Velocidades, Funcion de Air...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 90,
+      "asin": null,
+      "title": "La Roche-Posay, Toleriane Dermallergo Fluido, Crema hidratante dia, 40 ml | Hidrata y protege la piel, aliviando inmediatamente el...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 91,
+      "asin": null,
+      "title": "The Ordinary Azelaic Acid Suspension 10%, Suspension de Acido Azelaico, Férmula iluminadora para pieles irregulares y con...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 92,
+      "asin": null,
+      "title": "CeraVe, Crema Reparadora Contorno de Ojos, Reduccion de ojeras, 15 ml | Reduce visiblemente bolsas y ojeras mientras hidrata...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 93,
+      "asin": null,
+      "title": "CeraVe Gel Limpiador Espumoso, Para Piel Normal a Grasa, Elimina el Exceso de Grasa y Suciedad, Enriquecido Con Ceramidas...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "ambiguous_historical_candidates",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07HF991NV",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-03/ES.json"
+        },
+        {
+          "asin": "B0DVLG7GD1",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-05/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "asin": null,
+      "title": "by Amazon Jabon de manos con miel y leche, 4 x 500 ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 95,
+      "asin": null,
+      "title": "Garnier Fructis Liso Diamante Spray de Brillo & Suavidad, 150 ml | Para Pelo Encrespado y Apagado, 100h Brillo Intenso, Liso sin Frizz, .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GC5G6L33",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-09-16/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "asin": null,
+      "title": "Elizabeth Arden Green Tea Honey Drops, Crema Corporal Hidratante 500ml | Crema corporal con miel, manteca de karité y extrac .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 97,
+      "asin": null,
+      "title": "Philips Quitapelusas Eléctrico, Cuchilla &800RPM, 3 Tamaiios de Malla, Negra | Para todo tipo de prendas, 3 cuchillas, quita bolas...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 98,
+      "asin": null,
+      "title": "Braun Recortadora Todo en Uno Series 5, AlO5565, Negro | Kit de Styling 13en17 para Barba, Pelo, Orejas, Nariz ¥ Cuerpo, 120 Min,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 99,
+      "asin": null,
+      "title": "CeraVe Crema Hidratante para Rostro y Cuerpo, Idonea para Piel Seca a Muy Seca, Hidrata y Restaura la Barrera de la Piel.,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07CHPWFXK",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-12/ES.json"
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "asin": "B00763ABGC",
+      "title": "Rexona Maximum Protection Desodorante en Crema Antitranspirante para Mujer Soft Solid Confidence 45ml",
+      "url": "https://www.amazon.es/dp/B00763ABGC",
+      "canonical_brand": null,
+      "brand": "Rexona",
+      "capture_file": "Screenshot_20261205_233016_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-10-06/ES.json",
+      "historical_candidates": [
+        {
+          "asin": "B00763ABGC",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-06/ES.json"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "rank": 3,
+      "asin": "B0DGPSZVW3",
+      "title": "medicube Collagen Jelly Cream | Crema Facial con Colageno Hidrolizado, Hidratacion y Glow 24 Horas, Piel Mas Rellena y Firme, 50 ml",
+      "url": "https://www.amazon.es/dp/B0DGPSZVW3",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232942_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-10-08/ES.json",
+      "historical_candidates": [
+        {
+          "asin": "B0DGPSZVW3",
+          "match": "full_title",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/ES.json"
+        }
+      ]
+    }
+  ],
+  "collected_at_kst": "23:29:42~23:30:16 KST"
+}
