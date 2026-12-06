@@ -1,0 +1,1764 @@
+{
+  "collected_at_utc": null,
+  "collected_at_local": "15:05:11~15:05:53 (휴대폰 시각, 시간대 미확인)",
+  "market_code": "UK",
+  "complete": false,
+  "checked_ranks": 100,
+  "missing_ranks": [],
+  "all_products_complete": false,
+  "source": "phone_capture_ocr",
+  "all_products": [
+    {
+      "rank": 1,
+      "asin": null,
+      "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4 5% AHA Lactic Acid, 0.45%. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09V7Z4TJG",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "asin": null,
+      "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, 4EA | Overnight Face Mask for Glass Glow Skin - Elasticity, ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DGTMR754",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "asin": null,
+      "title": "Maybelline New York Lash Sensational Sky High Mascara, Very Black, 7.2 ml | With Bamboo Extract, Eyelash Lengthening, Flake .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B08WR5CPNB",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-24/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "asin": null,
+      "title": "medicube Jelly Cream with Collagen & Niacinamide, 1.69 fl.oz | Freeze-Dried Hydrolyzed Collagen for Skin Barrier..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DGPSZVW3",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "asin": null,
+      "title": "Garnier Micellar Water 700ml, All-in-One Face Cleanser & Makeup Remover | Sensitive Skin Gentle Face and Eye Makeup Remover,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B01M6UUOY2",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "asin": null,
+      "title": "BIODANCE Bio-Collagen Hydrogel Overnight Face Mask. 4 PCs | [Original Korean Hydrogel Face Mask] - Pore Minimizing, Elasticity...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0B2RM68G2",
+          "match": "title_prefix",
+          "canonical_brand": "바이오던스",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "asin": null,
+      "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Pink Glow Serum - Peptides & Niacinamide for Hydration & Firm-Looking. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DBF65JYY",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "asin": null,
+      "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Patches fo. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0G38FGSKL",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "asin": null,
+      "title": "Garnier Hair Food Multi-use, 3-in-7 Hair Treatment Mask, Banana 400ml | Up to 7x Smoother Hair, 97% Natural Origin ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 10,
+      "asin": null,
+      "title": "Maybelline Concealer Instant Anti Age Eraser Eye Concealer, Bark Circles and Blemish Concealer, Ultra Blendable Formula. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 11,
+      "asin": null,
+      "title": "medicube PBRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built- In Gua Sha Massager with Volufiline 5% - For...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 12,
+      "asin": null,
+      "title": "CeraVe Hydrating Cleanser, for normal to dry skin, contains Hyaluronic Acid and 43 essential ceramides, facial cleanser for sensitive skin,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 13,
+      "asin": null,
+      "title": "La Roche-Posay Cicaplast Baume B5+ for Irritated Sensitive Skin, 100ml | Ultra Repair Multi-Purpose Soothing Balm, Skin Barrier...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BJFLVCZK",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "asin": null,
+      "title": "L'Oreal Paris Glass Skin Hydrogel Sheet Face Masks, Korean Inspired, 4 Pcs | Korean Inspired Skincare, Visibly Transform Skin, Dewy...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0FXLX85D7",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "asin": null,
+      "title": "BIODANCE Collagen Peptide Hydrogel Under Eye Patches. 60 Counts | [Deep Absorption with Advanced Hydrogel] - Eye Masks for Dar...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GD6R7CFJ",
+          "match": "title_prefix",
+          "canonical_brand": "바이오던스",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "asin": null,
+      "title": "Beauty of Joseon Relief Sun Rice + Niacinamide SPF50+ | Daily Korean Skincare and Hydrating Korean Sunscreen, Lightweight, Non-Sticky,. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09JVNZVH3",
+          "match": "title_prefix",
+          "canonical_brand": "조선미녀",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "asin": null,
+      "title": "medicube Eye Cream with Salmon DNA PBRN & Pink Peptides | 99% Purity Retinal for Fine Lines - PDRN & Niacinamide for Uneven Skin...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 18,
+      "asin": null,
+      "title": "LANEIGE Lip Sleeping Mask, Korean Overnight Lip Mask with Berry Fruit Complex™, Vitamin € & Coconut Oil, Hydrating Lip Treatment for...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 19,
+      "asin": null,
+      "title": "Wonderskin Lip Stain —- Long Lasting, Waterproof, Lip Tint Peel Off Masque | Transfer-proof warm rose lip tint with...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0B9YHX8DX",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "asin": null,
+      "title": "Aveeno Face Calm+Restore Oat Gel Moisturiser for Sensitive Skin (1x SOml} | Instantly Soothe and Replenish the Skin's Moisture Barrter,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 21,
+      "asin": null,
+      "title": "Remington Shine Therapy Advanced Ceramic Hair Straightener $8500 | Moroccan Argan Oil and Vitamin E, 110 mm Floating Plates, 9...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 22,
+      "asin": null,
+      "title": "L‘Oréal Paris XL Setting Spray, Infallible 3- Second Makeup Mist, 150ml | Extra Large, Up To 36 Hour Makeup Wear, Fixing Spray...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0FGJ9P8L9",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "asin": "B07VRLPNY1",
+      "title": "Revolution Precise Brow Pencil, Dark Brown, 0.05g | Dual-Sided, Ultra-Fine Pencil Tool, Includes Spoolie Brush, Vegan & Cruelty-Free",
+      "url": "https://www.amazon.co.uk/dp/B07VRLPNY1",
+      "canonical_brand": null,
+      "brand": "Revolution Beauty",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-26/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B07VRLPNY1",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "asin": null,
+      "title": "Clairol Nice‘n Easy Creme Natural Looking Oil Permanent Hair Dye Infused",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "ambiguous_historical_candidates",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07895R49B",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        },
+        {
+          "asin": "B07896997Z",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-03/UK.json"
+        },
+        {
+          "asin": "B0789FP315",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-06/UK.json"
+        },
+        {
+          "asin": "B0789FQB9Z",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-18/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "asin": null,
+      "title": "Eylure DYBROW Eyebrow Dye Kit, Dark Brown",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 26,
+      "asin": "B073CWSQ51",
+      "title": "COLOR WOW Dream Coat Supernatural Spray. The Anti-frizz GOAT with amazing humidity- proofing powers",
+      "url": "https://www.amazon.co.uk/dp/B073CWSQ51",
+      "canonical_brand": null,
+      "brand": "COLOR WOW",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B073CWSQ51",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "asin": null,
+      "title": "L'Oreal Paris Black Mascara, Telescopic Original Mascara in shade Black | Up To +71% Lengthening Effect, Smudge-Resistant, Long...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0078MF1PC",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "asin": null,
+      "title": "Centellian 24 Madeca Cream Time Reverse, TECA Wrinkle Moisturiser, 50m | Fast- absorbing, nourishing Centella care that...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 29,
+      "asin": "B0B7RQ46LD",
+      "title": "CeraVe Blemish Control Cleanser — for Blemish- Prone Oily Skin 236ml",
+      "url": "https://www.amazon.co.uk/dp/B0B7RQ46LD",
+      "canonical_brand": null,
+      "brand": "CeraVe",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0B7RQ46LD",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "asin": null,
+      "title": "medicube Triple Collagen Cream for Hydrating & Firming | Moisturizer with Hyaluronic Acid, Premium Elastin, Shea Butter - Wrinkle Care ...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BPXT3GBN",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "asin": null,
+      "title": "L'Oreal Men Expert Hydra Energetic XXL Moisturiser, 24Hour Hydration 100ml | Energises Men's Skin, Fighting Signs of Fatig. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B08CCM3Q2T",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "asin": "B0GYNK6PBB",
+      "title": "medicube PDRN Glow Essentials Kit, Mini Skincare Travel Set, 5-Step Routine",
+      "url": "https://www.amazon.co.uk/dp/B0GYNK6PBB",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-26/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0GYNK6PBB",
+          "match": "full_title",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "asin": null,
+      "title": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Blackhead-Removing Clay Mask with AHA B...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0D1G7XF9X",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "asin": null,
+      "title": "ILLIYOON Ceramide Ato Concentrate Cream {200ml, 6 76 Fl Oz) | Moisturizer for Dry&Sensitive Skin, 100hr Hydration,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B077RTL1HJ",
+          "match": "title_prefix",
+          "canonical_brand": "일리윤",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "asin": null,
+      "title": "Acnecide Face Gel 5% Benzoyl Peroxide 15g | For Mild Acne and Spot-Prane Skin, Topical Face Gel, Fights Bacteria, Unblocks Pores, wit...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 36,
+      "asin": null,
+      "title": "Lynx Africa Duo Gift Set 2 piece",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 37,
+      "asin": null,
+      "title": "Just for men Moustache & Beard Bark Brown Dye M45 | Eliminates grey for a thicker & fuller look, made with coconut oil & aloe vera",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 38,
+      "asin": null,
+      "title": "CeraVe Foaming Cleanser for Normal to Olly Skin with Niacinamide & 3 Essential Ceramides, Developed with Dermatologists, Gently...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 39,
+      "asin": "B0GT1SC4KQ",
+      "title": "Moroccanoil Mini Must-Haves - Deluxe Sampler Set",
+      "url": "https://www.amazon.co.uk/dp/B0GT1SC4KQ",
+      "canonical_brand": null,
+      "brand": "Moroccanoil",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0GT1SC4KQ",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "asin": null,
+      "title": "REVLON PROFESSIONAL UniqOne Hair Treatment | All-in-Gne Heat Moisturizing Leave-In with 10 Benefits, Repair for Damag...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 41,
+      "asin": "B071ZZ17DS",
+      "title": "Baylis & Harding Jasmine & Apple Blossom Luxury Hand Wash 500ml 3 pack | Signature, Vegan Friendly, Made in UK",
+      "url": "https://www.amazon.co.uk/dp/B071ZZ17DS",
+      "canonical_brand": null,
+      "brand": "Baylis & Harding",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-26/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B071ZZ17DS",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "asin": null,
+      "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick - Face & Body Balm | Volufiline, PDRN, NAD, Collagen - Under-Eyes, Neck, .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GHMZXX8Y",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "asin": null,
+      "title": "Maybelline New York Lash Sensational Mascara, Very Black, 9.5 ml | Fan Effect, 10 Layers of Bristles, Rosehip Oil Formula, Volu...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00PFCSXD4",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-24/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "asin": null,
+      "title": "grace & stella Award Winning Under Eye Patches, Stocking Fillers for Women - Reduce Dark Circles, Puffy Eyes, Undereye Bags....",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B014E2D6BY",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "asin": null,
+      "title": "Nizoral Anti-Dandruff Treatment Shampoo, 1x100ml Bottle | For fast head flaking and scaling relief, active anti-fungal scalp care,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DQV8G9HR",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "asin": "B0B7JQ1QQ9",
+      "title": "Sanctuary Spa Me Time Minis 200 ml, Vegan Beauty gift, gifts For Women, gift For Her, Birthday gift",
+      "url": "https://www.amazon.co.uk/dp/B0B7JQ1QQ9",
+      "canonical_brand": null,
+      "brand": "SANCTUARY",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0B7JQ1QQ9",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "asin": null,
+      "title": "The Ordinary Niacinamide 10% + Zinc 1%, Brightening & Smoothing Serum for Blemish- Prone Skin, 3O0ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 48,
+      "asin": null,
+      "title": "Weleda Skin Food, Dry Skin Moisturiser, Moisturising Cream & Primer, Face & Bady, For Men & Women, Multiple Uses, 100% Certifie. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 49,
+      "asin": null,
+      "title": "medicube Capsule Cream with Salmon DNA PDRN Pink Callagen | Lightweight Moisture Glow Cream with PORN, Niacinamide - Unev...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 50,
+      "asin": "B00NON258U",
+      "title": "O'Keeffe's Working Hands Hand Cream, Value Size, 193 g | Repairing skincare for cracked, dry hands, unscented, hypoallergenic, non-greasy",
+      "url": "https://www.amazon.co.uk/dp/B00NON258U",
+      "canonical_brand": null,
+      "brand": "O'Keeffe's",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B00NON258U",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "asin": null,
+      "title": "COSRX Advanced Snail 96 Mucin Power Essence 100ml, Skin Repair Serum | Snail Secretion Filtrate 96% Soothing Essence, .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00PBX3L7K",
+          "match": "title_prefix",
+          "canonical_brand": "코스알엑스",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "asin": null,
+      "title": "BYOMA Moisturising Gel Cream, Lightweight Daily Moisturiser {SOml) | Barrier Repair Formula with Tri-Ceramide and Niacinamide .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 53,
+      "asin": "B005KR5R2O",
+      "title": "Baylis & Harding Sweet Mandarin & Grapefruit Luxury Hand Wash 500ml 3 pack | Signature, Vegan Friendly, Made in UK",
+      "url": "https://www.amazon.co.uk/dp/B005KR5R2O",
+      "canonical_brand": null,
+      "brand": "Baylis & Harding",
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B005KR5R2O",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "asin": null,
+      "title": "TYMO Hair Curler Automatic Rotating - CURLPRO, Curling Wand, Gray 7 inch | Ceramic Coating, Anti-Scald Curling Iron, Portable 50. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 55,
+      "asin": null,
+      "title": "medicube Facial Cleanser Zero Foam Cleanser for Pore & Excess Oil Care | Daily Gentle Cleansing Foam - Excess Sebum Control...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09C1B7BH5",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "asin": null,
+      "title": "CeraVe Face Care & Body Moisturiser for Dry to Very Ory Skin | Rich Moisturising Cream with Hyaluronic Acid & 3 Essential Ceramides....",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 57,
+      "asin": null,
+      "title": "Rimmel 60 Seconds Super Shine Nail Polish, &ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 58,
+      "asin": "B0H2B3XZK5",
+      "title": "Lynx 24-Day Countdown Calendar Gift Set 17 products and 7? gifts",
+      "url": "https://www.amazon.co.uk/dp/B0H2B3XZK5",
+      "canonical_brand": null,
+      "brand": "Lynx",
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0H2B3XZK5",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "asin": null,
+      "title": "CALVIN KLEIN CK One - Unisex Eau de Toilette for All - Citrus & Aromatic Fragrance with Notes of Green Tea, Nutmeg and Musk -. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00S2WDIGG",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "asin": null,
+      "title": "L‘Oréal Paris Magic Retouch Temporary Root Touch Up Spray, Brown 75ml | Temporary Hair Dye Spray, Instant 100% Grey Coverage, .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B019W17SXO",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-25/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "asin": null,
+      "title": "Anua PORN Hyaluronic Acid 100 Moisturizing Cream, 60ml | Lightweight, Nan-Greasy Hydrating Face Moisturizer with Salmon BNA. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 62,
+      "asin": null,
+      "title": "Rimmel Lasting Finish 35Hr Foundation 200 Soft Beige, Full Coverage, Hydrating, SPF20, Hyaluronic Acid, Vitamin E, 2% Niacinamide, .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0C7N36SRY",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "asin": null,
+      "title": "Aveeno Daily Moisturising Body Lotian for Sensitive Skin (1 x 500ml) | Enriched with Nourishing Oats, Provides Long-Lasting...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 64,
+      "asin": null,
+      "title": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Peptide, NAD & Collagen - Wrinkle Appearance,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GCC2JV65",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "asin": "B071914GGL",
+      "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Brightening and Smoothing Daily Toner for More Even-Looking Skin Tone",
+      "url": "https://www.amazon.co.uk/dp/B071914GGL",
+      "canonical_brand": null,
+      "brand": "The Ordinary",
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B071914GGL",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "asin": null,
+      "title": "L'Oreal Paris Le Duo Face Serum for Mature Skin, Age Perfect 30ml| 2 Serums in 1 Pump with Collagen Peptide Booster & Vitamins B...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 67,
+      "asin": null,
+      "title": "Neutrogena Hydro Boost Water Gel (1x 50ml), Oil-Free Face Cream with Hyalurenic Acid, Amino Acids and Electrolytes, Lightweight Fa...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 68,
+      "asin": null,
+      "title": "Rimmel Lasting Finish 8HR Lip Liner, Cappuccino, Highly Pigmented Formula, Long- Wearing Creamy Colour, Precise Application. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B08CFSS35N",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "asin": null,
+      "title": "RIMMEL LONDON - Stay Matte Pressed Powder, 149",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 70,
+      "asin": null,
+      "title": "BOSS Bottled Night - Eau de Toilette for Him - Woody Fragrance with Notes of Birch Leaf, Cardamom and Musk - Medium Longevity",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "ambiguous_historical_candidates",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B003TNITJO",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-10-07/UK.json"
+        },
+        {
+          "asin": "B005SQQF4Q",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "asin": null,
+      "title": "COSRX Advanced Snail 92 Allin One Cream 100g, Facial Gel Moisturiser | for Dry, Sensitive and Anti Ageing Skin, Daily Soothing Hydrati...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B01LEJ5MSK",
+          "match": "title_prefix",
+          "canonical_brand": "코스알엑스",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "asin": null,
+      "title": "Weleda Skin Food Lip Balm Intensive Bry & Chapped Lips Organic 8 ml | Calendula, wild pansy, chamomile, Sunflower oil, lanolin,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 73,
+      "asin": null,
+      "title": "by Amazon Cotton Buds, 100% Cotton, 200 Units",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 74,
+      "asin": null,
+      "title": "L‘Oréal Paris Elvive Extraordinary Oil Miracle Shine Hair Serum 100ml | Lightweight Leave- In Haw Oil for Dry Hair, Intense Nourishment...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 75,
+      "asin": null,
+      "title": "Maybelline Grippy Serum Makeup Primer Up To 24H Wear Plumps & Hydrates Skin | With 2% Niacinamide, Up To 24H Wear, Instantly...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DNT5HBHB",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "asin": null,
+      "title": "Bed Head by TIGI Recovery Shampoo & Conditioner Set, 2x 750ml | Deep Moisture for Dry & Heat Damaged Hair, Salon-Pro. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00AYXV5W0",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "asin": null,
+      "title": "OLAPLEX N°.? Bonding Hair Oil | High Shine, 30 mL | Heat Protection Up to 450°F/232°C, Use on Wet or Dry Hair, Vitamin E and...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 78,
+      "asin": null,
+      "title": "Aveeno Skin Relief Body Oil Spray for Very Dry, Sensitive Skin (7 x 200ml} | With Oat Ol & Jojoba Oil, Surtable For Sensitive Skin,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 79,
+      "asin": null,
+      "title": "Faith In Nature Organic Lavender & Geranium Body Wash, 5L | Vegan Bady Care | Relaxing shower gel infused with a blend of essential. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 80,
+      "asin": null,
+      "title": "Neutrogena T/Gel Scalp Retief, 250ml | Non Sticky",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 81,
+      "asin": null,
+      "title": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0BRMYHMS5",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "asin": null,
+      "title": "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), Multi-Depth Hydration Serum for Plumper, Smoother Skin, 306ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 83,
+      "asin": null,
+      "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0.1% Retinal, 3% Matryxyl, High-Strength Retinoid, Anti Aging, Pore...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DK4Y2YP3",
+          "match": "title_prefix",
+          "canonical_brand": "셀리맥스",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "asin": null,
+      "title": "La Rache-Posay Anthelios UVmune 400 Invisible Fluid SPF50+ S5Oml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 85,
+      "asin": null,
+      "title": "Tangle Teezer Ultimate Detangler Hairbrush - For Wet & Dry Hair - Detangling Brush for All Hair Types - Two-Tiered Teeth Reduce...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 86,
+      "asin": null,
+      "title": "W? Beauty Blast 2026 Makeup Advent Calendar - 24 Cosmetic Treats | 24 Individually Numbered Boxes, Cruelty-Free Formulas, Min...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 87,
+      "asin": "B083JKPCFB",
+      "title": "Kerastase Genesis Anti-Hair Serum Fall Travel Friendly",
+      "url": "https://www.amazon.co.uk/dp/B083JKPCFB",
+      "canonical_brand": null,
+      "brand": "Kérastase",
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B083JKPCFB",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "asin": null,
+      "title": "Real Techniques Everyday Essentials + Makeup Sponge Kit for foundation, blush, bronzer, eyeshadow, powder, synthetic, cruelty-free. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B07FTXBNVL",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "asin": null,
+      "title": "Dots for Spots Patches - Pack of 60 Translucent Hydrocolloid Spot Patch Spot Treatment Stickers for Face and Body - Fast-...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B087D6BC8S",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "asin": null,
+      "title": "P. Louise Bad B Energy Lip Conditioner & Lip Oil Duo | Donut | Includes Lip Oil & Lip Conditioner | Donut | Hydrating Non-Sticky...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 91,
+      "asin": null,
+      "title": "Pantene Grow Strong Shampoo with Biotin & Protein Strengthener 1L XXL Pump | Helps Reduce Hair Loss Due to Breakage for Har th...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 92,
+      "asin": "B0G35QMQ82",
+      "title": "Schwarzkopf LIVE Intense Colour Hair Dye, 099 Deep Black",
+      "url": "https://www.amazon.co.uk/dp/B0G35QMQ82",
+      "canonical_brand": null,
+      "brand": "Schwarzkopf",
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-27/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0G35QMQ82",
+          "match": "full_title",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-27/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "asin": null,
+      "title": "Aveeno Scalp Soothing Haircare Clarify, 300ml",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 94,
+      "asin": null,
+      "title": "Mylee Gel Nail Polish 8ml [Queen Of Hearts] - UV/LED Soak-Off Nail Art | Manicure Pedicure for Professional, Salon & Home Use [Red. .",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DSLLKXKZ",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "asin": null,
+      "title": "Baylis & Harding Oud, Cedar & Amber Natural Body Wash 500ml 3 pack | Goodness, 98% Naturally Derived, Dermatologist Approved,...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B081S1GSXB",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "asin": null,
+      "title": "Real Techniques Miracle Complexion Sponge, Vegan & Cruelty-Free | Makeup Sponge for Liquid & Cream Formulas, 3-Point Design for ..",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B00EUBPHR6",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "asin": null,
+      "title": "NIVEA Rich Nourishing Body Lotion for Bry to Very Dry Skin, 625 mL| XL Size Body Moisturiser with Hyaluronic Acid, Natural...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": []
+    },
+    {
+      "rank": 98,
+      "asin": null,
+      "title": "Slick Gorilla Hair Styling Powder for Men, Texture Powder 20g | Matte texture powder for volume, root lift, no shine and lightweight...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B06XZNJWZL",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "asin": null,
+      "title": "AVEENO Face CALM+RESTORE Nourishing Oat Cleanser {1x 200ml} | Non-Foaming, Gentle Cleanser with Prebiotic Oat and Calming...",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09FTBMDBS",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "asin": null,
+      "title": "CALVIN KLEIN Euphoria - Eau de Parfum for Women - Chypre Fragrance with Notes of Pomegranate, Black Orchid, Lotus Blossom and",
+      "url": null,
+      "canonical_brand": null,
+      "brand": null,
+      "capture_file": "Screenshot_20261128_150553_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B000GHWSG6",
+          "match": "title_prefix",
+          "canonical_brand": null,
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "rank": 32,
+      "asin": "B0GYNK6PBB",
+      "title": "medicube PDRN Glow Essentials Kit, Mini Skincare Travel Set, 5-Step Routine",
+      "url": "https://www.amazon.co.uk/dp/B0GYNK6PBB",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261128_150511_Samsung Browser.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_full_title",
+      "asin_source_snapshot": "dist/data/snapshots/2026-11-26/UK.json",
+      "historical_candidates": [
+        {
+          "asin": "B0GYNK6PBB",
+          "match": "full_title",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-11-26/UK.json"
+        }
+      ]
+    }
+  ]
+}
