@@ -12,7 +12,7 @@
       "title": "Maybelline New York Sky High Mascara Volume Intense Very Black 7,2ml | Extraits bambou et fibres, Brosse flexible capture...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Maybelline New York",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -24,7 +24,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 2,
@@ -52,20 +53,21 @@
       "title": "essence | LOVE EXTREME crazy volume mascara, longue durée, frisant (12ml) | Volume extréme, Recourbant, Allongeant, Lonque...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 4,
       "asin": null,
       "title": "BIODANCE Bio-Collagen Real Deep, Masque Visage Hydrogel au Collagene, Masque de Nuit Hydratant, Soin des Pores et de l’Elasticité, K...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -77,28 +79,30 @@
           "canonical_brand": "바이오던스",
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 5,
       "asin": null,
       "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Rétinolde Haute Purssance, Anti-Age, Resserr...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 6,
       "asin": null,
       "title": "medicube Zero Pore Pad 2.0 Pads Exfoliants Soin des Pores | Pad double texture AHA 4,5% & BHA 0,45%, Acides lactique et salicylique,...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -110,7 +114,8 @@
           "canonical_brand": "메디큐브",
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 7,
@@ -118,12 +123,13 @@
       "title": "Franck Provost Soin 4-en-1 Sans Rincage Protection Chaleur 230°C 190ml | Pro-Kératine et Céramide, +68%o brillance, Action 24h anti...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Franck Provost",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 8,
@@ -131,12 +137,13 @@
       "title": "Erborian CC Creme Centella, Soin Correcteur Teinté | Cosmeétique coréen, bonne mine et éclat, hydratation lonque durée, unifie et...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Erborian",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 9,
@@ -164,7 +171,7 @@
       "title": "Lotus Coton-Tiges en Papier et Coton Bio - Sachet 160 Batonnets | Coton 100% bio - Multi-usages - Sachet refermable Minigrip -...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Lotus",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -176,7 +183,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 11,
@@ -184,12 +192,13 @@
       "title": "LOreéal Paris Infaillible Spray Fixateur Maquillage Waterproof 36h 75ml | Sans transfert en 3 secondes, Formule légére non...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 12,
@@ -197,7 +206,7 @@
       "title": "The Ordinary Niacinamide 10% + Zinc 1%, Brightening & Smoothing Serum for Blemish- Prone Skin, 30ml",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "The Ordinary",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "ambiguous_historical_candidates",
@@ -215,7 +224,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-12-04/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 13,
@@ -223,7 +233,7 @@
       "title": "CeraVe - Gel Moussant Anti-Imperfections - Purifie la Peau en douceur et Reduit les Imperfections - Acide Salicylique, Argile. .",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "CeraVe",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "ambiguous_historical_candidates",
@@ -241,7 +251,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-12-02/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 14,
@@ -249,7 +260,7 @@
       "title": "REXONA Maximum Protection Déodorant Femme Stick Clean Scent 45ml | Anti- Transpirant, 96h d'efficacité Anti-Transpirati...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Rexona",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -261,7 +272,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 15,
@@ -269,12 +281,13 @@
       "title": "Mixa Creme Cica Reparation Peaux Tres Seches Rugueuses Visage Corps 400m | -90% rugosités, Action 100H, Actifs urée et acide...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Mixa",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 16,
@@ -282,12 +295,13 @@
       "title": "Maybelline New York - Instant Effaceur - Anti- cernes/Correcteur Fluide - Teinte : Beige Rosé (01)- 6,8 ml",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Maybelline New York",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 17,
@@ -295,7 +309,7 @@
       "title": "UNA GELLA Capsule Americaine Ongle Amande Court, 216 Pieces 12 Tailles Capsules Ongles Pose Gel Préformées pour Extensions...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "UNA GELLA",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -307,7 +321,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 18,
@@ -328,12 +343,13 @@
       "title": "NYX PROFESSIONAL MAKEUP - Blush en Poudre, enrich en beurre de mangue, beurre damande & beure de karité - Texture Fonda...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "NYX Professional Makeup",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 20,
@@ -341,12 +357,13 @@
       "title": "Revlon Professional UniqQne Masque Spray 10 En 1 Sans Rincage | Soin sans rincage aux dix bienfaits qui protege de la chaleur et soigne...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "REVLON PROFESSIONAL",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 21,
@@ -354,33 +371,35 @@
       "title": "essence Lash PRINCESS false lash effect mascara effet faux cils {12ml) | Mascara volumateur avec brosse fibrée conique, Effet...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 22,
       "asin": null,
       "title": "medicube Jelly Creme au Collagene & Niacinamide 50 ml | Collagéene hydralysé lyophilisé pour barriere cutanée, Glow 24H & ..",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 23,
       "asin": null,
       "title": "medicube Zero Pore Masque Argile Points Noirs Soin des Pores | Masque a l'argile AHA BHA PHA, Soin des pores, Points noirs, Effet frais...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -392,7 +411,8 @@
           "canonical_brand": "메디큐브",
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 24,
@@ -413,25 +433,27 @@
       "title": "BIONOBLE Huile de Romarin pour Cheveux Bio - Pousse, Anti-Chute - 100ml | 100% d‘Grigine Naturelle - Huile Pousse Cheveux, Huile...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "BIONOBLE",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 26,
       "asin": null,
       "title": "Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | Skincare coréenne, creme hydratante visage, PORN, niacinamide et soin pour la...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "닥터엘시아",
+      "brand": "닥터엘시아",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 27,
@@ -452,7 +474,7 @@
       "title": "Maybelline New York Mascara Cil Sensational Volume Noir Very Black 9,4ml | Brosse 6 tailles picots, Enrichi huile de rose, Cils souples..",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Maybelline New York",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -464,7 +486,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 29,
@@ -472,7 +495,7 @@
       "title": "Maybelline New York Tattoo Liner Crayon Gel Yeux Waterproof 36h Deep Onyx | Effet tatouage longue tenue, Ultra saturé en...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Maybelline New York",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -484,28 +507,30 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-07/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 30,
       "asin": null,
       "title": "medicube Masque Wrapping Collagene Peel Off Nuit 75 ml | Soin hydratation & elasticité avec callagene hydrolysé, Pour un teint..",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 31,
       "asin": null,
       "title": "BIODANCE Collagen Peptide Under Eye Patches, Patchs Yeux Hydrogel aux Peptides de Collagene, Pour Cernes, Poches et Ridules, K-...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -517,7 +542,8 @@
           "canonical_brand": "바이오던스",
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 32,
@@ -525,20 +551,21 @@
       "title": "KIKO Milano 30 Hydra Lipgloss - Teinte 17 Pearly Mauve | Hydratant | Effet Volume 3D | Non Collant | Applicateur Floqué | Longue...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "KIKO Milano",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 33,
       "asin": null,
       "title": "medicube Serum Raffermissant NAD EGF Visage & Cou 30 ml | Sérum anti-age, Peptide EGF, NAD, Collagene, pour l'élasticité de la ..",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -550,20 +577,22 @@
           "canonical_brand": "메디큐브",
           "source_snapshot": "dist/data/snapshots/2026-10-07/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 34,
       "asin": null,
       "title": "medicube Stick Baume Multi Volume PDRN Pink Collageéne Visage & Corps | Volufiline, PBRN, NAD, Collagéne, Soin yeux, cou, front ..",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 35,
@@ -584,12 +613,13 @@
       "title": "Garnier Olia Coloration Permanente Sans Ammoniaque Marron Glace 4.15 | 60% huiles naturelles fleurs, Technologie ODS, Couleur .",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Garnier",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 37,
@@ -597,12 +627,13 @@
       "title": "essence CAMOGUFLAGE+ MATT concealer correcteur mat, longue durée (8ml} | Haute couvrance, Longue tenue, Matifiant, Anti-...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 38,
@@ -610,12 +641,13 @@
       "title": "L'Oreal Paris Magic Retouch Retouche Racines Instantané, Chatain Fonceé | Camoufle les racines visibles et les cheveux blancs en 3...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 39,
@@ -623,12 +655,13 @@
       "title": "DIESEL Loverdase - Eau Be Parfum Femme - Boisé & Oriental - Mandarine, Vanille & Liqueur De Réglisse - Tenue Longue Durée - Spray...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Diesel",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 40,
@@ -636,7 +669,7 @@
       "title": "Mixa Creme Niacinamide Correction Eclat Anti- Taches Visage Corps 400ml | Beurre de karité et vitamine C, Hydratation 48h,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Mixa",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -648,7 +681,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 41,
@@ -656,12 +690,13 @@
       "title": "UOréal Paris Revitalift Laser Soin Contour Yeux Anti-Poches 15ml | Technologie gel-liftant, Resiste mouvements visage, Testé contrdle ..",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 42,
@@ -669,12 +704,13 @@
       "title": "The Ordinary Solution a l'Acide Salicylique 2%, Serum ciblé pour les peaux sujettes aux imperfections, 30 ml",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "The Ordinary",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 43,
@@ -682,12 +718,13 @@
       "title": "Garnier Fructis Méthode Boucles Gelée 100H d'Hydratation & Définition 370ml | Gelée capillaire corffante & hydratante, Acide...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Garnier",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 44,
@@ -695,12 +732,13 @@
       "title": "CANNI Vernis Gel Semi Permanent 6 Couleurs rouge pailleté Sml | rouge pailleté glitter red Longue tenue Soak Off Gel Nail Polish DIY...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "CANNI",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 45,
@@ -708,12 +746,13 @@
       "title": "Taft, Schwarzkopf, Poudre Coiffante 2 en 1, Yolume Instantane, Action Anti Sebum,",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Taft",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 46,
@@ -721,7 +760,7 @@
       "title": "Remington Lisseur Cheveux [Soin Kératine & Huile d'amande] Protect (Soin des cheveux, Céramique, Ecran LCD, 10 réglages de...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Remington",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -733,7 +772,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 47,
@@ -741,12 +781,13 @@
       "title": "Rimmel - Eyeliner glam'Eyes - Application Facile et Précise - Couleurs intenses - 001 Black glamour - 3,5ml",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Rimmel London",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 48,
@@ -754,12 +795,13 @@
       "title": "Revlon Professional Equave, Soin Déemélant Instantané sans Rincage, Spray Hydronutritif, Nourrit & Protége les Cheveux, pour Cheveux...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "REVLON PROFESSIONAL",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 49,
@@ -767,25 +809,27 @@
       "title": "LOreéal Paris Revitalift Filler Sérum Acide Hyaluronique & PDRN vegan 30ml | Repulpe en 1h, -47%o de rides en 6 semaines, 3 types...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 50,
       "asin": null,
       "title": "medicube Creme Capsule PDRN Pink Collagéne ADN de Saumon | Creme legere éclat, PORN, Niacinamide, Hydratation, Soin du teint...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 51,
@@ -793,12 +837,13 @@
       "title": "L'Oreal Paris Magic CC Creme Anti-Rougeurs Peaux Sensibles Grasses 30ml | 5-en-1 unifle lisse ilumine protege, Vitamines BS et E,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 52,
@@ -806,12 +851,13 @@
       "title": "L‘Oréal Paris Calendrier de l'Avent 2026 Coffret cadeau beauté 24 produits | 24 produits de maquillage en taille réelle, soin de la peau et...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 53,
@@ -819,12 +865,13 @@
       "title": "Tangle Teezer Ultimate Detangler Brosse a Cheveux Déemélante pour Cheveux Secs et Mouillés, Picots a Deux Niveaux, Réduit la..",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Tangle Teezer",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 54,
@@ -832,12 +879,13 @@
       "title": "Garnier Good Coloration Permanente Chatain Cacao 40 Sans Ammoniaque | Coloration permanente 90% ingredients d'origine...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Garnier",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 55,
@@ -845,7 +893,7 @@
       "title": "L'Oreal Paris Elseve Huile Extraordinaire Soin Cheveux Secs 100ml | Huiles Marula & Camélia, Controle frisottis 96h, Protection chaleur...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -857,7 +905,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-07/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 56,
@@ -865,12 +914,13 @@
       "title": "essence LONG-LASTING eye pencil crayon yeux longue tenue, pratique {0.28q) | Longue tenue, Regard mis en valeur, Eyeliner, Mécanisme...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 57,
@@ -878,7 +928,7 @@
       "title": "L'Oreal Paris Panorama Mascara Volume Cils Démultipliés Noir Regard Agrandi | Technologie Stretch-Flex, Brosse picots multi...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Paris",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -890,7 +940,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 58,
@@ -898,12 +949,13 @@
       "title": "Vishine Vernis a ongles 8ml Semi-permanent GelPolish Soak-off UV LED Manucure Vernis Gels Rouge fonce #1418",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Vishine",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 59,
@@ -911,12 +963,13 @@
       "title": "KIKO Milano Lip Volume Tutu Rose - Teinte Tutu Rose | Soin des Lévres | Effet Volume | Couleur Naturelle | Longue Tenue",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "KIKO Milano",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 60,
@@ -924,12 +977,13 @@
       "title": "essence Skin Lovin’ SENSITIVE CONCEALER correcteur peaux sensibles {3 Sml} | Hydratant, Yeux et peaux sensibles, Apaisant, Resultat...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 61,
@@ -937,12 +991,13 @@
       "title": "Mixa Cica-Mains Creme Mains Reparatrice Intense 50ml | Comble les micro-gercures, Glycerine & panthénol, Texture non grasse,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Mixa",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 62,
@@ -950,7 +1005,7 @@
       "title": "Erborian - Creme Teintée Anti-Rougeur CC Red Correct | Soin du Visage Perfecteur Automatique de Teint avec Correction...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Erborian",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "ambiguous_historical_candidates",
@@ -968,7 +1023,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-12-03/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 63,
@@ -976,7 +1032,7 @@
       "title": "CeraVe - Creme Hydratante Visage, Peaux Normales a Seches, Hydratation 24h et Protection Cutanée avec Technologie MVE,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "CeraVe",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -988,7 +1044,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 64,
@@ -996,7 +1053,7 @@
       "title": "LUXEOL - Pousse Croissance & Fortification - Complement Alimentaire Cheveux | Roquette, Préle Des Champs, Zinc, Cuivre, Sélénium,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "LUXÉOL",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1008,7 +1065,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 65,
@@ -1016,12 +1074,13 @@
       "title": "BaByliss Boucleur a pince 25 mm Curling Tong - Cylindre a revétement ultra-doux Sublim' Touch, 10 réglages de température, Boucleur...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "BaByliss",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 66,
@@ -1029,7 +1088,7 @@
       "title": "NYX Professional Makeup Spray Fixateur Maquillage Waterproof 24H 60ml | Brume fine uniforme, Hydrate La peau, Minimise la. .",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "NYX Professional Makeup",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1041,7 +1100,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 67,
@@ -1049,7 +1109,7 @@
       "title": "ETIAXIL Déodorant Détranspirant Peaux Sensibles - Sans parfum - 15ml| 100% efficace contre la transpiration excessive* pendant 4...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "ETIAXIL",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1061,15 +1121,16 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 68,
       "asin": null,
       "title": "medicube Sérum Contour des Yeux PDRN ADN de Saumon & Pink Peptides | Retinol 99%, PDRN, Niacinamide, Hydratation, Soin des...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1081,7 +1142,8 @@
           "canonical_brand": "메디큐브",
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 69,
@@ -1089,7 +1151,7 @@
       "title": "Les Secrets de Loly Boost Curl Gelée coiffante 250 ml | Hydratation & définition des boucles, Cheveux ondulés, bouclés et frisés, 97%...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Les Secrets de Loly",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1101,7 +1163,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 70,
@@ -1109,7 +1172,7 @@
       "title": "Erborian BB Creme au Ginseng, Créme Teintée SPF 20 | Cosmétique coréen, soin 5-en-1, effet peau de bébé, unifie et hydrate, floute les...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Erborian",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "ambiguous_historical_candidates",
@@ -1133,7 +1196,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-12-04/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 71,
@@ -1141,12 +1205,13 @@
       "title": "KERASTASE Nutritive - 8H Magic Night Serum Cheveux - Nourrit & Protege de L Humidite - +98 % de Force - +40 %o de Brillance -...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Kérastase",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 72,
@@ -1154,7 +1219,7 @@
       "title": "NYX Professional Makeup - Eyeliner Feutre - Waterproof - Tracé Précis - Couleur Intense Tenue Longue Durée - Embout Ultra-Précis -...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "NYX Professional Makeup",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1166,7 +1231,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 73,
@@ -1187,12 +1253,13 @@
       "title": "Revlon Séche-cheveux volumisant Salon One- step - RVDR5222AMZ | technologie JONIQUE et CERAMIQUE, cheveux longs et mi-longs,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Revlon",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 75,
@@ -1200,12 +1267,13 @@
       "title": "Sularpek 2Pcs Colle Faux Ongles, &ml Colle a Ongles Extra Forte avec Brosse, Séchage Rapide Professionnel Colles pour Ongles...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Sularpek",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 76,
@@ -1213,12 +1281,13 @@
       "title": "KIKO Milano Long Lasting Eyeshadow Stick - Teinte 05 Golden Brown | Format Stick | Crémeux | Huile d‘Argan | Tenue 24 Heures |...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "KIKO Milano",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 77,
@@ -1226,7 +1295,7 @@
       "title": "Le Petit Marseillais Recharge Berlingot Creme Lavante Mains Lait 250 ml | Recharge berlingot pour creme lavante mains Lait 250ml, Tous...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Le Petit Marseillais",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1238,7 +1307,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-07/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 78,
@@ -1246,12 +1316,13 @@
       "title": "DESSANGE Masque Reconstructeur Keratine Morphose Cheveux Abimeés 280ml | Enrich acide hyaluronique, Répare & renforce fibre...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "DESSANGE",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 79,
@@ -1259,12 +1330,13 @@
       "title": "CANNI Vernis a Ongles UV Gel Semi Permanent 9m | Blanc White Longue tenue Soak Off Gel Nail Polish DIY Manucure Nail Art Naturel .",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "CANNI",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 80,
@@ -1272,7 +1344,7 @@
       "title": "URAQT Lime a Ongles Professionnelle 16pcs, lime 100/180 Grain Lavable pour les ongles, Double Face - Salon de Coiffure, Animaux...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "URAQT",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1284,7 +1356,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 81,
@@ -1292,12 +1365,13 @@
       "title": "Cacharel - Amor Amer - Eau De Toilette - Parfum Sensuel, Doux et Romantique pour Femme - Une Fragrance Florale, Fruitee et. .",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Cacharel",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 82,
@@ -1305,12 +1379,13 @@
       "title": "NYX Professional Makeup Crayon a Sourcils Micro Brow Pencil, Crayon Ultra-Fin Double- Embout avec Mine Rétractable et Goupillon,..",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "NYX Professional Makeup",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 83,
@@ -1318,7 +1393,7 @@
       "title": "Maybelline New York Cils Sensationnel Mascara Body Brick Brown 9,75ml | Brosse incurvée double hélice, Tenue 24h sans transfert, Test...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Maybelline New York",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1330,7 +1405,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 84,
@@ -1351,12 +1427,13 @@
       "title": "KIKO Milano Glossy Lip Set Mini | Coffret Levres | Effet Volume 3D | Hydratant | Idée Cadeau",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "KIKO Milano",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 86,
@@ -1364,7 +1441,7 @@
       "title": "KERASTASE Genesis - Serum Anti-Chute N°1 en France - 90 ml | -84% de Chute de Cheveux - -98% de Casse - Cheveux Cassants & Affaibli...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Kérastase",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1376,7 +1453,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 87,
@@ -1384,12 +1462,13 @@
       "title": "essence 8h MATTE comfort lipliner, longue durée, résultat instantané (0.3g} | Waterproof, Résultat instantané, Longue tenue, Crayon a...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 88,
@@ -1397,12 +1476,13 @@
       "title": "The Ordinary Hyaluronic Acid 2% + BS (with Ceramides), Multi-Depth Hydration Serum for Plumper, Smoother Skin, 306ml",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "The Ordinary",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 89,
@@ -1410,25 +1490,27 @@
       "title": "KIKO Milano Lip Combo Set - Teinte 03 | Coffret | Multi-Produits | ldée Cadeau",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "KIKO Milano",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 90,
       "asin": null,
       "title": "medicube $érum PBRN Pink Peptides a l'ADN de Saumon | Serum éclat, Peptides, Niacinamide, Hydratation, Soin raffermissant..",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 91,
@@ -1436,12 +1518,13 @@
       "title": "BaByliss Smooth Finish 1200 - Brosse Soufflante 4-en-1 pour Sécher, Lisser, Donner du Volume & Coiffer, Technologie lonique &...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "BaByliss",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 92,
@@ -1462,12 +1545,13 @@
       "title": "Manucurist Green Vernis a Ongles Classique Bordeaux Dark Pansy | Vernis a Ongles Classique Séchage Rapide — Longue Tenue, Fi...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Manucurist",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 94,
@@ -1475,12 +1559,13 @@
       "title": "Eucerin Aquaphor Baume Réparateur Cutané 40g, Creme réparatrice pour les peaux seches a tres seches, craquelées et irritées, Soin du...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Eucerin",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 95,
@@ -1488,12 +1573,13 @@
       "title": "LALILL Cleaner Ongles Dégraissant 500 ml - Vernis Semi-Permanent | Pour gel UV et Shellac, nettoie et dégraisse les ongles, élimi...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "LALILL",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 96,
@@ -1501,12 +1587,13 @@
       "title": "Hero Mighty Patch Original Patch Bouton Nurt Hydrocolloide, 36 Patchs | Patch bouton nuit anti-acné, Absorbe les impuretés et réduit le...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Hero Cosmetics",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 97,
@@ -1514,12 +1601,13 @@
       "title": "essence lash WITHOUT LIMITS TUBING Volume Mascara 04 Black Tubing 13 ml | Mascara Noir, Brosse en Silicone, Technologie Tubing,...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "Essence",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 98,
@@ -1527,7 +1615,7 @@
       "title": "L‘OREAL PROFESSIONNEL - Masque Metal Detox - Cheveux Secs & Abimes | Cheveux Lisses & Bouclés a Frisés, Naturels & Colores ...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "L'Oréal Professionnel",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1539,7 +1627,8 @@
           "canonical_brand": null,
           "source_snapshot": "dist/data/snapshots/2026-12-04/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 99,
@@ -1547,20 +1636,21 @@
       "title": "BaByliss Seche-cheveux Turbo Smooth - Seche- cheveux puissant de 2200W, Diffuseur large, Technologie 1onique anti-frisottis, 3 réglages...",
       "url": null,
       "canonical_brand": null,
-      "brand": null,
+      "brand": "BaByliss",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "unmatched",
       "asin_source_snapshot": null,
-      "historical_candidates": []
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
     },
     {
       "rank": 100,
       "asin": null,
       "title": "medicube Masque Gel PDRN Pink Collagene ADN de Saumon x4 | Masque de nuit, Effet peau de verre, Hydratation, Elasticité, Fermet...",
       "url": null,
-      "canonical_brand": null,
-      "brand": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
       "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
       "title_status": "ocr",
       "asin_status": "historical_prefix_candidate",
@@ -1572,9 +1662,256 @@
           "canonical_brand": "메디큐브",
           "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
         }
-      ]
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "rank": 4,
+      "asin": null,
+      "title": "BIODANCE Bio-Collagen Real Deep, Masque Visage Hydrogel au Collagene, Masque de Nuit Hydratant, Soin des Pores et de l’Elasticité, K...",
+      "url": null,
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0B2RM68G2",
+          "match": "title_prefix",
+          "canonical_brand": "바이오던스",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 5,
+      "asin": null,
+      "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Rétinolde Haute Purssance, Anti-Age, Resserr...",
+      "url": null,
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 6,
+      "asin": null,
+      "title": "medicube Zero Pore Pad 2.0 Pads Exfoliants Soin des Pores | Pad double texture AHA 4,5% & BHA 0,45%, Acides lactique et salicylique,...",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B09V7Z4TJG",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 22,
+      "asin": null,
+      "title": "medicube Jelly Creme au Collagene & Niacinamide 50 ml | Collagéene hydralysé lyophilisé pour barriere cutanée, Glow 24H & ..",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 23,
+      "asin": null,
+      "title": "medicube Zero Pore Masque Argile Points Noirs Soin des Pores | Masque a l'argile AHA BHA PHA, Soin des pores, Points noirs, Effet frais...",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0D1G7XF9X",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 26,
+      "asin": null,
+      "title": "Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | Skincare coréenne, creme hydratante visage, PORN, niacinamide et soin pour la...",
+      "url": null,
+      "canonical_brand": "닥터엘시아",
+      "brand": "닥터엘시아",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 30,
+      "asin": null,
+      "title": "medicube Masque Wrapping Collagene Peel Off Nuit 75 ml | Soin hydratation & elasticité avec callagene hydrolysé, Pour un teint..",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 31,
+      "asin": null,
+      "title": "BIODANCE Collagen Peptide Under Eye Patches, Patchs Yeux Hydrogel aux Peptides de Collagene, Pour Cernes, Poches et Ridules, K-...",
+      "url": null,
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GD6R7CFJ",
+          "match": "title_prefix",
+          "canonical_brand": "바이오던스",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 33,
+      "asin": null,
+      "title": "medicube Serum Raffermissant NAD EGF Visage & Cou 30 ml | Sérum anti-age, Peptide EGF, NAD, Collagene, pour l'élasticité de la ..",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0GCC2JV65",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-07/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 34,
+      "asin": null,
+      "title": "medicube Stick Baume Multi Volume PDRN Pink Collageéne Visage & Corps | Volufiline, PBRN, NAD, Collagéne, Soin yeux, cou, front ..",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 50,
+      "asin": null,
+      "title": "medicube Creme Capsule PDRN Pink Collagéne ADN de Saumon | Creme legere éclat, PORN, Niacinamide, Hydratation, Soin du teint...",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232824_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 68,
+      "asin": null,
+      "title": "medicube Sérum Contour des Yeux PDRN ADN de Saumon & Pink Peptides | Retinol 99%, PDRN, Niacinamide, Hydratation, Soin des...",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DWMSM6Y9",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 90,
+      "asin": null,
+      "title": "medicube $érum PBRN Pink Peptides a l'ADN de Saumon | Serum éclat, Peptides, Niacinamide, Hydratation, Soin raffermissant..",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "unmatched",
+      "asin_source_snapshot": null,
+      "historical_candidates": [],
+      "brand_classification_source": "ocr_title_brand_alias"
+    },
+    {
+      "rank": 100,
+      "asin": null,
+      "title": "medicube Masque Gel PDRN Pink Collagene ADN de Saumon x4 | Masque de nuit, Effet peau de verre, Hydratation, Elasticité, Fermet...",
+      "url": null,
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브",
+      "capture_file": "Screenshot_20261205_232855_Chrome.jpg",
+      "title_status": "ocr",
+      "asin_status": "historical_prefix_candidate",
+      "asin_source_snapshot": null,
+      "historical_candidates": [
+        {
+          "asin": "B0DGTMR754",
+          "match": "title_prefix",
+          "canonical_brand": "메디큐브",
+          "source_snapshot": "dist/data/snapshots/2026-10-08/FR.json"
+        }
+      ],
+      "brand_classification_source": "ocr_title_brand_alias"
+    }
+  ],
   "collected_at_kst": "23:28:24~23:28:55 KST"
 }
