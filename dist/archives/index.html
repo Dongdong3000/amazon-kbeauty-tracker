@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>데이터 아카이브·요약 | K-뷰티 리서치 데스크</title>
+  <style>
+    :root{color-scheme:light;--ink:#172b35;--sub:#50616c;--line:#dce3e5;--accent:#086859;--bg:#f5f7f7}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+    main{max-width:1140px;margin:auto;padding:28px clamp(16px,4vw,56px) 64px}a{color:var(--accent);text-underline-offset:4px}a:focus-visible,select:focus-visible{outline:3px solid #077dc1;outline-offset:4px}
+    .back{display:inline-block;color:var(--sub);font-weight:650;text-decoration:none}.back:hover,a:hover{text-decoration:underline}
+    header{padding:38px 0 24px}h1,h2,h3,p,dl,dd{margin:0}h1{font-size:clamp(32px,5vw,52px);line-height:1.16;letter-spacing:-.06em}h2{font-size:clamp(22px,3vw,30px);line-height:1.3;letter-spacing:-.045em}h3{font-size:19px;letter-spacing:-.035em}
+    .panel{border:1px solid var(--line);border-radius:18px;background:#fff;padding:clamp(18px,3vw,32px)}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:24px 0;border-bottom:1px solid var(--line)}
+    dt,.desc,small{color:var(--sub)}dt{font-size:14px}dd{font-size:clamp(19px,3vw,27px);font-variant-numeric:tabular-nums;font-weight:720;margin-top:2px}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:24px 0 12px}select{font:inherit;color:var(--ink);background:white;border:1px solid #a8b5ba;border-radius:6px;padding:6px 10px;margin-left:6px}label{font-size:14px;font-weight:650}
+    .markets{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:12px 0 0;padding:0}.markets li{padding:10px 6px;background:#f0f6f4;border-radius:8px;text-align:center}.markets span,.markets b,.markets small{display:block}.markets span,.markets small{font-size:13px}.markets b{font-variant-numeric:tabular-nums;font-size:20px}.status{color:var(--sub);font-size:14px}.actions{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px}.actions a{font-weight:650}
+    .other{margin-top:34px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.cards a{color:var(--ink);text-decoration:none}.cards a:hover{border-color:var(--accent)}.cards a:hover h3{text-decoration:underline}.cards p{color:var(--sub);margin-top:8px}.cards h3{display:flex;justify-content:space-between;align-items:center;gap:12px}.cards h3 span{color:var(--accent)}
+    @media(max-width:680px){header{padding:28px 0 20px}.stats{grid-template-columns:1fr 1fr;gap:10px}.stats div:last-child{grid-column:1/-1}.markets{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="상위 메뉴"><a class="back" href="../">← 리서치 데스크</a></nav>
+    <header><h1>데이터 아카이브·요약</h1></header>
+    <section class="panel" aria-labelledby="amazon-title">
+      <h2 id="amazon-title">아마존 뷰티 순위 기록</h2>
+      <dl class="stats">
+        <div><dt>최근 저장일</dt><dd id="latest">—</dd></div>
+        <div><dt>저장된 날짜</dt><dd id="days">—</dd></div>
+        <div><dt>첫 저장일</dt><dd id="earliest">—</dd></div>
+      </dl>
+      <div class="toolbar"><h3>시장별 K-뷰티 진입 품목 수</h3><label>조회일 <select id="date" disabled><option>불러오는 중</option></select></label></div>
+      <p class="status" id="status" role="status">공개 순위 기록을 불러오는 중입니다.</p>
+      <ul class="markets" id="markets" aria-label="선택한 날짜의 시장별 진입 품목 수"></ul>
+      <noscript><p>날짜별 요약을 보려면 자바스크립트를 켜 주세요.</p></noscript>
+      <nav class="actions" aria-label="아마존 순위 상세 보기">
+        <a href="../dashboard/#archive">날짜별 전체 순위</a>
+        <a href="../brand-rankings/" title="6개국 국가별 SKU 수 비교">글로벌·K-뷰티 브랜드별 SKU</a>
+        <a href="../dashboard/#sku-history">시장별 품목 수 추이</a>
+        <a href="../dashboard/#brand-history">시장별 브랜드 추이</a>
+      </nav>
+    </section>
+    <section class="other" aria-labelledby="more-title">
+      <h2 id="more-title">주가 이력과 리서치 노트</h2>
+      <div class="cards">
+        <a class="panel" href="../stock-prices/"><h3>국내외 뷰티 기업 주가 <span aria-hidden="true">↗</span></h3><p id="stock-info">거래소별 종가 이력과 종목별 기간 수익률을 비교합니다.</p></a>
+        <a class="panel" href="../research-archive/#notes"><h3>공개 탐방·컨콜 노트 <span aria-hidden="true">↗</span></h3><p>기업 탐방과 컨퍼런스콜에서 정리한 공개 리서치 메모를 열람합니다.</p></a>
+      </div>
+    </section>
+  </main>
+  <script>
+    const el = id => document.getElementById(id);
+    const marketNames = {US:'미국', UK:'영국', DE:'독일', FR:'프랑스', ES:'스페인', IT:'이탈리아'};
+    const manifestUrl = '../data/snapshots/';
+    const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+    let viewNumber = 0;
+    const recovered = new Set();
+    async function loadJson(url) {
+      const result = await fetch(url);
+      if (!result.ok) throw new Error('HTTP ' + result.status);
+      return result.json();
+    }
+    async function showDate(date) {
+      const view = ++viewNumber;
+      el('status').textContent = '선택한 날짜의 시장 기록을 확인하고 있습니다.';
+      el('markets').replaceChildren();
+      const data = await Promise.all(Object.keys(marketNames).map(async code => {
+        try {
+          const record = await loadJson(manifestUrl + date + '/' + code + '.json');
+          if (record.market_code !== code || !Array.isArray(record.products)) return null;
+          const ranks = new Set(record.products.filter(product => product.canonical_brand && Number.isInteger(product.rank) && product.rank >= 1 && product.rank <= 100).map(product => product.rank));
+          return {count:ranks.size, complete:record.complete === true};
+        } catch { return null; }
+      }));
+      if (view !== viewNumber) return;
+      const list = Object.values(marketNames).map((name, i) => {
+        const item = document.createElement('li');
+        const label = document.createElement('span');
+        const count = document.createElement('b');
+        label.textContent = name;
+        count.textContent = data[i] ? data[i].count + '개' : '—';
+        item.append(label, count);
+        if (!data[i]?.complete) {
+          const detail = document.createElement('small');
+          detail.textContent = data[i] ? '부분 기록' : '확인 불가';
+          item.append(detail);
+        }
+        return item;
+      });
+      el('markets').replaceChildren(...list);
+      const loaded = data.filter(Boolean);
+      const total = loaded.reduce((sum, market) => sum + market.count, 0);
+      const source = recovered.has(date) ? ' · 캡처 복구 기록' : '';
+      el('status').textContent = loaded.length ? date + source + ' · 확인한 ' + loaded.length + '개 시장 합계 ' + total + '건 (시장 간 중복 포함)' : date + '의 시장별 기록을 확인할 수 없습니다.';
+    }
+    async function loadDates() {
+      try {
+        const index = await loadJson(manifestUrl + 'index.json');
+        const dates = [...new Set(index.dates.filter(value => datePattern.test(value)))].sort().reverse();
+        if (!dates.length) throw new Error('empty index');
+        for (const date of index.capture_recovery_dates || []) recovered.add(date);
+        el('latest').textContent = dates[0];
+        el('earliest').textContent = dates[dates.length - 1];
+        el('days').textContent = dates.length + '일';
+        el('date').replaceChildren(...dates.map(date => new Option(date, date)));
+        el('date').disabled = false;
+        el('date').addEventListener('change', event => showDate(event.target.value));
+        await showDate(dates[0]);
+      } catch {
+        el('date').replaceChildren(new Option('조회 불가', ''));
+        el('status').textContent = '공개 순위 기록을 불러오지 못했습니다. 아래에서 날짜별 전체 순위를 열 수 있습니다.';
+      }
+    }
+    loadDates();
+    loadJson('../stock-prices/data/index.json').then(index => {
+      if (!Array.isArray(index.stocks) || !index.stocks.length) return;
+      const count = index.stocks.length;
+      const last = index.stocks.map(stock => stock.lastDate).filter(date => datePattern.test(date)).sort().pop();
+      if (last) el('stock-info').textContent = count + '개 종목의 기간 수익률을 비교합니다. 가장 최근에 저장된 종가는 ' + last + ' 기준입니다.';
+    }).catch(() => {});
+  </script>
+</body>
+</html>

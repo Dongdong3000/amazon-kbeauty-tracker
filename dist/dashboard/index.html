@@ -70,13 +70,28 @@
 </head>
 <body><main>
   <header><div><h1>📊 Amazon K-Beauty Tracker</h1><div class="sub">미국·영국·독일·프랑스·스페인·이탈리아 Beauty Top 100</div></div><button id="refresh">새로고침</button></header>
+  <nav id="hub-navigation" aria-label="대시보드 탐색" style="display:flex;flex-wrap:wrap;gap:1.25rem;margin:0 0 18px;font-size:1rem;font-weight:650"><a href="../" style="color:#175d4c">전체 대시보드</a><a href="../brand-rankings/" style="color:#175d4c">브랜드별 SKU 비교</a><a href="../stock-prices/" style="color:#175d4c">주요 기업 주가 추이</a></nav>
   <div id="status" class="status"><span class="pill">데이터를 읽는 중…</span></div><div id="summary" class="grid"></div>
   <p id="captureNotice" class="muted" hidden></p>
+  <section class="panel section" id="brand-comparison" aria-labelledby="brand-comparison-title">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px">
+      <h2 id="brand-comparison-title">글로벌·K-뷰티 브랜드별 SKU 비교</h2>
+      <a href="../brand-rankings/" style="color:#175d4c;font-weight:700">전체 브랜드·날짜별 비교 →</a>
+    </div>
+    <p class="muted" id="brand-comparison-note" aria-live="polite">최근 아마존 뷰티 Top 100 스냅샷을 불러오는 중입니다.</p>
+    <div class="table-wrap" id="brand-comparison-table" hidden>
+      <table aria-label="최근 6개국 브랜드별 아마존 Top 100 진입 SKU 상위 5개">
+        <thead><tr><th scope="col">순위</th><th scope="col">브랜드</th><th scope="col">미국</th><th scope="col">영국</th><th scope="col">프랑스</th><th scope="col">독일</th><th scope="col">이탈리아</th><th scope="col">스페인</th><th scope="col">합계</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <script type="module" src="../brand-rankings/preview.js"></script>
+  </section>
   <section class="panel section" id="archive"><h2>📚 Amazon 뷰티 트래커 아카이브</h2><p class="muted">매일 저장된 스냅샷을 날짜별로 조회합니다. 일반 기록은 K-뷰티만 먼저 표시합니다. 캡처 복구 기록은 확인된 전체 순위를 먼저 표시합니다.</p><div class="toolbar"><label for="archiveDate">조회일</label><select id="archiveDate"><option>불러오는 중…</option></select><label for="archiveMarket">시장</label><select id="archiveMarket"><option value="ALL">전체</option></select><label for="archiveScope">표시</label><select id="archiveScope"><option value="K">K-뷰티만</option><option value="ALL">전체 순위</option></select><span id="archiveStatus" class="muted"></span></div><div id="archiveSummary" class="grid"></div><div id="archiveMarketTables"></div><div id="archiveSkuMatrix" class="sku-matrix"></div></section>
   <section class="panel section"><h2>국가별 수집 상태</h2><div id="markets" class="market-grid"></div></section>
   <section class="panel section"><h2>시장별 브랜드·제품 요약</h2><p class="muted">각 시장 Top 100 안에 들어온 K-뷰티 브랜드별 품목 수와 해당 제품의 현재 순위를 요약합니다.</p><div id="marketBreakdown" class="breakdown-grid"></div></section>
-  <section class="panel section"><h2>일별 베스트셀러 SKU 추이</h2><p class="muted">아카이브에 저장된 날짜별 K-뷰티 SKU 수입니다. 날짜가 쌓일수록 시장별 변동 추이가 길어집니다.</p><div id="skuChart" class="chart-wrap"><div class="empty">차트를 읽는 중…</div></div><div id="skuLegend" class="chart-legend"></div></section>
-  <section class="panel section"><h2>시장별 브랜드 SKU 추이</h2><p class="muted">각 시장 안에서 브랜드별 베스트셀러 SKU 개수가 날짜별로 어떻게 변했는지 보여줍니다.</p><div id="brandTrendGrid" class="trend-grid"><div class="empty">차트를 읽는 중…</div></div></section>
+  <section class="panel section"><h2 id="sku-history">일별 베스트셀러 SKU 추이</h2><p class="muted">아카이브에 저장된 날짜별 K-뷰티 SKU 수입니다. 날짜가 쌓일수록 시장별 변동 추이가 길어집니다.</p><div id="skuChart" class="chart-wrap"><div class="empty">차트를 읽는 중…</div></div><div id="skuLegend" class="chart-legend"></div></section>
+  <section class="panel section"><h2 id="brand-history">시장별 브랜드 SKU 추이</h2><p class="muted">각 시장 안에서 브랜드별 베스트셀러 SKU 개수가 날짜별로 어떻게 변했는지 보여줍니다.</p><div id="brandTrendGrid" class="trend-grid"><div class="empty">차트를 읽는 중…</div></div></section>
   <section class="panel section"><h2>브랜드별 품목 수</h2><div class="toolbar"><label for="brandMarket">시장</label><select id="brandMarket"><option value="ALL">전체</option></select></div><div id="brands" class="grid"></div></section>
   <section class="panel section"><h2>랭킹 제품</h2><div class="toolbar"><label for="productMarket">시장</label><select id="productMarket"><option value="ALL">전체</option></select><span id="productCount" class="muted"></span></div><div class="table-wrap"><table><thead><tr><th>순위</th><th>브랜드</th><th>제품명</th><th>시장</th></tr></thead><tbody id="products"></tbody></table></div></section>
   <section class="panel section"><h2>Telegram 발송 상태</h2><div id="telegram" class="muted">확인 중…</div></section><p id="error" class="error"></p>

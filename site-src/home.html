@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e2c">
+  <meta name="description" content="화장품 기업 주가, 아마존 뷰티 랭킹, 김다혜의 리포트와 데이터 아카이브를 살펴보는 K-뷰티 리서치 맵.">
+  <title>K-뷰티 리서치 맵 | 대신증권 화장품 김다혜</title>
+  <style>
+    :root{color-scheme:light;--ink:#152c2c;--muted:#506361;--line:#cedbd2;--deep:#102e2c;--paper:#f5f7f3;font-family:Inter,Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper)}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;min-height:100svh;line-height:1.55;word-break:keep-all;-webkit-font-smoothing:antialiased}
+    .wrap{width:min(1392px,calc(100% - clamp(32px,9vw,160px)));margin:auto}
+    .masthead{background:var(--deep);color:#f4f9f5}
+    .masthead .wrap{height:66px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:750;letter-spacing:-.9px}
+    .brand svg{width:24px;height:24px}.byline{font-size:13px;color:#dae9de}
+    main{padding-block:clamp(34px,7vh,82px) clamp(30px,7vh,70px)}
+    .map{isolation:isolate;position:relative;display:grid;align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(185px,.74fr) minmax(0,1fr);grid-template-rows:1fr 1fr;column-gap:clamp(34px,5.5vw,90px);row-gap:clamp(32px,5vw,74px);padding:clamp(32px,5vw,72px) clamp(20px,4vw,60px);border:1px solid var(--line);border-radius:22px;background-color:#f2f6ef;background-image:radial-gradient(circle,#a8c0b35c .9px,transparent 1px);background-size:17px 17px}
+    .links{display:contents}
+    .pathways{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+    .pathways path{stroke:#829c8b;stroke-width:1.7;stroke-linejoin:round;fill:none;vector-effect:non-scaling-stroke}
+    .hub{position:relative;z-index:1;align-self:center;justify-self:center;width:clamp(176px,17.8vw,270px);aspect-ratio:1;grid-area:1/2/3/3;display:grid;align-content:center;justify-items:center;text-align:center;color:white;border-radius:50%;background:radial-gradient(ellipse at 22% 12%,#33574b 0,transparent 70%),var(--deep);box-shadow:0 0 0 8px #edf3ea,0 0 0 9px #afc1b4,0 10px 24px #203d2e17}
+    .hub svg{width:32px;height:32px;color:#bee0b4;margin-bottom:7px}
+    h1,h2,p{margin:0}h1{font-size:clamp(29px,3.05vw,48px);font-weight:700;letter-spacing:-.075em;line-height:1.2}h1 span{display:block}
+    .card{--accent:#14614e;--tint:#e5f0e5;min-width:0;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:181px;padding:clamp(18px,2.2vw,35px);border-radius:14px;text-decoration:none;color:inherit;background:#fff;border:1px solid #cedbd2;box-shadow:0 3px 12px #19382506;transition:box-shadow .18s,border-color .18s,transform .18s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 9px 20px #173a2f16;border-color:var(--accent)}
+    .card:focus-visible{outline:3px solid #926226;outline-offset:4px}
+    .prices{grid-area:1/1}.rankings{grid-area:1/3;--accent:#8a532b;--tint:#f5eddf}
+    .research{grid-area:2/1;--accent:#424f78;--tint:#ebedf5}.archive{grid-area:2/3;--accent:#526e59;--tint:#edf1e7}
+    .icon{display:grid;place-items:center;width:41px;height:41px;background:var(--tint);color:var(--accent);border-radius:10px;margin-bottom:14px}
+    .icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .arrow{width:22px;height:22px;position:absolute;right:20px;top:20px;color:#738079;transition:transform .18s,color .18s}
+    .card:hover .arrow,.card:focus-visible .arrow{transform:translateX(3px);color:var(--accent)}
+    h2{font-size:clamp(20px,1.7vw,28px);letter-spacing:-.065em;font-weight:720;line-height:1.3}
+    .card p{margin-top:7px;font-size:clamp(13px,1vw,15px);color:var(--muted);letter-spacing:-.025em;line-height:1.65}
+    @media(max-width:930px) and (min-width:761px){.wrap{width:calc(100% - 30px)}.map{padding-inline:22px;column-gap:25px;grid-template-columns:minmax(0,1fr) 156px minmax(0,1fr)}.hub{width:154px}.hub svg{width:24px;height:24px}.card{min-height:175px;padding:18px}.arrow{right:14px;top:14px}}
+    @media(max-width:760px){main{padding-block:24px}.wrap{width:calc(100% - 32px)}.masthead .wrap{height:53px}.brand{font-size:16px}.byline{font-size:12px}.map{display:block;padding:21px 18px 18px;border-radius:16px}.pathways{display:none}.hub{position:relative;z-index:0;display:flex;align-items:center;justify-content:flex-start;gap:12px;text-align:left;width:auto;aspect-ratio:auto;padding:4px 1px 21px;border-radius:0;color:var(--ink);background:none;box-shadow:none}.hub svg{margin:0;width:34px;height:34px;color:#476858}h1{font-size:31px;letter-spacing:-.07em}h1 span{display:inline}h1 span+span::before{content:' '}.links{position:relative;display:grid;gap:12px;padding-left:14px}.links::before{content:'';position:absolute;top:0;left:0;bottom:50px;border-left:1.5px solid #92aa98}.card{grid-area:auto;display:grid;grid-template-columns:39px minmax(0,1fr) 17px;align-content:center;align-items:center;gap:3px 12px;min-height:97px;padding:15px 12px;border-radius:10px}.card::before{content:'';position:absolute;top:50%;left:-15px;width:14px;border-top:1.5px solid #92aa98}.icon{margin:0;width:38px;height:38px;grid-area:1/1/3/2}.arrow{position:static;grid-area:1/3/3/4;width:17px;height:17px}h2{grid-area:1/2;font-size:19px}.card p{grid-area:2/2;font-size:12px;margin:0}.card:hover{transform:none}}
+    @media(max-width:400px){.wrap{width:calc(100% - 20px)}.map{padding:18px 10px 12px}.byline{font-size:11px}.card{gap:3px 8px;padding-inline:9px}.links{padding-left:9px}.card::before{left:-10px;width:9px}.brand{gap:6px}}
+    .rankings .category-link{color:inherit;text-decoration:none}
+    .rankings .category-link::after{content:"";position:absolute;inset:0;border-radius:14px}
+    .rankings .category-link:focus-visible::after{outline:3px solid #926226;outline-offset:4px}
+    .comparison-link{position:relative;z-index:1;align-self:flex-start;margin-top:10px;color:#784422;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:760px){.rankings .comparison-link{grid-column:2/4;margin-top:2px;font-size:12px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="masthead"><div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 8l5 5 7-10M3 22l6-9 5 5 7-10" fill="none" stroke="#bfdfad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></svg>
+      K-뷰티 트래킹
+    </div>
+    <p class="byline">대신증권 화장품 김다혜</p>
+  </div></header>
+  <main class="wrap">
+    <section class="map" aria-labelledby="map-title">
+      <svg class="pathways" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M500 250H427Q419 250 413 241L365 161Q360 153 349 153H260 M500 250H427Q419 250 413 259L365 339Q360 347 349 347H260 M500 250H573Q581 250 587 241L635 161Q640 153 651 153H740 M500 250H573Q581 250 587 259L635 339Q640 347 651 347H740"/>
+      </svg>
+      <div class="hub">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" stroke="currentColor" opacity=".55" fill="none"/><path d="m25.5 11.5-3.3 11-8.5 6.1 3.2-11z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="1.4" fill="currentColor"/></svg>
+        <h1 id="map-title"><span>K-뷰티</span><span>리서치 맵</span></h1>
+      </div>
+      <nav class="links" aria-label="리서치 카테고리">
+        <a class="card prices" href="./stock-prices/">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4v16h18M6 15l4-5 3 2 6-7M16 5h3v3"/></svg></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          <h2>주요 기업 주가 추이</h2>
+          <p>국내외 뷰티 기업의 주가와 기간 수익률을 비교합니다.</p>
+        </a>
+        <div class="card rankings">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20V9h5v11m2 0V4h5v16m2 0v-8h4v8M2 20h20"/></svg></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          <h2><a class="category-link" href="./dashboard/">아마존 랭킹</a></h2>
+          <p>6개국 아마존 뷰티 Top 100 진입 현황을 확인합니다.</p>
+          <a class="comparison-link" href="./brand-rankings/">글로벌·K-뷰티 브랜드별 SKU 비교 ↗</a>
+        </div>
+        <a class="card research" href="./research-archive/#archive">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 12h8m-8 4h6"/></svg></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          <h2>내 리포트</h2>
+          <p>김다혜가 작성해 공개한 화장품 산업·기업 자료와 요약을 모아 봅니다.</p>
+        </a>
+        <a class="card archive" href="./archives/">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v4H3zM5 8v12h14V8m-9 3h4"/></svg></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          <h2>데이터 아카이브·요약</h2>
+          <p>축적한 데이터와 주요 내용을 정리한 요약 자료를 살펴봅니다.</p>
+        </a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
