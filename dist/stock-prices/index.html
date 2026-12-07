@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#153331">
+  <meta name="description" content="한국과 글로벌 뷰티 기업의 종가와 기간 수익률을 비교합니다.">
+  <title>글로벌 뷰티 주가 | K-뷰티 트래킹</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="sitebar"><div class="wrap bar-inner">
+    <a href="../dashboard/" class="brand" aria-label="K-뷰티 트래킹 대시보드로 이동"><i class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></i>K-뷰티 트래킹</a>
+    <a class="back" href="../dashboard/">아마존 대시보드 <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main class="wrap">
+    <div class="mast">
+      <div><h1>글로벌 뷰티 주가</h1><p>국내외 뷰티 기업의 종가와 기간 수익률을 비교합니다.</p></div>
+      <div class="asof"><small>최근 데이터 갱신</small><strong id="updated-at">—</strong></div>
+    </div>
+    <noscript>차트와 종목 목록을 보려면 JavaScript를 활성화해 주세요.</noscript>
+    <div id="alert" class="notice" role="status" hidden></div>
+    <div class="layout">
+      <aside class="rail panel" aria-labelledby="list-title">
+        <div class="rail-head"><h2 id="list-title">비교 종목</h2><span id="picked">0개 선택</span></div>
+        <div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="기업명 또는 티커" aria-label="기업명 또는 티커 검색" autocomplete="off"></div>
+        <label class="market-filter">시장<select id="region"><option value="">전체 시장</option></select></label>
+        <div class="choices" role="group" aria-label="비교할 기업 선택" id="choices"></div>
+        <div class="rail-actions"><button id="select-visible" type="button">검색 결과 선택</button><button id="clear" type="button">전체 해제</button></div>
+      </aside>
+      <section class="panel compare" aria-labelledby="compare-title">
+        <div class="section-top"><div><h2 id="compare-title">누적 수익률 비교</h2><p>시작점 100 · 현지 통화 기준</p></div>
+          <div class="seg" role="group" aria-label="조회 기간" id="periods">
+            <button data-period="YTD" aria-pressed="true">YTD</button><button data-period="3Y" aria-pressed="false">3년</button><button data-period="5Y" aria-pressed="false">5년</button>
+          </div>
+        </div>
+        <div id="compare-range" class="range"></div>
+        <div class="chart" id="compare-chart" aria-label="기간별 누적 수익률 비교 차트"></div>
+        <div class="legend" id="compare-legend"></div>
+      </section>
+    </div>
+    <section class="panel raw" aria-labelledby="raw-title">
+      <div class="section-top"><div><h2 id="raw-title">개별 종목 주가</h2><p id="raw-meta">거래일별 종가 · 현지 통화 기준</p></div>
+        <label class="stock-select">종목<select id="raw-symbol" aria-label="개별 주가 조회 종목"></select></label>
+      </div>
+      <div class="raw-head"><strong id="raw-price">—</strong><span id="raw-last"></span></div>
+      <div class="chart" id="raw-chart" aria-label="개별 종목 종가 차트"></div>
+      <p class="method">개별 차트는 Yahoo Finance에서 수록한 현지 통화 종가를 표시합니다.</p>
+    </section>
+    <section class="panel table-panel" aria-labelledby="returns-title">
+      <div class="section-top"><div><h2 id="returns-title">선택 종목 수익률</h2><p id="table-caption">비교 기간의 기준 종가와 최근 종가</p></div></div>
+      <div class="table-scroll"><table aria-labelledby="returns-title"><thead><tr><th>기업</th><th>기준 거래일</th><th>기준 종가</th><th>최근 거래일</th><th>최근 종가</th><th>기간 수익률</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <p class="method">YTD는 전년 말, 3년·5년은 해당 기준일 또는 그 이전의 마지막 거래일 종가를 100으로 잡습니다. 기간 중 데이터가 시작된 기업은 첫 수록 거래일이 기준입니다. 수익률에는 확인된 주식 분할을 반영하고, 환율과 현금배당은 반영하지 않습니다.</p>
+    </section>
+  </main>
+</body>
+</html>

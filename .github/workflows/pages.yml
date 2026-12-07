@@ -4,6 +4,13 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+    inputs:
+      refresh_prices:
+        description: 'Collect latest completed Yahoo Finance sessions'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '22 8,22 * * 1-5'
 
 permissions:
   contents: read
@@ -15,11 +22,47 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  update-prices:
+    if: github.event_name == 'schedule' || inputs.refresh_prices == true || contains(github.event.head_commit.message, '[refresh-prices]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Update daily close history
+        id: collect
+        continue-on-error: true
+        run: node scripts/update-stock-prices.mjs
+      - name: Save new trading sessions
+        run: |
+          git add -- dist/stock-prices/data/
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Append daily beauty stock closes"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Report incomplete collection
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
   build:
+    needs: update-prices
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Link stock charts from the current Amazon dashboard
+        run: node scripts/link-stock-dashboard.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
@@ -31,6 +74,7 @@ jobs:
 
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
