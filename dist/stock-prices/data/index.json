@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:01:22.574Z",
+  "updatedAt": "2026-12-08T07:46:39.902Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -250,8 +250,8 @@
       "timezone": "America/New_York",
       "sourceName": "The Estée Lauder Companies Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1284
+      "lastDate": "2026-12-07",
+      "count": 1285
     },
     {
       "symbol": "COTY",
@@ -264,8 +264,8 @@
       "timezone": "America/New_York",
       "sourceName": "Coty Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1284
+      "lastDate": "2026-12-07",
+      "count": 1285
     },
     {
       "symbol": "ELF",
@@ -278,8 +278,8 @@
       "timezone": "America/New_York",
       "sourceName": "e.l.f. Beauty, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1284
+      "lastDate": "2026-12-07",
+      "count": 1285
     },
     {
       "symbol": "ULTA",
@@ -292,8 +292,8 @@
       "timezone": "America/New_York",
       "sourceName": "Ulta Beauty, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1284
+      "lastDate": "2026-12-07",
+      "count": 1285
     },
     {
       "symbol": "OR.PA",
@@ -362,8 +362,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Shiseido Company, Limited",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-07",
-      "count": 1250
+      "lastDate": "2026-12-08",
+      "count": 1251
     },
     {
       "symbol": "4452.T",
@@ -376,8 +376,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Kao Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-07",
-      "count": 1250
+      "lastDate": "2026-12-08",
+      "count": 1251
     },
     {
       "symbol": "4922.T",
@@ -390,8 +390,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "KOSE Holdings Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-07",
-      "count": 1250
+      "lastDate": "2026-12-08",
+      "count": 1251
     },
     {
       "symbol": "4927.T",
@@ -404,8 +404,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Pola Orbis Holdings Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-07",
-      "count": 1250
+      "lastDate": "2026-12-08",
+      "count": 1251
     },
     {
       "symbol": "603605.SS",
@@ -418,8 +418,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Proya Cosmetics Co.,Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-07",
-      "count": 1242
+      "lastDate": "2026-12-08",
+      "count": 1243
     },
     {
       "symbol": "600315.SS",
@@ -432,8 +432,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Shanghai Jahwa United Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-07",
-      "count": 1242
+      "lastDate": "2026-12-08",
+      "count": 1243
     }
   ]
 }
