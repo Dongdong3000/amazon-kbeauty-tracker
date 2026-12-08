@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:46:39.902Z",
+  "updatedAt": "2026-12-08T20:37:24.135Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -306,8 +306,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "L'Oréal S.A.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1311
+      "lastDate": "2026-12-08",
+      "count": 1313
     },
     {
       "symbol": "MC.PA",
@@ -320,8 +320,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1311
+      "lastDate": "2026-12-08",
+      "count": 1313
     },
     {
       "symbol": "BEI.DE",
@@ -334,8 +334,8 @@
       "timezone": "Europe/Berlin",
       "sourceName": "Beiersdorf Aktiengesellschaft",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-04",
-      "count": 1305
+      "lastDate": "2026-12-08",
+      "count": 1307
     },
     {
       "symbol": "ICOS.MI",
@@ -348,8 +348,8 @@
       "timezone": "Europe/Rome",
       "sourceName": "Intercos S.p.A.",
       "firstDate": "2021-11-11",
-      "lastDate": "2026-12-04",
-      "count": 1288
+      "lastDate": "2026-12-08",
+      "count": 1290
     },
     {
       "symbol": "4911.T",
