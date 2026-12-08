@@ -13,12 +13,12 @@ async function showPreview() {
   const result = await loadRanking(latest);
   const complete = markets.filter(code => result.markets[code]?.status === 'full').length;
   const unknown = markets.reduce((sum, code) => sum + (result.markets[code]?.unclassified || 0), 0);
-  const summary = [latest, '국가별 SKU 합계 상위 5개 브랜드', '100개 순위 수집 ' + complete + '/6개국'];
+  const summary = [latest, '국가별 SKU 합계 상위 10개 브랜드', '100개 순위 수집 ' + complete + '/6개국'];
   if (unknown) summary.push('브랜드 미확인 ' + unknown + '개 제외');
   if (complete < 6) summary.push('일부 시장은 수집분만 합산');
   note.textContent = summary.join(' · ');
   const body = wrapper.querySelector('tbody');
-  for (const row of result.rows.slice(0, 5)) {
+  for (const row of result.rows.slice(0, 10)) {
     const tr = body.insertRow();
     const korean = row.group === 'K-뷰티';
     if (korean) tr.style.backgroundColor = '#e6f1e9';
