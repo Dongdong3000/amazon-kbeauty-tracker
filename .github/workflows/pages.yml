@@ -11,6 +11,7 @@ on:
         default: false
   schedule:
     - cron: '22 8,22 * * 1-5'
+    - cron: '15 0,12 * * *'
 
 permissions:
   contents: read
@@ -23,7 +24,7 @@ concurrency:
 
 jobs:
   update-prices:
-    if: github.event_name == 'schedule' || inputs.refresh_prices == true || contains(github.event.head_commit.message, '[refresh-prices]')
+    if: (github.event_name == 'schedule' && github.event.schedule == '22 8,22 * * 1-5') || inputs.refresh_prices == true || contains(github.event.head_commit.message, '[refresh-prices]')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -56,11 +57,32 @@ jobs:
     needs: update-prices
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sync public Telegram news clippings
+        if: github.event_name == 'schedule'
+        run: node scripts/sync-news-clippings.mjs
+      - name: Archive new clippings
+        if: github.event_name == 'schedule'
+        run: |
+          git add -- dist/research-archive/data/news-clippings.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Archive Telegram daily news clippings"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - name: Build the dashboard home and connect the latest Amazon archive
         run: node scripts/prepare-dashboard.mjs
       - name: Configure Pages

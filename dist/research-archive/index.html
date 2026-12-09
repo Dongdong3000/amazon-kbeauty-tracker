@@ -33,6 +33,27 @@
     .view-header{min-height:224px}
     @media(max-width:760px){.view-header h1,.archive-hero h1{white-space:normal}}
   </style>
+  <style id="news-clippings-theme">
+    .news-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:18px 0 12px}
+    .news-tools input{flex:1;min-width:230px;padding:12px 14px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);font-size:13px}
+    .news-tools button{padding:11px 14px;border:1px solid #b9cdf0;border-radius:10px;background:#edf4ff;color:#2459b3;font-size:12px;font-weight:800}
+    .news-count{color:var(--muted);font-size:12px}
+    .news-day{margin-top:14px;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 7px 18px rgba(35,60,103,.045)}
+    .news-day>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 20px;cursor:pointer;list-style:none;font-size:17px;font-weight:800}
+    .news-day>summary::-webkit-details-marker{display:none}
+    .news-day>summary small{color:#526b94;font-size:12px;font-weight:700}
+    .news-day[open]>summary{border-bottom:1px solid var(--line)}
+    .news-day-body{padding:0 20px 20px}
+    .news-article{padding:17px 0;border-bottom:1px solid #edf0f4}
+    .news-article:last-of-type{border-bottom:0}
+    .news-article h3{margin:0 0 7px;font-size:15px;line-height:1.55;letter-spacing:-.025em}
+    .news-article h3 a{color:var(--ink);text-decoration:none}
+    .news-article h3 a:hover{color:#2459b3;text-decoration:underline}
+    .news-article p{margin:3px 0;color:var(--muted);font-size:12px;line-height:1.65}
+    .news-article>a,.news-post-link{display:inline-block;margin-top:8px;color:#2459b3;font-size:12px;font-weight:700;text-decoration:none}
+    .news-post-link{margin-top:2px;padding-top:12px;border-top:1px solid #edf0f4}
+    @media(max-width:760px){.news-day>summary{padding:15px}.news-day-body{padding:0 15px 15px}}
+  </style>
 </head>
 <body>
 <main class="shell">
@@ -57,7 +78,7 @@
     </section>
     <section class="section"><div class="archive-heading"><h2>공개 리서치 메모</h2></div><div class="public-grid" id="archive-grid"></div></section>
   </section>
-  <section class="view" id="view-news" hidden><div class="view-header"><div><p class="eyebrow">DAILY SIGNALS</p><h1>데일리 뉴스 <em>클리핑</em></h1><p class="intro">공개하기로 한 뉴스와 시장 신호만 외부에 표시됩니다.</p></div><button class="back-link" data-view="dashboard">← 대시보드</button></div><section class="section"><div class="notice"><strong>공개 뉴스 클리핑</strong>현재 공개 공유본에는 개인 작업 중인 뉴스 클리핑을 노출하지 않습니다. 최신 공개 자료가 추가되면 이 공간에서 조회할 수 있습니다.</div></section></section>
+  <section class="view" id="view-news" hidden><div class="view-header"><div><p class="eyebrow">DAILY SIGNALS</p><h1>데일리 뉴스 <em>클리핑</em></h1><p class="intro">텔레그램 채널에 게시한 클리핑의 기사 제목, 요약과 링크를 날짜별로 보관합니다.</p></div><button class="back-link" data-view="dashboard">← 대시보드</button></div><section class="section"><div class="archive-heading"><div><p class="eyebrow">TELEGRAM ARCHIVE</p><h2>날짜별 클리핑</h2></div><span class="news-count" id="news-count">불러오는 중</span></div><div class="news-tools"><input id="news-search" type="search" placeholder="기사 제목·요약 검색" aria-label="뉴스 클리핑 검색"><button id="news-refresh" type="button">새로고침</button></div><div id="news-list" aria-live="polite"><div class="notice">클리핑을 불러오는 중입니다.</div></div></section></section>
   <footer><span class="footer-mark">D</span><p>대신증권 화장품 김다혜 · Public read-only archive.</p></footer>
 </main>
 <script>
@@ -86,6 +107,10 @@
       trackerRequested = true;
       loadSnapshots();
     }
+    if (view === 'news' && !newsRequested) {
+      newsRequested = true;
+      loadNewsClippings();
+    }
   }
   document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => {
     if (location.hash.slice(1) === button.dataset.view) openLinkedView();
@@ -93,6 +118,22 @@
   }));
   window.addEventListener('hashchange', openLinkedView);
   function renderPublicCards(){const html=publicReports.map(([tag,title,summary])=>`<article class="public-card"><span>${tag}</span><h3>${title}</h3><p>${summary}</p></article>`).join('');document.querySelector('#notes-grid').innerHTML=html;document.querySelector('#archive-grid').innerHTML=html}
+  let newsRequested=false, newsClippings=[];
+  const safeNewsUrl=value=>{try{const url=new URL(value);return ['http:','https:'].includes(url.protocol)?url.href:''}catch{return ''}};
+  function renderNewsClippings(){
+    const query=document.querySelector('#news-search').value.trim().toLocaleLowerCase();
+    const filtered=newsClippings.map(clipping=>({...clipping,articles:(clipping.articles||[]).filter(article=>!query||[article.title,...(article.summaries||[])].join(' ').toLocaleLowerCase().includes(query))})).filter(clipping=>clipping.articles.length);
+    const count=filtered.reduce((total,clipping)=>total+clipping.articles.length,0);
+    document.querySelector('#news-count').textContent=`${filtered.length}일 · 기사 ${count}건`;
+    document.querySelector('#news-list').innerHTML=filtered.map((clipping,index)=>`<details class="news-day" ${index===0?'open':''}><summary><span>${esc(fmt(clipping.date))}</span><small>${clipping.articles.length}건 ▾</small></summary><div class="news-day-body">${clipping.articles.map(article=>{const url=safeNewsUrl(article.url);return `<article class="news-article"><h3>${url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(article.title)}</a>`:esc(article.title)}</h3>${(article.summaries||[]).map(summary=>`<p>-${esc(summary)}</p>`).join('')}${url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">기사 보기 ↗</a>`:''}</article>`}).join('')}${safeNewsUrl(clipping.message_url)?`<a class="news-post-link" href="${esc(clipping.message_url)}" target="_blank" rel="noopener noreferrer">텔레그램 게시물 ↗</a>`:''}</div></details>`).join('')||'<div class="notice">일치하는 클리핑이 없습니다.</div>';
+  }
+  async function loadNewsClippings(){
+    document.querySelector('#news-count').textContent='불러오는 중';
+    try{const response=await fetch('./data/news-clippings.json',{cache:'no-store'});if(!response.ok)throw new Error();const data=await response.json();newsClippings=(data.clippings||[]).sort((a,b)=>b.date.localeCompare(a.date)||b.message_id-a.message_id);renderNewsClippings()}
+    catch{document.querySelector('#news-count').textContent='불러오기 실패';document.querySelector('#news-list').innerHTML='<div class="notice">클리핑을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</div>'}
+  }
+  document.querySelector('#news-search').addEventListener('input',renderNewsClippings);
+  document.querySelector('#news-refresh').addEventListener('click',loadNewsClippings);
   function currentProducts(){return (snapshots[activeDate]?.[activeMarket]?.products||[]).filter(product=>product.canonical_brand).sort((a,b)=>a.rank-b.rank)}
   function renderMix(products){const counts={};products.forEach(product=>counts[product.canonical_brand]=(counts[product.canonical_brand]||0)+1);document.querySelector('#mix-market').textContent=`${marketLabels[activeMarket]} · ${fmt(activeDate)}`;document.querySelector('#mix-grid').innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([brand,count],index)=>`<article class="mix-card"><span>${String(index+1).padStart(2,'0')}</span><strong>${esc(brand)}</strong><b>${count}<small> SKU</small></b></article>`).join('')||'<div class="empty">표시할 브랜드 품목이 없습니다.</div>'}
   function renderTrendCharts(){const rows=dates.map(date=>{const brandCounts={};marketOrder.forEach(code=>{const counts={};(snapshots[date]?.[code]?.products||[]).filter(product=>product.canonical_brand).forEach(product=>counts[product.canonical_brand]=(counts[product.canonical_brand]||0)+1);brandCounts[code]=counts});return {date,brandCounts}});document.querySelector('#trend-grid').innerHTML=marketOrder.map(code=>{const brands=[...new Set(rows.flatMap(row=>Object.keys(row.brandCounts[code]||{})))].sort((a,b)=>(rows.at(-1)?.brandCounts?.[code]?.[b]||0)-(rows.at(-1)?.brandCounts?.[code]?.[a]||0)||a.localeCompare(b));if(!brands.length)return`<article class="trend-card"><h4>${marketLabels[code]}</h4><div class="empty">저장된 브랜드 데이터가 없습니다.</div></article>`;const width=Math.max(560,rows.length*108),height=220,left=32,right=12,top=14,bottom=32,plotWidth=width-left-right,plotHeight=height-top-bottom,max=Math.max(1,...rows.flatMap(row=>brands.map(brand=>row.brandCounts?.[code]?.[brand]||0))),x=i=>left+(rows.length===1?plotWidth/2:i*plotWidth/(rows.length-1)),y=value=>top+plotHeight-(value/max)*plotHeight;let svg=`<svg class="brand-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(marketLabels[code])} 브랜드별 SKU 추이">`;svg+=[0,max/2,max].map(value=>`<line class="gridline" x1="${left}" x2="${width-right}" y1="${y(value)}" y2="${y(value)}"></line><text class="chart-label" x="${left-7}" y="${y(value)+4}" text-anchor="end">${Math.round(value)}</text>`).join('');svg+=rows.map((row,index)=>`<text class="chart-label" x="${x(index)}" y="${height-10}" text-anchor="middle">${esc(row.date.slice(5))}</text>`).join('');brands.forEach((brand,index)=>{const color=palette[index%palette.length],points=rows.map((row,i)=>Number.isFinite(row.brandCounts?.[code]?.[brand])?`${x(i)},${y(row.brandCounts[code][brand])}`:null).filter(Boolean);svg+=`<polyline class="line" stroke="${color}" points="${points.join(' ')}"></polyline>`;rows.forEach((row,i)=>{const value=row.brandCounts?.[code]?.[brand];if(Number.isFinite(value))svg+=`<circle class="dot" fill="${color}" cx="${x(i)}" cy="${y(value)}" r="3.5"></circle>`})});svg+='</svg>';const legend=brands.map((brand,index)=>`<span><i style="background:${palette[index%palette.length]}"></i>${esc(brand)} · 최신 ${rows.at(-1)?.brandCounts?.[code]?.[brand]??'—'}</span>`).join('');return`<article class="trend-card"><h4>${marketLabels[code]}</h4><div class="chart-scroll">${svg}</div><div class="legend">${legend}</div></article>`}).join('')}
