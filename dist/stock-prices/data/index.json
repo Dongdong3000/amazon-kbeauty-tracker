@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:32:32.875Z",
+  "updatedAt": "2026-12-11T01:42:07.320Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -12,8 +12,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "Cosmax, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     },
     {
       "symbol": "278470.KS",
@@ -26,8 +26,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "APR Co., Ltd.",
       "firstDate": "2024-02-27",
-      "lastDate": "2026-12-09",
-      "count": 668
+      "lastDate": "2026-12-10",
+      "count": 669
     },
     {
       "symbol": "161890.KS",
@@ -40,8 +40,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "Kolmar Korea Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1239
+      "lastDate": "2026-12-10",
+      "count": 1240
     },
     {
       "symbol": "090430.KS",
@@ -54,8 +54,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "Amorepacific Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1243
+      "lastDate": "2026-12-10",
+      "count": 1244
     },
     {
       "symbol": "051900.KS",
@@ -68,8 +68,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "LG H&H Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1241
+      "lastDate": "2026-12-10",
+      "count": 1242
     },
     {
       "symbol": "483650.KS",
@@ -82,8 +82,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "d'Alba Global Co., Ltd.",
       "firstDate": "2025-05-23",
-      "lastDate": "2026-12-09",
-      "count": 378
+      "lastDate": "2026-12-10",
+      "count": 379
     },
     {
       "symbol": "002790.KS",
@@ -96,8 +96,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "AMOREPACIFIC Holdings Corp.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1243
+      "lastDate": "2026-12-10",
+      "count": 1244
     },
     {
       "symbol": "018250.KS",
@@ -110,8 +110,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "Aekyung Industrial Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1245
+      "lastDate": "2026-12-10",
+      "count": 1246
     },
     {
       "symbol": "251970.KQ",
@@ -124,8 +124,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "Pum-Tech Korea Co., Ltd",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1246
+      "lastDate": "2026-12-10",
+      "count": 1247
     },
     {
       "symbol": "241710.KQ",
@@ -138,8 +138,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "Cosmecca Korea Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1241
+      "lastDate": "2026-12-10",
+      "count": 1242
     },
     {
       "symbol": "257720.KQ",
@@ -152,8 +152,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "SILICON2 Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     },
     {
       "symbol": "214150.KQ",
@@ -166,8 +166,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "CLASSYS Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1239
+      "lastDate": "2026-12-10",
+      "count": 1240
     },
     {
       "symbol": "214450.KQ",
@@ -180,8 +180,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "PharmaResearch Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     },
     {
       "symbol": "018290.KQ",
@@ -194,8 +194,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "VT Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1242
+      "lastDate": "2026-12-10",
+      "count": 1243
     },
     {
       "symbol": "237880.KQ",
@@ -208,8 +208,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "CLIO Cosmetics Co.,Ltd",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     },
     {
       "symbol": "114840.KQ",
@@ -222,8 +222,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "iFamilySC Co., Ltd.",
       "firstDate": "2021-10-28",
-      "lastDate": "2026-12-09",
-      "count": 1241
+      "lastDate": "2026-12-10",
+      "count": 1242
     },
     {
       "symbol": "352480.KQ",
@@ -236,8 +236,8 @@
       "timezone": "Asia/Seoul",
       "sourceName": "C&C International Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     },
     {
       "symbol": "EL",
@@ -306,8 +306,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "L'Oréal S.A.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-08",
-      "count": 1313
+      "lastDate": "2026-12-09",
+      "count": 1314
     },
     {
       "symbol": "MC.PA",
@@ -320,8 +320,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-08",
-      "count": 1313
+      "lastDate": "2026-12-09",
+      "count": 1314
     },
     {
       "symbol": "BEI.DE",
@@ -334,8 +334,8 @@
       "timezone": "Europe/Berlin",
       "sourceName": "Beiersdorf Aktiengesellschaft",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-08",
-      "count": 1307
+      "lastDate": "2026-12-09",
+      "count": 1308
     },
     {
       "symbol": "ICOS.MI",
@@ -348,8 +348,8 @@
       "timezone": "Europe/Rome",
       "sourceName": "Intercos S.p.A.",
       "firstDate": "2021-11-11",
-      "lastDate": "2026-12-08",
-      "count": 1290
+      "lastDate": "2026-12-09",
+      "count": 1291
     },
     {
       "symbol": "4911.T",
@@ -362,8 +362,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Shiseido Company, Limited",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1252
+      "lastDate": "2026-12-10",
+      "count": 1253
     },
     {
       "symbol": "4452.T",
@@ -376,8 +376,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Kao Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1252
+      "lastDate": "2026-12-10",
+      "count": 1253
     },
     {
       "symbol": "4922.T",
@@ -390,8 +390,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "KOSE Holdings Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1252
+      "lastDate": "2026-12-10",
+      "count": 1253
     },
     {
       "symbol": "4927.T",
@@ -404,8 +404,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Pola Orbis Holdings Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1252
+      "lastDate": "2026-12-10",
+      "count": 1253
     },
     {
       "symbol": "603605.SS",
@@ -418,8 +418,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Proya Cosmetics Co.,Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     },
     {
       "symbol": "600315.SS",
@@ -432,8 +432,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Shanghai Jahwa United Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-09",
-      "count": 1244
+      "lastDate": "2026-12-10",
+      "count": 1245
     }
   ]
 }
