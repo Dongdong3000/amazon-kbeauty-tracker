@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:48:46.348Z",
+  "updatedAt": "2026-12-16T19:00:06.884Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -250,8 +250,8 @@
       "timezone": "America/New_York",
       "sourceName": "The Estée Lauder Companies Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1290
+      "lastDate": "2026-12-15",
+      "count": 1291
     },
     {
       "symbol": "COTY",
@@ -264,8 +264,8 @@
       "timezone": "America/New_York",
       "sourceName": "Coty Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1290
+      "lastDate": "2026-12-15",
+      "count": 1291
     },
     {
       "symbol": "ELF",
@@ -278,8 +278,8 @@
       "timezone": "America/New_York",
       "sourceName": "e.l.f. Beauty, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1290
+      "lastDate": "2026-12-15",
+      "count": 1291
     },
     {
       "symbol": "ULTA",
@@ -292,8 +292,8 @@
       "timezone": "America/New_York",
       "sourceName": "Ulta Beauty, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1290
+      "lastDate": "2026-12-15",
+      "count": 1291
     },
     {
       "symbol": "OR.PA",
@@ -306,8 +306,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "L'Oréal S.A.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1317
+      "lastDate": "2026-12-16",
+      "count": 1319
     },
     {
       "symbol": "MC.PA",
@@ -320,8 +320,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1317
+      "lastDate": "2026-12-16",
+      "count": 1319
     },
     {
       "symbol": "BEI.DE",
@@ -334,8 +334,8 @@
       "timezone": "Europe/Berlin",
       "sourceName": "Beiersdorf Aktiengesellschaft",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-14",
-      "count": 1311
+      "lastDate": "2026-12-16",
+      "count": 1313
     },
     {
       "symbol": "ICOS.MI",
@@ -348,8 +348,8 @@
       "timezone": "Europe/Rome",
       "sourceName": "Intercos S.p.A.",
       "firstDate": "2021-11-11",
-      "lastDate": "2026-12-14",
-      "count": 1294
+      "lastDate": "2026-12-16",
+      "count": 1296
     },
     {
       "symbol": "4911.T",
@@ -362,8 +362,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Shiseido Company, Limited",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-15",
-      "count": 1256
+      "lastDate": "2026-12-16",
+      "count": 1257
     },
     {
       "symbol": "4452.T",
@@ -376,8 +376,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Kao Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-15",
-      "count": 1256
+      "lastDate": "2026-12-16",
+      "count": 1257
     },
     {
       "symbol": "4922.T",
@@ -390,8 +390,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "KOSE Holdings Corporation",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-15",
-      "count": 1256
+      "lastDate": "2026-12-16",
+      "count": 1257
     },
     {
       "symbol": "4927.T",
@@ -404,8 +404,8 @@
       "timezone": "Asia/Tokyo",
       "sourceName": "Pola Orbis Holdings Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-15",
-      "count": 1256
+      "lastDate": "2026-12-16",
+      "count": 1257
     },
     {
       "symbol": "603605.SS",
@@ -418,8 +418,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Proya Cosmetics Co.,Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-15",
-      "count": 1248
+      "lastDate": "2026-12-16",
+      "count": 1249
     },
     {
       "symbol": "600315.SS",
@@ -432,8 +432,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Shanghai Jahwa United Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-15",
-      "count": 1248
+      "lastDate": "2026-12-16",
+      "count": 1249
     }
   ]
 }
