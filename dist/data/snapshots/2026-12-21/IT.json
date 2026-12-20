@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-20T20:36:42.471Z",
+  "collected_at_utc": "2026-12-20T20:52:49.118Z",
   "market_code": "IT",
   "complete": true,
   "checked_ranks": 100,
@@ -539,7 +539,10 @@
       "title": "WALTZ7 Shower Bomb Set, 16 Pieces with 8 Fragrances, Aromatherapy Shower Tablets with Natural Essential Oils, Wellness Gift Set, Austrian Quality Brand",
       "url": "https://www.amazon.it/dp/B07B4J4RW7",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "WALTZ 7",
+      "store_brand": "WALTZ 7",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.it/-/en/stores/WALTZ7/page/0A63141C-DCC5-4B32-BADC-A9B68E2549A4?lp_asin=B07B4J4RW7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 68,
@@ -643,7 +646,10 @@
       "title": "MUGLER Alien Eau de Parfum for Women, Amber, Woody and Floral, Extraordinary Fragrance, Refillable | Gelsomino Sambac, Cashmeran e Ambra Bianca, Iconica Fragranza Ricaricabile, Solare, Misteriosa, Avvolgente",
       "url": "https://www.amazon.it/dp/B08ZXY1B7H",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Mugler",
+      "store_brand": "Mugler",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.de/-/en/stores/Mugler/page/16627A86-5F12-41FD-B2DC-ED39F0034BA4?lp_asin=B08ZXY1B7H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 81,
@@ -747,7 +753,10 @@
       "title": "Beakey Make Up Brushes Set, 10 Makeup Brushes with 2 Face Sponges | Soft Synthetic Bristles, Foundation Brushes, Powder, Blush and Eyes, for Daily Face Makeup",
       "url": "https://www.amazon.it/dp/B01F36JBDM",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "BEAKEY",
+      "store_brand": "BEAKEY",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/BEAKEY/page/2CEC8A03-E706-4D0C-B186-795814E19AD5?lp_asin=B01F36JBDM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 94,

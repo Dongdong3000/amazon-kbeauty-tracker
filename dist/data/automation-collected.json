@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "collected_at_kst": "2026-12-21 05:36:41",
+  "collected_at_kst": "2026-12-21 05:52:44",
   "source": "Local scheduled Playwright browser; no Codex Browser Use dependency",
   "markets": [
     {
@@ -110,7 +110,7 @@
         100
       ],
       "fresh_complete": true,
-      "preserved_from_earlier_run": false,
+      "preserved_from_earlier_run": true,
       "attempts": 1,
       "error": null,
       "collected_at_kst": "2026-12-21 05:30:40",
@@ -153,7 +153,10 @@
           "title": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
           "url": "https://www.amazon.com/dp/B074PVTPBW",
           "canonical_brand": null,
-          "brand": "Hero Cosmetics"
+          "brand": "Mighty Patch",
+          "store_brand": "Mighty Patch",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/HeroCosmetics/page/FACECC10-A0DD-4CB4-A4AE-329E2E6E6D61?lp_asin=B074PVTPBW&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 6,
@@ -249,7 +252,10 @@
           "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Accessories,Personal Care Tools,Travel Nail Care Tools Kit,Gifts for Men Women",
           "url": "https://www.amazon.com/dp/B07GGR1N4Y",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Aceoce",
+          "store_brand": "Aceoce",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/ProfessionalManicureSet/page/D64B2974-66CA-47F2-AAB5-6F5AAC60BB95?lp_asin=B07GGR1N4Y&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 18,
@@ -329,7 +335,10 @@
           "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ultimate Gifts for Men - Whole Body Odor Control, Aluminum-Free Ball Deodorant for Men's Private Parts, 3.4 Fl Oz - Original",
           "url": "https://www.amazon.com/dp/B07S1BNNYD",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "HAPPY NUTS",
+          "store_brand": "HAPPY NUTS",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/HappyNuts/page/E1693FF6-79E3-4437-959E-6DA69F09F631?lp_asin=B07S1BNNYD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 28,
@@ -433,7 +442,10 @@
           "title": "Victoria's Secret Body Fragrance Mist, Bare Vanilla - 8.4 fl oz",
           "url": "https://www.amazon.com/dp/B07JRG42D9",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Victoria's Secret",
+          "store_brand": "Victoria's Secret",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/VictoriasSecret/page/030CE456-12F1-493F-88B6-CB5F1028113E?lp_asin=B07JRG42D9&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 41,
@@ -649,7 +661,10 @@
           "title": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Set for Hydration & Glow",
           "url": "https://www.amazon.com/dp/B0967HYR5M",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "ZealSea",
+          "store_brand": "ZealSea",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/ZealSea/page/812A96C4-6D19-426F-A547-311159066F73?lp_asin=B0967HYR5M&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 68,
@@ -657,7 +672,10 @@
           "title": "Bellavita Luxury Honey Oud Eau de Parfum Unisex, 3.38 fl oz (100 ml) | Sweet Arabic Perfume for Women & Cologne for Men, Bergamot, Rose, Amber & Vanilla Notes, Oriental Woody, Holiday Gift",
           "url": "https://www.amazon.com/dp/B09X5BQ969",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Bella Vita Luxury",
+          "store_brand": "Bella Vita Luxury",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/BellavitaLuxury/page/5AC8CB67-EB8C-44E4-B3CD-B2C0C6A3621F?lp_asin=B09X5BQ969&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 69,
@@ -745,7 +763,10 @@
           "title": "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light, Trifold Makeup Mirror | Touch Dimming, Dual Power, Clear View for Makeup, Skincare. Dorm Room Essentials. Birthday Gifts for Women, Mom, Wife, Girls",
           "url": "https://www.amazon.com/dp/B09F2J4SX1",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "HUONUL",
+          "store_brand": "HUONUL",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/HUONUL/page/A7C4C62B-3881-4C8B-A9AE-AD9C618549C1?lp_asin=B09F2J4SX1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 80,
@@ -753,7 +774,10 @@
           "title": "ChapStick Moisturizer Original Lip Balm Tubes, SPF 15 and Skin Protectant - 0.15 Oz (Pack of 3)",
           "url": "https://www.amazon.com/dp/B000GG64O4",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "ChapStick",
+          "store_brand": "ChapStick",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.com/stores/ChapStick/page/2D3E2D32-F6F5-4D71-AB20-F481767ADA19?lp_asin=B000GG64O4&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 81,
@@ -1194,7 +1218,7 @@
         100
       ],
       "fresh_complete": true,
-      "preserved_from_earlier_run": false,
+      "preserved_from_earlier_run": true,
       "attempts": 1,
       "error": null,
       "collected_at_kst": "2026-12-21 05:32:12",
@@ -1389,7 +1413,10 @@
           "title": "Starface Star Balm® Very Vanilla, Hydrating Lip Balm & Moisturiser, 0.15 oz | Long-Lasting Hydration, Soothes Chapped Lips • Shea, Cocoa Butter & Coconut Oil • Dermatologist Tested • Vegan & Cruelty-Free",
           "url": "https://www.amazon.co.uk/dp/B0FJYJRPBM",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Starface World",
+          "store_brand": "Starface World",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/StarfaceWorld/page/0C962A9D-4D04-4BDF-B9F2-22AB7AFF0FDB?lp_asin=B0FJYJRPBM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 25,
@@ -1397,7 +1424,10 @@
           "title": "Spa Luxetique Christmas Gifts for Women, 8pcs Rose Spa Bath Gift Sets with Body Lotion, Body Butter, Bath Bombs, Birthday Gifts for Her, Pamper Sets for Women Gift, Personalised Presents for Mum",
           "url": "https://www.amazon.co.uk/dp/B07C5HVQSL",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "SPA LUXETIQUE",
+          "store_brand": "SPA LUXETIQUE",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/SpaLuxetique/page/7CFAB7DC-8667-4B54-A062-3216D70DC3EF?lp_asin=B07C5HVQSL&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 26,
@@ -1509,7 +1539,10 @@
           "title": "Bellavita Luxury Mini Cologne Set for Men, 4 x 0.67 fl oz (20 ml) | Stocking Stuffers & Gifts for Him, CEO Man, G.O.A.T., KLUB & Oud Eau de Parfum Sampler, Travel Size, Christmas",
           "url": "https://www.amazon.co.uk/dp/B09231NL5H",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Bella Vita Luxury",
+          "store_brand": "Bella Vita Luxury",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/BellaVitaLuxury/page/AABE0B0B-59EA-4C3C-89FD-619ABDB5FDE9?lp_asin=B09231NL5H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 40,
@@ -1581,7 +1614,10 @@
           "title": "Miss So...? Mini Galore Womens Body fragrance Gift Set 4x50ml",
           "url": "https://www.amazon.co.uk/dp/B08WR5G8SN",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "SO…?",
+          "store_brand": "SO…?",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/So/page/8BE8D2C6-79FD-4D21-9037-A8C5EB9CAA06?lp_asin=B08WR5G8SN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 49,
@@ -1773,7 +1809,10 @@
           "title": "ZIMPLI - Large Cloud Rainbow Baff Bombz, Create a Rainbow Effect, fizzing, bathtime Adventure, Bath Bomb Fizzing Fun for Children 4 5 6 7 8 9",
           "url": "https://www.amazon.co.uk/dp/B0BT253KPS",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "ZIMPLI",
+          "store_brand": "ZIMPLI",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/ZIMPLI/page/55641837-A3D5-436B-BEBE-2254D2D69737?lp_asin=B0BT253KPS&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 73,
@@ -1789,7 +1828,10 @@
           "title": "Sanctuary Spa Spa Day Discovery Gift Set, Vegan, Gift For Women, Birthday Gift, Womens Gift Sets, Self Care Gift",
           "url": "https://www.amazon.co.uk/dp/B0C9G33R77",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "SANCTUARY",
+          "store_brand": "SANCTUARY",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/SanctuarySpa/page/0E564C1B-FBF7-4ECD-8087-B30A49F2E970?lp_asin=B0C9G33R77&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 75,
@@ -1893,7 +1935,10 @@
           "title": "HUGO Just Different - Eau de Toilette for Him - Aromatic Fragrance with Notes of Iced Mint, Freesia, Basil, and Cashmeran - Medium Longevity - 75ml",
           "url": "https://www.amazon.co.uk/dp/B0054QM152",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "HUGO BOSS",
+          "store_brand": "HUGO BOSS",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/HUGOBOSS/page/5DE9BC3F-36A8-4416-B56F-2C8FAC2A4AA3?lp_asin=B0054QM152&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 88,
@@ -1925,7 +1970,10 @@
           "title": "So…? Unique Grande Womens Mini Mist Gift Set, Body Mist Fragrance Spray (6x50ml)",
           "url": "https://www.amazon.co.uk/dp/B0B9NK1ZRX",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "So...?",
+          "store_brand": "So...?",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/So/page/0D0D7E94-BD37-4445-BFF3-A00CCB178500?lp_asin=B0B9NK1ZRX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 92,
@@ -2262,7 +2310,7 @@
         100
       ],
       "fresh_complete": true,
-      "preserved_from_earlier_run": false,
+      "preserved_from_earlier_run": true,
       "attempts": 1,
       "error": null,
       "collected_at_kst": "2026-12-21 05:32:44",
@@ -2497,7 +2545,10 @@
           "title": "MUGLER Alien Eau de Parfum für Damen, holzig-blumig, duftet nach Amber | Steht für Selbstentfaltung und Strahlkraft; verkörpert eine Sonnengöttin, die fasziniert und in den Bann zieht",
           "url": "https://www.amazon.de/dp/B08ZXY1B7H",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Mugler",
+          "store_brand": "Mugler",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.de/-/en/stores/Mugler/page/16627A86-5F12-41FD-B2DC-ED39F0034BA4?lp_asin=B08ZXY1B7H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 30,
@@ -2513,7 +2564,10 @@
           "title": "Gifts for Women, Spa Luxury Christmas Gifts, 8-Piece Rose Fragrance Bath Gift Set, Women, Birthday Gift, Wellness Gift Set for Women, Beauty Set with Decorative Bathtub, Mother's Day Gift",
           "url": "https://www.amazon.de/dp/B0BWJV7BBC",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "spa luxetique",
+          "store_brand": "spa luxetique",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.de/-/en/stores/SpaLuxetique/page/4F8C784D-F323-469C-BC80-CEAA3022CA0C?lp_asin=B0BWJV7BBC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 32,
@@ -3330,7 +3384,7 @@
         100
       ],
       "fresh_complete": true,
-      "preserved_from_earlier_run": false,
+      "preserved_from_earlier_run": true,
       "attempts": 1,
       "error": null,
       "collected_at_kst": "2026-12-21 05:34:15",
@@ -3589,7 +3643,10 @@
           "title": "Azzaro Sport Eau de Toilette - Men's Fragrance Fresh and Pure - Citrus, Aromatic & Woody Fragrance - For Casual Everyday Wear - Luxury Perfume for Men",
           "url": "https://www.amazon.fr/dp/B088WCR8M3",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Azzaro",
+          "store_brand": "Azzaro",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Azzaro/page/FF3F3222-BC6F-43E0-A5F1-D86DD62D0EB0?lp_asin=B088WCR8M3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 33,
@@ -3661,7 +3718,10 @@
           "title": "WONDERBOX Moments en Duo pour 2 Personnes - Plus de 3000 Activités : Gastronomie, Bien-être, Sport, Loisirs - Idée Cadeau Couple",
           "url": "https://www.amazon.fr/dp/B0748GK317",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "WONDERBOX",
+          "store_brand": "WONDERBOX",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Wonderbox/page/FFFFF57B-8D46-4A5C-BF07-5A30FFDCA147?lp_asin=B0748GK317&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 42,
@@ -3725,7 +3785,10 @@
           "title": "ZealSea Natural Face Masks for Women Girls Kids Spa Gift | Care before make-up, after school, teen sleepovers and family spa – 7 assorted face masks, hydration and glow",
           "url": "https://www.amazon.fr/dp/B0967HYR5M",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "ZealSea",
+          "store_brand": "ZealSea",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/ZealSea/page/812A96C4-6D19-426F-A547-311159066F73?lp_asin=B0967HYR5M&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 50,
@@ -3773,7 +3836,10 @@
           "title": "So…? Unique Large Mini Mist Fragrance Body Mist Gift Set for Women (6x50ml)",
           "url": "https://www.amazon.fr/dp/B0B9NK1ZRX",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "So...?",
+          "store_brand": "So...?",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/So/page/0D0D7E94-BD37-4445-BFF3-A00CCB178500?lp_asin=B0B9NK1ZRX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 56,
@@ -3837,7 +3903,10 @@
           "title": "Guess Seductive for Women Eau de Toilette",
           "url": "https://www.amazon.fr/dp/B0041FXETY",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "GUESS",
+          "store_brand": "GUESS",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Guess/page/5317BEFB-3D5B-4136-AEA8-6B839AE8C3B5?lp_asin=B0041FXETY&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 64,
@@ -3893,7 +3962,10 @@
           "title": "Miss So...? Mini Galore Fragrance Mist Gift Set for Women (4 x 50 ml)",
           "url": "https://www.amazon.fr/dp/B08WR5G8SN",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "SO…?",
+          "store_brand": "SO…?",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.co.uk/stores/So/page/8BE8D2C6-79FD-4D21-9037-A8C5EB9CAA06?lp_asin=B08WR5G8SN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 71,
@@ -3997,7 +4069,10 @@
           "title": "BEAKEY Make-Up Brushes, Kit of 10 Brushes, 2 Sponges for Face and Eyes | Soft synthetic bristles, foundation brush, powder brush, blush brush, tanning brush, eye brushes, daily make-up",
           "url": "https://www.amazon.fr/dp/B01F36JBDM",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "BEAKEY",
+          "store_brand": "BEAKEY",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/BEAKEY/page/2CEC8A03-E706-4D0C-B186-795814E19AD5?lp_asin=B01F36JBDM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 84,
@@ -4021,7 +4096,10 @@
           "title": "Diboniur 550 Pieces American Almond Nails, False Nails Medium | 11 Sizes, Gel Nail Caps, Full Coverage, Semi-Frosted, Beginner, DIY Home Manicure",
           "url": "https://www.amazon.fr/dp/B0CP3HVK5T",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Diboniur",
+          "store_brand": "Diboniur",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Diboniur/page/A48222EE-2863-461F-811C-59F0C0EBF5D5?lp_asin=B0CP3HVK5T&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
         },
         {
           "rank": 87,
@@ -4277,16 +4355,1131 @@
     },
     {
       "code": "ES",
-      "complete": false,
-      "checked_ranks": 0,
-      "observed_ranks": [],
-      "fresh_complete": false,
+      "complete": true,
+      "checked_ranks": 100,
+      "observed_ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "fresh_complete": true,
       "preserved_from_earlier_run": false,
       "attempts": 1,
-      "error": "[INCOMPLETE] ES 2페이지: 느린 스크롤 후에도 51~100위가 연속으로 로드되지 않았습니다 (현재 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96).",
-      "collected_at_kst": null,
-      "all_products": [],
-      "products": []
+      "error": null,
+      "collected_at_kst": "2026-12-21 05:51:43",
+      "all_products": [
+        {
+          "rank": 1,
+          "asin": "B0GHMZXX8Y",
+          "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick | PDRN & Collagen Multi-Purpose Balm Stick for Face, Eyes and Neck, Volumizing and Firming Effect, Korean Cosmetics",
+          "url": "https://www.amazon.es/dp/B0GHMZXX8Y",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 2,
+          "asin": "B0GCC2JV65",
+          "title": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with Peptides and Collagen, Reduces Signs of Aging, Improves Elasticity and Pores, Korean Cosmetics, 1 fl oz",
+          "url": "https://www.amazon.es/dp/B0GCC2JV65",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 3,
+          "asin": "B0DBF65JYY",
+          "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Niacinamide Peptide Serum for Hydration and Firmer Looking Skin, Improves Skin Tone, 1 fl oz",
+          "url": "https://www.amazon.es/dp/B0DBF65JYY",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 4,
+          "asin": "B0DTKCN3Z4",
+          "title": "Medicube Capsule Cream with Salmon DNA PDRN Pink Collagen | Lightweight Moisturizing Cream with PDRN and Niacinamide, Improves Skin Tone and Texture, Glow Hydration, Korean Cosmetics",
+          "url": "https://www.amazon.es/dp/B0DTKCN3Z4",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 5,
+          "asin": "B0DGPSZVW3",
+          "title": "medicube Collagen Jelly Cream | Facial Cream with Hydrolyzed Collagen, Hydration and Glow 24 Hours, Fuller and Firmer Skin, 50 ml",
+          "url": "https://www.amazon.es/dp/B0DGPSZVW3",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 6,
+          "asin": "B0DXLBZF4Q",
+          "title": "Philips OneBlade 360 Authentic Barber, Electric Facial & Body Shaver & Trimmer, 3x 360 Blades, 3x Fledgling Beard Comb (1.3.5\"), 1x Body Kit, QP2824/31",
+          "url": "https://www.amazon.es/dp/B0DXLBZF4Q",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 7,
+          "asin": "B0FHBJXX9M",
+          "title": "Erborian - CC Crème with Centella Asiática - High Definition Illuminating Face Cream and Makeup - Sun Protection SPF 30 - Korean Cosmetics | Cosmética coreana, efecto buena cara, hidratación duradera, unifica e ilumina, acabado natural luminoso, textura ligera",
+          "url": "https://www.amazon.es/dp/B0FHBJXX9M",
+          "canonical_brand": null,
+          "brand": "Erborian"
+        },
+        {
+          "rank": 8,
+          "asin": "B0G38FGSKL",
+          "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Patches for the Appearance of Dark Circles, Undereye Bags, Korean Skincare",
+          "url": "https://www.amazon.es/dp/B0G38FGSKL",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 9,
+          "asin": "B0GD6R7CFJ",
+          "title": "BIODANCE Collagen Peptide Eye Patches, Anti-Wrinkle for Expression Lines and Bags, Eye Contour, Korean Skin Care (60 Pcs)",
+          "url": "https://www.amazon.es/dp/B0GD6R7CFJ",
+          "canonical_brand": "바이오던스",
+          "brand": "바이오던스"
+        },
+        {
+          "rank": 10,
+          "asin": "B0DGTMR754",
+          "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen",
+          "url": "https://www.amazon.es/dp/B0DGTMR754",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 11,
+          "asin": "B0B2RM68G2",
+          "title": "BIODANCE Bio-Collagen Real Deep Mask, Overnight Hydrogel, 4 x 34 g | Pore minimising, elasticity improvement, hydrating, glass skin, Korean skincare, travel essentials, gifts for women",
+          "url": "https://www.amazon.es/dp/B0B2RM68G2",
+          "canonical_brand": "바이오던스",
+          "brand": "바이오던스"
+        },
+        {
+          "rank": 12,
+          "asin": "B0DWMSM6Y9",
+          "title": "medicube Salmon DNA PDRN Pink Peptide Eye Cream, 99% Retinol, 30 ml | Niacinamide 5%, dark circles, fine lines, firmer-looking skin, hydrating Korean skincare, fragrance free",
+          "url": "https://www.amazon.es/dp/B0DWMSM6Y9",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 13,
+          "asin": "B0BFQ9RD5B",
+          "title": "d'alba Piedmont Italian White Truffle First Spray Serum (100 ml) | Vegan Skincare, Moisturizing Face Mist, Multifunctional Spray, For All Skin Types, Korean Skincare",
+          "url": "https://www.amazon.es/dp/B0BFQ9RD5B",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 14,
+          "asin": "B0HHNZV4QC",
+          "title": "Cecotec AirGlisse 14in1 Champagne Ice Hair Styling Brush with Air | Coanda Technology, All Hairstyles with Air, 14 Accessories, 110,000 RPM, 1400W",
+          "url": "https://www.amazon.es/dp/B0HHNZV4QC",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 15,
+          "asin": "B09V7Z4TJG",
+          "title": "medicube Toner Pads Zero Pore Pad 2.0 | Dual Texture Toning Pads for Exfoliation and Pores with AHA and BHA, All Skin Types, Korean Cosmetics, 70 Discs",
+          "url": "https://www.amazon.es/dp/B09V7Z4TJG",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 16,
+          "asin": "B09SZ5JX2Y",
+          "title": "d'alba Piedmont Truffle White Double Serum All-in-one Multi Balm | Vegan Skin Care, 3 in 1 Treatment, Wrinkle Balm, Korean Skincare",
+          "url": "https://www.amazon.es/dp/B09SZ5JX2Y",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 17,
+          "asin": "B0DK4Y2YP3",
+          "title": "Celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0.1% Retinal, 3% Matryxyl, High Potency Retinoid, Anti-Aging, Pore Minimizer, Fine Lines, Skin Firmness",
+          "url": "https://www.amazon.es/dp/B0DK4Y2YP3",
+          "canonical_brand": "셀리맥스",
+          "brand": "셀리맥스"
+        },
+        {
+          "rank": 18,
+          "asin": "B08P4YPB8Q",
+          "title": "Maybelline New York Lash Sensational Sky High Volume and Length, Black | Flexible Brush, Limit Length, Redefined Volume, Defined Eyelashes, Daily Use, Lash Sensational Sky High",
+          "url": "https://www.amazon.es/dp/B08P4YPB8Q",
+          "canonical_brand": null,
+          "brand": "Maybelline New York"
+        },
+        {
+          "rank": 19,
+          "asin": "B0BRMYHMS5",
+          "title": "medicube Collagen Night Wrapping Mask, Overnight Peel Off Face Mask, 75 ml | Elasticity and hydration care, reduces sagging and dullness, hydrolysed collagen for glowing skin, Korean skin care",
+          "url": "https://www.amazon.es/dp/B0BRMYHMS5",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 20,
+          "asin": "B00ST2GSRK",
+          "title": "La Roche-Posay, Cicaplast Baume B5+ Soothing Repair Balm, 40 ml | Ultra-repairing balm, irritated or fragilized skin; with Madecassoside, soothing agent derived from Centella Asiatica",
+          "url": "https://www.amazon.es/dp/B00ST2GSRK",
+          "canonical_brand": null,
+          "brand": "La Roche-Posay"
+        },
+        {
+          "rank": 21,
+          "asin": "B09NQGG934",
+          "title": "Maybelline New York SuperStay Vinyl Ink Effect Vinyl Fixed, 55 Royal | Liquid Lipstick Vinyl Effect, Long Lasting, Precise Applicator, Daily Use, Vegan Formula, SuperStay Vinyl Ink",
+          "url": "https://www.amazon.es/dp/B09NQGG934",
+          "canonical_brand": null,
+          "brand": "Maybelline New York"
+        },
+        {
+          "rank": 22,
+          "asin": "B0DCFP3Z14",
+          "title": "Philips OneBlade 360 Authentic Electric Beard Trimmer and Shaver, 2 x 360 Blades, 3 x Fledgling Beard Combs (1.3.5 in), QP2724/31",
+          "url": "https://www.amazon.es/dp/B0DCFP3Z14",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 23,
+          "asin": "B00M9B66BU",
+          "title": "Revlon Professional UniqOne 10-in-1 Hair Treatment, Classic, 150 ml | Lightweight leave-in spray for all hair types, repairs dry and damaged hair, instantly moisturises, vegan formula",
+          "url": "https://www.amazon.es/dp/B00M9B66BU",
+          "canonical_brand": null,
+          "brand": "REVLON PROFESSIONAL"
+        },
+        {
+          "rank": 24,
+          "asin": "B09D7QJP1M",
+          "title": "d'alba Waterfull SPF50+PA++++ Italian White Truffle, Tinted Sun Cream with | SPF 50+ PA+++, UVA/UVB protection, tinted, hydrating hybrid sun protection for a radiant complexion",
+          "url": "https://www.amazon.es/dp/B09D7QJP1M",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 25,
+          "asin": "B0FKGJYFC8",
+          "title": "Dr.Althea 345 Relief Cream | Face Moisturizer for Soothing Recovery and Blemish Care with PDRN & Niacinamide | Korean Vegan Skin Care for All Skin Types, 50ml (Ver.2 - Pack of 1)",
+          "url": "https://www.amazon.es/dp/B0FKGJYFC8",
+          "canonical_brand": "닥터엘시아",
+          "brand": "닥터엘시아"
+        },
+        {
+          "rank": 26,
+          "asin": "B0DQWQJ1MY",
+          "title": "Braun All-in-One Trimmer Series 5, AIO5565, Black | 13in1 Styling Kit for Beard, Hair, Ears, Nose and Body, 120 Min, Men's Hair Clippers with Ultra Sharp Blade",
+          "url": "https://www.amazon.es/dp/B0DQWQJ1MY",
+          "canonical_brand": null,
+          "brand": "Braun"
+        },
+        {
+          "rank": 27,
+          "asin": "B07C5XYT19",
+          "title": "CeraVe, Cerave Moisturizing Face Lotion, Night Moisturizer, 53 ml | Hydrates and helps restore the protective barrier of the face with ultra-light texture designed to repair.",
+          "url": "https://www.amazon.es/dp/B07C5XYT19",
+          "canonical_brand": null,
+          "brand": "CeraVe"
+        },
+        {
+          "rank": 28,
+          "asin": "B0D1G7XF9X",
+          "title": "medicube Zero Pore Blackhead Mud Facial Mask | Refreshing Korean Mud Mask, Pore Firming, Quick Formula 3 Minute with AHA, BHA, PHA and Clay 100g",
+          "url": "https://www.amazon.es/dp/B0D1G7XF9X",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 29,
+          "asin": "B07M8J529S",
+          "title": "Philips Electric Lint Remover, Blade 8800RPM, 3 Mesh Sizes, Black | For All Types of Garments, 3 Blades, Electric Ball Remover Compact, Easy Empty Reservoir, 2 AA Batteries (GC026/80)",
+          "url": "https://www.amazon.es/dp/B07M8J529S",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 30,
+          "asin": "B07S9JFN7W",
+          "title": "KIKO Milano Lip Volume Tutu Rose | Perfecting Lip Cream with Volumizing Effect",
+          "url": "https://www.amazon.es/dp/B07S9JFN7W",
+          "canonical_brand": null,
+          "brand": "KIKO Milano"
+        },
+        {
+          "rank": 31,
+          "asin": "B0GMHCMVCP",
+          "title": "Philips OneBlade Original 360 Blades, Compatible with All OneBlade and Pro Handles, 5 Pack (Model QP450/50)",
+          "url": "https://www.amazon.es/dp/B0GMHCMVCP",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 32,
+          "asin": "B082DDM32Y",
+          "title": "Cecotec Bamba PrecisionCare Wet & Dry Hair Clipper, 8 Combs, 120 min | Titanium-coated stainless steel blades, LED display with charge indicator, IPX6 protection against high-pressure jets",
+          "url": "https://www.amazon.es/dp/B082DDM32Y",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 33,
+          "asin": "B0B7RQ46LD",
+          "title": "Acne Purifying Foam Gel Cleans 8oz 236 ml | Reduces blemishes and prevents the formation of blemishes. It is formulated with 2% salicylic acid.",
+          "url": "https://www.amazon.es/dp/B0B7RQ46LD",
+          "canonical_brand": null,
+          "brand": "CeraVe"
+        },
+        {
+          "rank": 34,
+          "asin": "B00KLXFUW4",
+          "title": "Maybelline New York Instant Anti-Age Concealer, 01 Light | Multi-purpose Concealer, Modulable Coverage, Enriched with Goji Berries and Haloxyl, Finish and Hydrate, Instant Anti-Age",
+          "url": "https://www.amazon.es/dp/B00KLXFUW4",
+          "canonical_brand": null,
+          "brand": "Maybelline New York"
+        },
+        {
+          "rank": 35,
+          "asin": "B0DX122DHW",
+          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, Facial Serum for Sensitive Skin, Hyaluronic Acid, Niacinamide, Spot Care, Natural Color, Vegan, Korean Skincare (30 ml (1.01 fl oz).)",
+          "url": "https://www.amazon.es/dp/B0DX122DHW",
+          "canonical_brand": "아누아",
+          "brand": "아누아"
+        },
+        {
+          "rank": 36,
+          "asin": "B0GS8YKMN3",
+          "title": "medicube Booster Pro X2™ | Beauty 7 in 1 Device for Pores, Firmness and Luminosity, Customized Modes for Masks, Korean Cosmetics, Pink",
+          "url": "https://www.amazon.es/dp/B0GS8YKMN3",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 37,
+          "asin": "B083JKPCFB",
+          "title": "Kérastase, Genesis, Anti-Hair Loss Serum, Fortifying, Activator and Daily Strengthener, For Weak or Fragile Hair, Anti-Chute Fortifiant Serum, 3 fl oz",
+          "url": "https://www.amazon.es/dp/B083JKPCFB",
+          "canonical_brand": null,
+          "brand": "Kérastase"
+        },
+        {
+          "rank": 38,
+          "asin": "B0H1CWKZ8J",
+          "title": "Braun Mini Facial Epilator for Women, FS1005, White | Portable Facial Razor with SmartLight Light, Compact Design, Easy Facial Hair Removal, AA Battery Included",
+          "url": "https://www.amazon.es/dp/B0H1CWKZ8J",
+          "canonical_brand": null,
+          "brand": "Braun"
+        },
+        {
+          "rank": 39,
+          "asin": "B0CFY7R1GX",
+          "title": "Philips 5000 Series Men's Electric Shaver, Beard Shaver with Trimmer, 27 Blades, 360° Flexible Head, 50 min Use, Dry and Wet, Rechargeable, Case, S5465/18, Blue Metal",
+          "url": "https://www.amazon.es/dp/B0CFY7R1GX",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 40,
+          "asin": "B0CNQ4DJRV",
+          "title": "L'Oréal Paris Infaillible Makeup Setting Spray Up to 36 Hours, 75 ml | Hold up to 36 hours, helps maintain makeup, daily use, infaillible setting spray",
+          "url": "https://www.amazon.es/dp/B0CNQ4DJRV",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 41,
+          "asin": "B0BPXT3GBN",
+          "title": "Medicube Triple Collagen Cream | Hydrating Cream with Hyaluronic Acid, Shea Butter, Firming Effect, Korean Cosmetics, 50 ml",
+          "url": "https://www.amazon.es/dp/B0BPXT3GBN",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 42,
+          "asin": "B073H9NVTH",
+          "title": "Maybelline New York SuperStay Matte Ink Long Lasting 20 Pioneer | Matte Liquid Lipstick, Highly Pigmented Color, Long Lasting, Vegan Formula, Daily Use, SuperStay Matte Ink",
+          "url": "https://www.amazon.es/dp/B073H9NVTH",
+          "canonical_brand": null,
+          "brand": "Maybelline New York"
+        },
+        {
+          "rank": 43,
+          "asin": "B0FKT4NWH9",
+          "title": "Cecotec DryNova 3-in-1 Berry Brushless Hair Dryer 1600 W, 110,000 rpm | Compact, lightweight design, strong airflow for quick drying, natural shine, ion generator, 4 temperature settings",
+          "url": "https://www.amazon.es/dp/B0FKT4NWH9",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 44,
+          "asin": "B000Q6KKSA",
+          "title": "CALVIN KLEIN CK Be Eau de Toilette unisex | Perfume unisex con notas de bergamota, lavanda, especias blancas y sándalo | Fragancia duradera",
+          "url": "https://www.amazon.es/dp/B000Q6KKSA",
+          "canonical_brand": null,
+          "brand": "Calvin Klein"
+        },
+        {
+          "rank": 45,
+          "asin": "B0GVQ6NYR3",
+          "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% – For the Look of Fine Lines, Jawline, Neck, Décolleté, Korean Skincare, 90 g",
+          "url": "https://www.amazon.es/dp/B0GVQ6NYR3",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 46,
+          "asin": "B07ZRR8LJF",
+          "title": "Cecotec Bamba IoniCare 5200 Aura Black Ionic Hair Dryer, 2300 W, DC Motor | Real ion generator, high airflow for fast drying, protection from extreme heat, curl definition, shine effect",
+          "url": "https://www.amazon.es/dp/B07ZRR8LJF",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 47,
+          "asin": "B00X9WCH9S",
+          "title": "L'Oréal Paris Elvive Extraordinary Oil Serum for Dry Hair 100 ml | Enriched with camellia and marula oils, adds shine, deep hydration, nourishes without weighing down, unisex",
+          "url": "https://www.amazon.es/dp/B00X9WCH9S",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 48,
+          "asin": "B0F84455ZV",
+          "title": "Cecotec AirLisse 2-in-1 ForceDry Champagne Air Straightener, 1000 W | Airflow 19.7 L/s, 112,000 rpm brushless motor, 4 temperatures, 2 speeds, detangling brush, concentrator nozzle, plasma",
+          "url": "https://www.amazon.es/dp/B0F84455ZV",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 49,
+          "asin": "B09C1B7BH5",
+          "title": "medicube Facial Cleanser Zero Foam Cleanser for Pore & Excess Oil Care | Gentle Facial Cleanser, Sebo Control, Pore Hydration & Minimization, Korean Cosmetics, Sensitive Skin, 120g",
+          "url": "https://www.amazon.es/dp/B09C1B7BH5",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 50,
+          "asin": "B077DKPXF7",
+          "title": "KIKO Milano Smart Colour Blush 05 Coral, Powder Blush, 6 g | Buildable colour, blendable, natural-looking finish, 12 shades, satin and matte, dermatologically tested",
+          "url": "https://www.amazon.es/dp/B077DKPXF7",
+          "canonical_brand": null,
+          "brand": "KIKO Milano"
+        },
+        {
+          "rank": 51,
+          "asin": "B0B2912ZZ5",
+          "title": "Iroha Nature - Pimple Patches with Salicylic Acid, Tea Tree & Centella | Tea Tree, Centella Asiatica, Hydrocolloid, Acting in 8 Hours, Vegan, Combination or Oily Skin",
+          "url": "https://www.amazon.es/dp/B0B2912ZZ5",
+          "canonical_brand": null,
+          "brand": "Iroha Nature"
+        },
+        {
+          "rank": 52,
+          "asin": "B08B21PRLM",
+          "title": "L'Oréal Paris Revitalift Filler Serum, Hyaluronic Acid & PDRN, 30 ml | Plumps deep wrinkles in 1 hour, 48 h intense hydration, instant radiance, inspired by Korean skincare, for all skin types",
+          "url": "https://www.amazon.es/dp/B08B21PRLM",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 53,
+          "asin": "B00WN2BY7G",
+          "title": "Vichy, Dercos Technique, Anti-Dandruff Shampoo, For Oily Hair, 390 ml | Double effectiveness against adherent dandruff and its reappearance; reduces itching and purifies the scalp.",
+          "url": "https://www.amazon.es/dp/B00WN2BY7G",
+          "canonical_brand": null,
+          "brand": "Vichy"
+        },
+        {
+          "rank": 54,
+          "asin": "B0DKF8Y6DN",
+          "title": "Dove Moisturizing Shower Gel Gentle Cleansing for Soft Skin 720ml",
+          "url": "https://www.amazon.es/dp/B0DKF8Y6DN",
+          "canonical_brand": null,
+          "brand": "Dove"
+        },
+        {
+          "rank": 55,
+          "asin": "B0BPZT9BLL",
+          "title": "Cecotec Bamba CeramicCare Unique Volumizing Air Brush, 1200 W Power, 2 in 1: Dryer and Shaper, Ceramic Coating, 2 Speeds and 3 Temperatures, Cold Air Function",
+          "url": "https://www.amazon.es/dp/B0BPZT9BLL",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 56,
+          "asin": "B0DWFSJ9Y4",
+          "title": "L'Oréal Paris Elvive Growth Booster Anti-Hair Loss Serum 102 ml | Formulated with Aminexil-R, stimulates hair growth, strengthens and increases hair density, clinically tested",
+          "url": "https://www.amazon.es/dp/B0DWFSJ9Y4",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 57,
+          "asin": "B087R9HVRR",
+          "title": "Alpecin Caffeine Shampoo C1 2x 375ml | Anti-Hair Loss Shampoo for Men and Caffeine | Treatment for Hair Loss | Alpecin Shampoo Anti Hair Loss Treatment Men",
+          "url": "https://www.amazon.es/dp/B087R9HVRR",
+          "canonical_brand": null,
+          "brand": "Alpecin"
+        },
+        {
+          "rank": 58,
+          "asin": "B00N9506RA",
+          "title": "Olivia Garden Fingerbrush Care Iconic Cepillo Desenredante con Cerdas de Jabalí y Nylon para Cabello Saludable y Brillante",
+          "url": "https://www.amazon.es/dp/B00N9506RA",
+          "canonical_brand": null,
+          "brand": "Olivia Garden"
+        },
+        {
+          "rank": 59,
+          "asin": "B094TYNC9T",
+          "title": "L'Oréal Paris Revitalift Filler Hyaluronic Acid Day Cream SPF 50, 50 ml | Moisturising cream with facial sunscreen, fills and reduces wrinkles, light texture, inspired by Korean cosmetics",
+          "url": "https://www.amazon.es/dp/B094TYNC9T",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 60,
+          "asin": "B07DBS1RV9",
+          "title": "KIKO Milano 3D Hydra Lipgloss - Shade 17 Pearly Mauve | Moisturizing | 3D Volume Effect | Non-Sticky Texture | Flocking Applicator | Long Lasting",
+          "url": "https://www.amazon.es/dp/B07DBS1RV9",
+          "canonical_brand": null,
+          "brand": "KIKO Milano"
+        },
+        {
+          "rank": 61,
+          "asin": "B0FJM3MZ9T",
+          "title": "Philips Body Shaver series 3000 - Male epilator with protection system, Trims and depiles intimate areas, Soft and close shaving, 100% waterproof, 80 min. of autonomy, BG3480/15.",
+          "url": "https://www.amazon.es/dp/B0FJM3MZ9T",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 62,
+          "asin": "B07C5XD33D",
+          "title": "Foaming Cleansing Gel 236 ml",
+          "url": "https://www.amazon.es/dp/B07C5XD33D",
+          "canonical_brand": null,
+          "brand": "CeraVe"
+        },
+        {
+          "rank": 63,
+          "asin": "B0BZZJWGPQ",
+          "title": "Kérastase Nutritive Night Repair Serum for Dry Hair, Revitalizes, Nourishes and Repairs, With Anti-Dryness Niacinamide, 8H Magic Night Serum, 90 ml",
+          "url": "https://www.amazon.es/dp/B0BZZJWGPQ",
+          "canonical_brand": null,
+          "brand": "Kérastase"
+        },
+        {
+          "rank": 64,
+          "asin": "B0CZ5VPJ81",
+          "title": "NYX PROFESSIONAL MAKEUP Buttermelt Powder Blush, Fade & Transfer Resistant | Natural Finish Blush, Light Texture, Daily Use, Vegan Formula, Up to 12 Hours Wear, Buttermelt Blush",
+          "url": "https://www.amazon.es/dp/B0CZ5VPJ81",
+          "canonical_brand": null,
+          "brand": "NYX Professional Makeup"
+        },
+        {
+          "rank": 65,
+          "asin": "B0DT47D1B5",
+          "title": "Gillette Fusion5 Men's Razor with 12 Refills | 1 Handle + 12 Razor Blades with 5 Blades, Lubricating Gel Band and Precision Trimmer, Close Shaving",
+          "url": "https://www.amazon.es/dp/B0DT47D1B5",
+          "canonical_brand": null,
+          "brand": "Gillette"
+        },
+        {
+          "rank": 66,
+          "asin": "B000C21014",
+          "title": "Cacharel",
+          "url": "https://www.amazon.es/dp/B000C21014",
+          "canonical_brand": null,
+          "brand": "Cacharel",
+          "store_brand": "Cacharel",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Cacharel/page/D800999C-C6F7-46AA-8564-13577029089E?lp_asin=B000C21014&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+        },
+        {
+          "rank": 67,
+          "asin": "B0CJ5GW8RY",
+          "title": "L'Oréal Paris Panorama Volumizing Mascara, Black | Panoramic Brush for 360º Volume, for All Types of Eyelashes, Up to 24 Hours of Duration, Volume Million Lashes",
+          "url": "https://www.amazon.es/dp/B0CJ5GW8RY",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 68,
+          "asin": "B0DC72VG9Q",
+          "title": "Philips OneBlade Pro 360 Authentic Barber, Electric Facial & Body Shaver & Trimmer, 2x 360 Blades, 1x 20 Length Comb, 1x Body Kit, 1x Soft Case, QP6552/30",
+          "url": "https://www.amazon.es/dp/B0DC72VG9Q",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 69,
+          "asin": "B0FK5XZMGV",
+          "title": "Philips Body Shaver Series 7000 – Male Epilator, 2D Triple Protection Head, Trims and Waxes Intimate Area and Back, Soft and Close, 100% Shower-Safe, 120 min Autonomy, BG7485/30",
+          "url": "https://www.amazon.es/dp/B0FK5XZMGV",
+          "canonical_brand": null,
+          "brand": "Philips"
+        },
+        {
+          "rank": 70,
+          "asin": "B002SSDHUW",
+          "title": "Elizabeth Arden | Crema corporal con miel, manteca de karité y extracto de té verde que hidrata y cuida la piel seca.",
+          "url": "https://www.amazon.es/dp/B002SSDHUW",
+          "canonical_brand": null,
+          "brand": "Elizabeth Arden"
+        },
+        {
+          "rank": 71,
+          "asin": "B0G52CKKMT",
+          "title": "Maybelline New York Lash Sensational Sky Tubes Mask, Very Black | Shea Butter and Castor Oil, Vegan Formula, Up to 24H, Extension Effect, Brush Tubing Extender, Sky Tubes",
+          "url": "https://www.amazon.es/dp/B0G52CKKMT",
+          "canonical_brand": null,
+          "brand": "Maybelline New York"
+        },
+        {
+          "rank": 72,
+          "asin": "B07L41H7SN",
+          "title": "Eucerin Aquaphor Repair Ointment 45 ml – Moisturizing Body Cream for Dry and Cracked Skin – Healing Ointment with Panthenol and Bisabolol that Soothes and Regenerates – Unscented and Non-Comedogenic",
+          "url": "https://www.amazon.es/dp/B07L41H7SN",
+          "canonical_brand": null,
+          "brand": "Eucerin"
+        },
+        {
+          "rank": 73,
+          "asin": "B01F36JBDM",
+          "title": "BEAKEY Professional Makeup Brushes, Set of 10 Brushes plus 2 Sponges | Soft synthetic bristles, foundation brush, powder brush, blush brush, contour brush, eye brushes, for beginners",
+          "url": "https://www.amazon.es/dp/B01F36JBDM",
+          "canonical_brand": null,
+          "brand": "BEAKEY",
+          "store_brand": "BEAKEY",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/BEAKEY/page/2CEC8A03-E706-4D0C-B186-795814E19AD5?lp_asin=B01F36JBDM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+        },
+        {
+          "rank": 74,
+          "asin": "B0FKT75FS5",
+          "title": "Cecotec RitualCare 1000 Summer Waves Hair Waver, 3 x 25 mm Barrels, 90 W | Beach waves, volume, 3 heat settings 160-200 °C, cold tip, safety clip, 360° rotating cable, auto switch-off, all hair types",
+          "url": "https://www.amazon.es/dp/B0FKT75FS5",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 75,
+          "asin": "B01J1A1KNK",
+          "title": "Rimmel London Scandaleyes Reloaded Mascara, 001 Black, 12 ml",
+          "url": "https://www.amazon.es/dp/B01J1A1KNK",
+          "canonical_brand": null,
+          "brand": "Rimmel London"
+        },
+        {
+          "rank": 76,
+          "asin": "B0041R9NMO",
+          "title": "Panasonic ER-GN30-K503 Nose and Ear Facial Hair Trimmer, Wet/Dry, Hypoallergenic Double Edge Blade, Vortex Cleaning System, Wireless, Black",
+          "url": "https://www.amazon.es/dp/B0041R9NMO",
+          "canonical_brand": null,
+          "brand": "미분류 후보"
+        },
+        {
+          "rank": 77,
+          "asin": "B0CGJLC8G9",
+          "title": "La Roche-Posay, Effaclar Duo+M Triple Anti-Pimple Concealer Care, 40 ml | Triple anti-pimple concealer care for oily and acne-prone skin, enhanced with microbiome science.",
+          "url": "https://www.amazon.es/dp/B0CGJLC8G9",
+          "canonical_brand": null,
+          "brand": "La Roche-Posay"
+        },
+        {
+          "rank": 78,
+          "asin": "B0FJLNLKSJ",
+          "title": "d'Alba Piedmont White Truffle Intensive The Real Eye Patch, 68 Patches | Against eye bags and dark circles, anti-ageing, moisturising, brightening, Korean skin care",
+          "url": "https://www.amazon.es/dp/B0FJLNLKSJ",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 79,
+          "asin": "B09XN22JBT",
+          "title": "CeraVe, Loción Hidratante de Rostro SPF 50, Para Piel Normal a Seca, Hidratación y Alta Protección Contra los Rayos UVB/UVA, Enriquecida con Ceramidas, 52ml",
+          "url": "https://www.amazon.es/dp/B09XN22JBT",
+          "canonical_brand": null,
+          "brand": "CeraVe"
+        },
+        {
+          "rank": 80,
+          "asin": "B097WL6QWT",
+          "title": "L'Oréal Paris True Match Nude Plumping Tinted Serum, 2-3 Light, 30 ml | 1% Pure Hyaluronic Acid, 7% Glycerine, Smoother and Brighter Skin, Natural Finish, Non-Comedogenic, Dermatologist Approved",
+          "url": "https://www.amazon.es/dp/B097WL6QWT",
+          "canonical_brand": null,
+          "brand": "L'Oréal Paris"
+        },
+        {
+          "rank": 81,
+          "asin": "B017WK9A3I",
+          "title": "Tulip Black Bath Gel Strawberry & Cream, 650 ml | Nourishing and Moisturizing Shower Gel with Strawberry Extract and Cream Fragrance for Soft, Scented Skin",
+          "url": "https://www.amazon.es/dp/B017WK9A3I",
+          "canonical_brand": null,
+          "brand": "Tulip"
+        },
+        {
+          "rank": 82,
+          "asin": "B004SBLR4U",
+          "title": "Vichy Champú Anticaída, Efecto Estimulante, Apto Para Todo Tipo de Cabello, Cuero Cabelludo Sano y Detoxificado, Con Aminexil, Energy+, Dercos Technique",
+          "url": "https://www.amazon.es/dp/B004SBLR4U",
+          "canonical_brand": null,
+          "brand": "Vichy"
+        },
+        {
+          "rank": 83,
+          "asin": "B0HJ2YLFVD",
+          "title": "The Fruit Company Gelato Parfum Velvet Vanilla Eau de Parfum 100ml | Sweet, Creamy and Avainillado Women's Perfume | Vanilla, Pink Pepper, Brown Sugar and Cashmere Wood",
+          "url": "https://www.amazon.es/dp/B0HJ2YLFVD",
+          "canonical_brand": null,
+          "brand": "THE FRUIT COMPANY",
+          "store_brand": "THE FRUIT COMPANY",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.es/-/en/stores/THEFRUITCOMPANY/page/9092F7C1-4D8D-4475-A45E-F2C9FB2D5581?lp_asin=B0HJ2YLFVD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+        },
+        {
+          "rank": 84,
+          "asin": "B0BYMM2LLK",
+          "title": "JODSONE Gel Nail Polish Set, 32 Colors, Nail Drill with UV Light, Glossy Surface, Easy to Apply, Matte Texture, All-in-One Manicure Kit…",
+          "url": "https://www.amazon.es/dp/B0BYMM2LLK",
+          "canonical_brand": null,
+          "brand": "미분류 후보"
+        },
+        {
+          "rank": 85,
+          "asin": "B07BYMJMJZ",
+          "title": "Kanzy Hair and Beauty Rosehip Oil 120ml Cold Pressed Pure Face & Body Oil | Vegan, cruelty-free, non-GMO, fast absorbing, moisturising carrier oil for nails, cuticles and scars, with dropper",
+          "url": "https://www.amazon.es/dp/B07BYMJMJZ",
+          "canonical_brand": null,
+          "brand": "Kanzy"
+        },
+        {
+          "rank": 86,
+          "asin": "B0F6CL4W3K",
+          "title": "Cecotec SurfCare Magic Waves Style Automatic Curling Iron, 32 mm, 41 W | Ceramic and tourmaline coating, 4 adjustable temperatures from 160 to 220 °C, cool tip, auto shut-off, swivel cable",
+          "url": "https://www.amazon.es/dp/B0F6CL4W3K",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 87,
+          "asin": "B01MYEZPC8",
+          "title": "The Ordinary Hyaluronic Acid 2% + B5 with Ceramides Hydration Serum 30 ml | skincare, dryness, moisturising, ageing, fine lines, sensitive skin, dry skin, suppleness, radiance, trial size, mini bottle",
+          "url": "https://www.amazon.es/dp/B01MYEZPC8",
+          "canonical_brand": null,
+          "brand": "The Ordinary"
+        },
+        {
+          "rank": 88,
+          "asin": "B08HLSL2FV",
+          "title": "Maybelline New York Lifter Gloss with Hyaluronic Acid, Shade 03 Moon | Visibly Soft Lips, Higher Volume Effect, Non-Sticky, Long-Lasting Hydration Formula, XL Applicator",
+          "url": "https://www.amazon.es/dp/B08HLSL2FV",
+          "canonical_brand": null,
+          "brand": "Maybelline New York"
+        },
+        {
+          "rank": 89,
+          "asin": "B083JJHLT4",
+          "title": "Kérastase Genesis Hydra-Fortifiant Professional Anti-Hair Loss Shampoo 250 | Professional moisturizing shampoo that strengthens the hair fiber, reduces hair loss and makes it more resistant.",
+          "url": "https://www.amazon.es/dp/B083JJHLT4",
+          "canonical_brand": null,
+          "brand": "Kérastase"
+        },
+        {
+          "rank": 90,
+          "asin": "B084S5V22N",
+          "title": "Valquer Laboratorios Oxidising Cream Developer 20 Vol 6%, Professional, 1 L | Stabilised hydrogen peroxide, for permanent hair colour, bleaching and highlights, made in Spain",
+          "url": "https://www.amazon.es/dp/B084S5V22N",
+          "canonical_brand": null,
+          "brand": "VALQUER"
+        },
+        {
+          "rank": 91,
+          "asin": "B0C466CNT2",
+          "title": "Lip Smacker Coca-Cola Tin Collection, Set of 6 Assorted Lip Balms | Moisturising gift set, 6 flavours: Coca-Cola, Cherry, Vanilla, Sprite, Fanta Orange, Fanta Strawberry",
+          "url": "https://www.amazon.es/dp/B0C466CNT2",
+          "canonical_brand": null,
+          "brand": "Lip Smacker"
+        },
+        {
+          "rank": 92,
+          "asin": "B0H3KJ25GN",
+          "title": "medicube Vita A Retinal Volume Booster Serum, with Volufiline, 4X-Retinoid | Retinal, Volufiline & 4X Retinoid Complex, Pore Refining & Firming for Visible Looks of Fine Lines, Wrinkles & Elasticity",
+          "url": "https://www.amazon.es/dp/B0H3KJ25GN",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 93,
+          "asin": "B0BQ19Y53N",
+          "title": "Cecotec Secador de Pelo de Viaje Plegable Bamba IoniCare Power&Go Heaven. 2000W, 2 Temperaturas, 2 Velocidades, Función de Aire Frío, Incluye Boquilla Concentradora y Difusor",
+          "url": "https://www.amazon.es/dp/B0BQ19Y53N",
+          "canonical_brand": null,
+          "brand": "Cecotec"
+        },
+        {
+          "rank": 94,
+          "asin": "B0CCYQDKK4",
+          "title": "ghd Max - Plancha de Pelo Profesional - Placas más anchas (42mm) | Tecnología Dual-Zone, cabello largo, grueso o rizado, más rápido, alisado, rizos y ondas - (Enchufe Europeo)",
+          "url": "https://www.amazon.es/dp/B0CCYQDKK4",
+          "canonical_brand": null,
+          "brand": "ghd"
+        },
+        {
+          "rank": 95,
+          "asin": "B071914GGL",
+          "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Tónico Exfoliante con Ácido Glicólico, Tónico diario iluminador y suavizante para un tono de piel más uniforme",
+          "url": "https://www.amazon.es/dp/B071914GGL",
+          "canonical_brand": null,
+          "brand": "The Ordinary"
+        },
+        {
+          "rank": 96,
+          "asin": "B0H5KD1ZTH",
+          "title": "Women's Beauty Pack 12 Cosmetics Products, Makeup, Perfumery and Beauty Accessories · Women's Gift Set with Lipsticks, Shades, Enamels, Brushes and Beauty Accessories · Cia&Co",
+          "url": "https://www.amazon.es/dp/B0H5KD1ZTH",
+          "canonical_brand": null,
+          "brand": "Cia&Co",
+          "store_brand": "Cia&Co",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.es/-/en/stores/CiaCo/page/4E325E11-447B-4BF6-800E-94C8FC4F51E2?lp_asin=B0H5KD1ZTH&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+        },
+        {
+          "rank": 97,
+          "asin": "B00UYJHLFY",
+          "title": "Rimmel London 60 Seconds Super Shine Nail Polish, Queen Of Tarts 315",
+          "url": "https://www.amazon.es/dp/B00UYJHLFY",
+          "canonical_brand": null,
+          "brand": "Rimmel London"
+        },
+        {
+          "rank": 98,
+          "asin": "B07PZ2H67L",
+          "title": "Beter - Natural Fiber Anti-Pull Skeleton Hair Brush Made of Wheat Fibers, Detangling Hair Brush, Anti-Tangle and Anti-Breakage Brush, Soft and No Pull, For All Hair Types",
+          "url": "https://www.amazon.es/dp/B07PZ2H67L",
+          "canonical_brand": null,
+          "brand": "Beter"
+        },
+        {
+          "rank": 99,
+          "asin": "B0C7JVKYZB",
+          "title": "JODSONE 15 ml Nail Dehydrator Primer Base and Top Coat Semi-Permanent Glossy Surface Quick Drying Durable at Home DIY Nail Salon Girl Gift Keep Nail Art Design Long Lasting",
+          "url": "https://www.amazon.es/dp/B0C7JVKYZB",
+          "canonical_brand": null,
+          "brand": "미분류 후보"
+        },
+        {
+          "rank": 100,
+          "asin": "B0CCYPDLCQ",
+          "title": "ghd Gold - Plancha de Pelo Profesional Avanzada | Cabello más liso, brillante y sin encrespamiento, Tecnología Dual-Zone - Para todo tipo de cabello - (Enchufe Europeo)",
+          "url": "https://www.amazon.es/dp/B0CCYPDLCQ",
+          "canonical_brand": null,
+          "brand": "ghd"
+        }
+      ],
+      "products": [
+        {
+          "rank": 1,
+          "asin": "B0GHMZXX8Y",
+          "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick | PDRN & Collagen Multi-Purpose Balm Stick for Face, Eyes and Neck, Volumizing and Firming Effect, Korean Cosmetics",
+          "url": "https://www.amazon.es/dp/B0GHMZXX8Y",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 2,
+          "asin": "B0GCC2JV65",
+          "title": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with Peptides and Collagen, Reduces Signs of Aging, Improves Elasticity and Pores, Korean Cosmetics, 1 fl oz",
+          "url": "https://www.amazon.es/dp/B0GCC2JV65",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 3,
+          "asin": "B0DBF65JYY",
+          "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Niacinamide Peptide Serum for Hydration and Firmer Looking Skin, Improves Skin Tone, 1 fl oz",
+          "url": "https://www.amazon.es/dp/B0DBF65JYY",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 4,
+          "asin": "B0DTKCN3Z4",
+          "title": "Medicube Capsule Cream with Salmon DNA PDRN Pink Collagen | Lightweight Moisturizing Cream with PDRN and Niacinamide, Improves Skin Tone and Texture, Glow Hydration, Korean Cosmetics",
+          "url": "https://www.amazon.es/dp/B0DTKCN3Z4",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 5,
+          "asin": "B0DGPSZVW3",
+          "title": "medicube Collagen Jelly Cream | Facial Cream with Hydrolyzed Collagen, Hydration and Glow 24 Hours, Fuller and Firmer Skin, 50 ml",
+          "url": "https://www.amazon.es/dp/B0DGPSZVW3",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 8,
+          "asin": "B0G38FGSKL",
+          "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Patches for the Appearance of Dark Circles, Undereye Bags, Korean Skincare",
+          "url": "https://www.amazon.es/dp/B0G38FGSKL",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 9,
+          "asin": "B0GD6R7CFJ",
+          "title": "BIODANCE Collagen Peptide Eye Patches, Anti-Wrinkle for Expression Lines and Bags, Eye Contour, Korean Skin Care (60 Pcs)",
+          "url": "https://www.amazon.es/dp/B0GD6R7CFJ",
+          "canonical_brand": "바이오던스",
+          "brand": "바이오던스"
+        },
+        {
+          "rank": 10,
+          "asin": "B0DGTMR754",
+          "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen",
+          "url": "https://www.amazon.es/dp/B0DGTMR754",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 11,
+          "asin": "B0B2RM68G2",
+          "title": "BIODANCE Bio-Collagen Real Deep Mask, Overnight Hydrogel, 4 x 34 g | Pore minimising, elasticity improvement, hydrating, glass skin, Korean skincare, travel essentials, gifts for women",
+          "url": "https://www.amazon.es/dp/B0B2RM68G2",
+          "canonical_brand": "바이오던스",
+          "brand": "바이오던스"
+        },
+        {
+          "rank": 12,
+          "asin": "B0DWMSM6Y9",
+          "title": "medicube Salmon DNA PDRN Pink Peptide Eye Cream, 99% Retinol, 30 ml | Niacinamide 5%, dark circles, fine lines, firmer-looking skin, hydrating Korean skincare, fragrance free",
+          "url": "https://www.amazon.es/dp/B0DWMSM6Y9",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 13,
+          "asin": "B0BFQ9RD5B",
+          "title": "d'alba Piedmont Italian White Truffle First Spray Serum (100 ml) | Vegan Skincare, Moisturizing Face Mist, Multifunctional Spray, For All Skin Types, Korean Skincare",
+          "url": "https://www.amazon.es/dp/B0BFQ9RD5B",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 15,
+          "asin": "B09V7Z4TJG",
+          "title": "medicube Toner Pads Zero Pore Pad 2.0 | Dual Texture Toning Pads for Exfoliation and Pores with AHA and BHA, All Skin Types, Korean Cosmetics, 70 Discs",
+          "url": "https://www.amazon.es/dp/B09V7Z4TJG",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 16,
+          "asin": "B09SZ5JX2Y",
+          "title": "d'alba Piedmont Truffle White Double Serum All-in-one Multi Balm | Vegan Skin Care, 3 in 1 Treatment, Wrinkle Balm, Korean Skincare",
+          "url": "https://www.amazon.es/dp/B09SZ5JX2Y",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 17,
+          "asin": "B0DK4Y2YP3",
+          "title": "Celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0.1% Retinal, 3% Matryxyl, High Potency Retinoid, Anti-Aging, Pore Minimizer, Fine Lines, Skin Firmness",
+          "url": "https://www.amazon.es/dp/B0DK4Y2YP3",
+          "canonical_brand": "셀리맥스",
+          "brand": "셀리맥스"
+        },
+        {
+          "rank": 19,
+          "asin": "B0BRMYHMS5",
+          "title": "medicube Collagen Night Wrapping Mask, Overnight Peel Off Face Mask, 75 ml | Elasticity and hydration care, reduces sagging and dullness, hydrolysed collagen for glowing skin, Korean skin care",
+          "url": "https://www.amazon.es/dp/B0BRMYHMS5",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 24,
+          "asin": "B09D7QJP1M",
+          "title": "d'alba Waterfull SPF50+PA++++ Italian White Truffle, Tinted Sun Cream with | SPF 50+ PA+++, UVA/UVB protection, tinted, hydrating hybrid sun protection for a radiant complexion",
+          "url": "https://www.amazon.es/dp/B09D7QJP1M",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 25,
+          "asin": "B0FKGJYFC8",
+          "title": "Dr.Althea 345 Relief Cream | Face Moisturizer for Soothing Recovery and Blemish Care with PDRN & Niacinamide | Korean Vegan Skin Care for All Skin Types, 50ml (Ver.2 - Pack of 1)",
+          "url": "https://www.amazon.es/dp/B0FKGJYFC8",
+          "canonical_brand": "닥터엘시아",
+          "brand": "닥터엘시아"
+        },
+        {
+          "rank": 28,
+          "asin": "B0D1G7XF9X",
+          "title": "medicube Zero Pore Blackhead Mud Facial Mask | Refreshing Korean Mud Mask, Pore Firming, Quick Formula 3 Minute with AHA, BHA, PHA and Clay 100g",
+          "url": "https://www.amazon.es/dp/B0D1G7XF9X",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 35,
+          "asin": "B0DX122DHW",
+          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, Facial Serum for Sensitive Skin, Hyaluronic Acid, Niacinamide, Spot Care, Natural Color, Vegan, Korean Skincare (30 ml (1.01 fl oz).)",
+          "url": "https://www.amazon.es/dp/B0DX122DHW",
+          "canonical_brand": "아누아",
+          "brand": "아누아"
+        },
+        {
+          "rank": 36,
+          "asin": "B0GS8YKMN3",
+          "title": "medicube Booster Pro X2™ | Beauty 7 in 1 Device for Pores, Firmness and Luminosity, Customized Modes for Masks, Korean Cosmetics, Pink",
+          "url": "https://www.amazon.es/dp/B0GS8YKMN3",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 41,
+          "asin": "B0BPXT3GBN",
+          "title": "Medicube Triple Collagen Cream | Hydrating Cream with Hyaluronic Acid, Shea Butter, Firming Effect, Korean Cosmetics, 50 ml",
+          "url": "https://www.amazon.es/dp/B0BPXT3GBN",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 45,
+          "asin": "B0GVQ6NYR3",
+          "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% – For the Look of Fine Lines, Jawline, Neck, Décolleté, Korean Skincare, 90 g",
+          "url": "https://www.amazon.es/dp/B0GVQ6NYR3",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 49,
+          "asin": "B09C1B7BH5",
+          "title": "medicube Facial Cleanser Zero Foam Cleanser for Pore & Excess Oil Care | Gentle Facial Cleanser, Sebo Control, Pore Hydration & Minimization, Korean Cosmetics, Sensitive Skin, 120g",
+          "url": "https://www.amazon.es/dp/B09C1B7BH5",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        },
+        {
+          "rank": 78,
+          "asin": "B0FJLNLKSJ",
+          "title": "d'Alba Piedmont White Truffle Intensive The Real Eye Patch, 68 Patches | Against eye bags and dark circles, anti-ageing, moisturising, brightening, Korean skin care",
+          "url": "https://www.amazon.es/dp/B0FJLNLKSJ",
+          "canonical_brand": "달바",
+          "brand": "달바"
+        },
+        {
+          "rank": 92,
+          "asin": "B0H3KJ25GN",
+          "title": "medicube Vita A Retinal Volume Booster Serum, with Volufiline, 4X-Retinoid | Retinal, Volufiline & 4X Retinoid Complex, Pore Refining & Firming for Visible Looks of Fine Lines, Wrinkles & Elasticity",
+          "url": "https://www.amazon.es/dp/B0H3KJ25GN",
+          "canonical_brand": "메디큐브",
+          "brand": "메디큐브"
+        }
+      ]
     },
     {
       "code": "IT",
@@ -4395,7 +5588,7 @@
         100
       ],
       "fresh_complete": true,
-      "preserved_from_earlier_run": false,
+      "preserved_from_earlier_run": true,
       "attempts": 1,
       "error": null,
       "collected_at_kst": "2026-12-21 05:36:40",
@@ -4934,7 +6127,10 @@
           "title": "WALTZ7 Shower Bomb Set, 16 Pieces with 8 Fragrances, Aromatherapy Shower Tablets with Natural Essential Oils, Wellness Gift Set, Austrian Quality Brand",
           "url": "https://www.amazon.it/dp/B07B4J4RW7",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "WALTZ 7",
+          "store_brand": "WALTZ 7",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.it/-/en/stores/WALTZ7/page/0A63141C-DCC5-4B32-BADC-A9B68E2549A4?lp_asin=B07B4J4RW7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 68,
@@ -5038,7 +6234,10 @@
           "title": "MUGLER Alien Eau de Parfum for Women, Amber, Woody and Floral, Extraordinary Fragrance, Refillable | Gelsomino Sambac, Cashmeran e Ambra Bianca, Iconica Fragranza Ricaricabile, Solare, Misteriosa, Avvolgente",
           "url": "https://www.amazon.it/dp/B08ZXY1B7H",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "Mugler",
+          "store_brand": "Mugler",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.de/-/en/stores/Mugler/page/16627A86-5F12-41FD-B2DC-ED39F0034BA4?lp_asin=B08ZXY1B7H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 81,
@@ -5142,7 +6341,10 @@
           "title": "Beakey Make Up Brushes Set, 10 Makeup Brushes with 2 Face Sponges | Soft Synthetic Bristles, Foundation Brushes, Powder, Blush and Eyes, for Daily Face Makeup",
           "url": "https://www.amazon.it/dp/B01F36JBDM",
           "canonical_brand": null,
-          "brand": "미분류 후보"
+          "brand": "BEAKEY",
+          "store_brand": "BEAKEY",
+          "brand_source": "amazon_store_link",
+          "store_brand_source_url": "https://www.amazon.fr/-/en/stores/BEAKEY/page/2CEC8A03-E706-4D0C-B186-795814E19AD5?lp_asin=B01F36JBDM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
         },
         {
           "rank": 94,

@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-20T20:36:42.466Z",
+  "collected_at_utc": "2026-12-20T20:52:49.092Z",
   "market_code": "DE",
   "complete": true,
   "checked_ranks": 100,
@@ -235,7 +235,10 @@
       "title": "MUGLER Alien Eau de Parfum für Damen, holzig-blumig, duftet nach Amber | Steht für Selbstentfaltung und Strahlkraft; verkörpert eine Sonnengöttin, die fasziniert und in den Bann zieht",
       "url": "https://www.amazon.de/dp/B08ZXY1B7H",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Mugler",
+      "store_brand": "Mugler",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.de/-/en/stores/Mugler/page/16627A86-5F12-41FD-B2DC-ED39F0034BA4?lp_asin=B08ZXY1B7H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 30,
@@ -251,7 +254,10 @@
       "title": "Gifts for Women, Spa Luxury Christmas Gifts, 8-Piece Rose Fragrance Bath Gift Set, Women, Birthday Gift, Wellness Gift Set for Women, Beauty Set with Decorative Bathtub, Mother's Day Gift",
       "url": "https://www.amazon.de/dp/B0BWJV7BBC",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "spa luxetique",
+      "store_brand": "spa luxetique",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.de/-/en/stores/SpaLuxetique/page/4F8C784D-F323-469C-BC80-CEAA3022CA0C?lp_asin=B0BWJV7BBC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 32,

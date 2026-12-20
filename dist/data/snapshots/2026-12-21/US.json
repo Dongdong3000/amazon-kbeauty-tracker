@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-20T20:36:42.458Z",
+  "collected_at_utc": "2026-12-20T20:52:49.079Z",
   "market_code": "US",
   "complete": true,
   "checked_ranks": 100,
@@ -43,7 +43,10 @@
       "title": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
       "url": "https://www.amazon.com/dp/B074PVTPBW",
       "canonical_brand": null,
-      "brand": "Hero Cosmetics"
+      "brand": "Mighty Patch",
+      "store_brand": "Mighty Patch",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/HeroCosmetics/page/FACECC10-A0DD-4CB4-A4AE-329E2E6E6D61?lp_asin=B074PVTPBW&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
     },
     {
       "rank": 6,
@@ -139,7 +142,10 @@
       "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Accessories,Personal Care Tools,Travel Nail Care Tools Kit,Gifts for Men Women",
       "url": "https://www.amazon.com/dp/B07GGR1N4Y",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Aceoce",
+      "store_brand": "Aceoce",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/ProfessionalManicureSet/page/D64B2974-66CA-47F2-AAB5-6F5AAC60BB95?lp_asin=B07GGR1N4Y&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 18,
@@ -219,7 +225,10 @@
       "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ultimate Gifts for Men - Whole Body Odor Control, Aluminum-Free Ball Deodorant for Men's Private Parts, 3.4 Fl Oz - Original",
       "url": "https://www.amazon.com/dp/B07S1BNNYD",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "HAPPY NUTS",
+      "store_brand": "HAPPY NUTS",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/HappyNuts/page/E1693FF6-79E3-4437-959E-6DA69F09F631?lp_asin=B07S1BNNYD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 28,
@@ -323,7 +332,10 @@
       "title": "Victoria's Secret Body Fragrance Mist, Bare Vanilla - 8.4 fl oz",
       "url": "https://www.amazon.com/dp/B07JRG42D9",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Victoria's Secret",
+      "store_brand": "Victoria's Secret",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/VictoriasSecret/page/030CE456-12F1-493F-88B6-CB5F1028113E?lp_asin=B07JRG42D9&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
     },
     {
       "rank": 41,
@@ -539,7 +551,10 @@
       "title": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Set for Hydration & Glow",
       "url": "https://www.amazon.com/dp/B0967HYR5M",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "ZealSea",
+      "store_brand": "ZealSea",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.co.uk/stores/ZealSea/page/812A96C4-6D19-426F-A547-311159066F73?lp_asin=B0967HYR5M&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 68,
@@ -547,7 +562,10 @@
       "title": "Bellavita Luxury Honey Oud Eau de Parfum Unisex, 3.38 fl oz (100 ml) | Sweet Arabic Perfume for Women & Cologne for Men, Bergamot, Rose, Amber & Vanilla Notes, Oriental Woody, Holiday Gift",
       "url": "https://www.amazon.com/dp/B09X5BQ969",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "Bella Vita Luxury",
+      "store_brand": "Bella Vita Luxury",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/BellavitaLuxury/page/5AC8CB67-EB8C-44E4-B3CD-B2C0C6A3621F?lp_asin=B09X5BQ969&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
     },
     {
       "rank": 69,
@@ -635,7 +653,10 @@
       "title": "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light, Trifold Makeup Mirror | Touch Dimming, Dual Power, Clear View for Makeup, Skincare. Dorm Room Essentials. Birthday Gifts for Women, Mom, Wife, Girls",
       "url": "https://www.amazon.com/dp/B09F2J4SX1",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "HUONUL",
+      "store_brand": "HUONUL",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/HUONUL/page/A7C4C62B-3881-4C8B-A9AE-AD9C618549C1?lp_asin=B09F2J4SX1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
     },
     {
       "rank": 80,
@@ -643,7 +664,10 @@
       "title": "ChapStick Moisturizer Original Lip Balm Tubes, SPF 15 and Skin Protectant - 0.15 Oz (Pack of 3)",
       "url": "https://www.amazon.com/dp/B000GG64O4",
       "canonical_brand": null,
-      "brand": "미분류 후보"
+      "brand": "ChapStick",
+      "store_brand": "ChapStick",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.com/stores/ChapStick/page/2D3E2D32-F6F5-4D71-AB20-F481767ADA19?lp_asin=B000GG64O4&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
     },
     {
       "rank": 81,
