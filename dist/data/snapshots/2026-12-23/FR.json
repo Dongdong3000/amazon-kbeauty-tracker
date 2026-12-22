@@ -1,0 +1,955 @@
+{
+  "collected_at_utc": "2026-12-22T20:36:29.746Z",
+  "market_code": "FR",
+  "complete": true,
+  "checked_ranks": 100,
+  "all_products_complete": true,
+  "all_products": [
+    {
+      "rank": 1,
+      "asin": "B0B2RM68G2",
+      "title": "BIODANCE Bio-Collagen Real Deep Mask, Overnight Hydrogel, 4 x 34 g | Pore minimising, elasticity improvement, hydrating, glass skin, Korean skincare, travel essentials, gifts for women",
+      "url": "https://www.amazon.fr/dp/B0B2RM68G2",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 2,
+      "asin": "B00GSUCEJ6",
+      "title": "Essence I Love Extreme Crazy Volume Mascara, Long-Lasting, Curling (12 ml) | Extreme Volume, Curling, Lengthening, Long-lasting, Mascara",
+      "url": "https://www.amazon.fr/dp/B00GSUCEJ6",
+      "canonical_brand": null,
+      "brand": "Essence Cosmetics"
+    },
+    {
+      "rank": 3,
+      "asin": "B08P4YPB8Q",
+      "title": "Maybelline New York Sky High Volume Intense Very Black Mascara 5ml | Bamboo extracts and fibres, Flexible brush captures every lashe, Dermatologically tested, Sensitive eyes and lenses",
+      "url": "https://www.amazon.fr/dp/B08P4YPB8Q",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 4,
+      "asin": "B0GD6R7CFJ",
+      "title": "BIODANCE Collagen Peptide Under Eye Patches, Hydrogel Eye Patches with Collagen Peptides, For Dark Circles, Bags and Fine Lines, K-Beauty Korean, 60 Patches",
+      "url": "https://www.amazon.fr/dp/B0GD6R7CFJ",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 5,
+      "asin": "B09V7Z4TJG",
+      "title": "medicube Zero Pore Pad 2.0 Pore Care Exfoliating Pads | Pad double texture AHA 4.5% & BHA 0.45%, Lactic and salicylic acids, Exfoliation, All skin types, 70 pcs",
+      "url": "https://www.amazon.fr/dp/B09V7Z4TJG",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 6,
+      "asin": "B0DGPSZVW3",
+      "title": "medicube Jelly Collagen & Niacinamide Cream 50ml | Hydrolyzed Collagen Freeze Dried Skin Barrier, Glow 24H & Lift Effect, Korean Care, 50ml",
+      "url": "https://www.amazon.fr/dp/B0DGPSZVW3",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 7,
+      "asin": "B0DK4Y2YP3",
+      "title": "celimax The Vita A Retinal Shot Tightening Booster | 0.1% Retinal, 3% Matryxyl, High Power Retinoid, Anti-Aging, Pore Tightening, Fine Lines, Skin Firming",
+      "url": "https://www.amazon.fr/dp/B0DK4Y2YP3",
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스"
+    },
+    {
+      "rank": 8,
+      "asin": "B0FHBJXX9M",
+      "title": "Erborian CC Cream Centella, Tinted Concealer | Korean cosmetics, good mine and shine, long-lasting hydration, unifies and brightens, natural luminous finish, light texture",
+      "url": "https://www.amazon.fr/dp/B0FHBJXX9M",
+      "canonical_brand": null,
+      "brand": "Erborian"
+    },
+    {
+      "rank": 9,
+      "asin": "B0CQP9S97Y",
+      "title": "Franck Provost Expert Protection 230°C 4-in-1 Leave-In Spray 190 ml | Pro-Keratin and Ceramide, +68% shine, 24-hour anti-frizz action, no ethyl alcohol or mineral oil",
+      "url": "https://www.amazon.fr/dp/B0CQP9S97Y",
+      "canonical_brand": null,
+      "brand": "Franck Provost"
+    },
+    {
+      "rank": 10,
+      "asin": "B01MDTVZTZ",
+      "title": "The Ordinary Niacinamide 10% + Zinc 1%, Brightening & Smoothing Serum for Blemish-Prone Skin, 30ml",
+      "url": "https://www.amazon.fr/dp/B01MDTVZTZ",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 11,
+      "asin": "B0CGMBM6D4",
+      "title": "L'Oreal Paris Infallible Waterproof Make-Up Fixing Spray 36h 75ml | No transfer in 3 seconds, lightweight, non-sticky formula, sweat and water resistant, long-lasting hold",
+      "url": "https://www.amazon.fr/dp/B0CGMBM6D4",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 12,
+      "asin": "B0GHPFNC84",
+      "title": "Mixa Cica Repair Cream, Very Dry and Rough Skin, Face, Body, Hands, 400 ml | 90% less roughness, 100-hour action, 10% urea and amino acid, non-greasy, hypoallergenic, tested on sensitive skin",
+      "url": "https://www.amazon.fr/dp/B0GHPFNC84",
+      "canonical_brand": null,
+      "brand": "Mixa"
+    },
+    {
+      "rank": 13,
+      "asin": "B088WCR8M3",
+      "title": "Azzaro Sport Eau de Toilette - Men's Fragrance Fresh and Pure - Citrus, Aromatic & Woody Fragrance - For Casual Everyday Wear - Luxury Perfume for Men",
+      "url": "https://www.amazon.fr/dp/B088WCR8M3",
+      "canonical_brand": null,
+      "brand": "Azzaro",
+      "store_brand": "Azzaro",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Azzaro/page/FF3F3222-BC6F-43E0-A5F1-D86DD62D0EB0?lp_asin=B088WCR8M3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    {
+      "rank": 14,
+      "asin": "B0DXFVSWVJ",
+      "title": "CARRYBOO - 540 100% Organic Baby Cotton Pads - Ultra Soft for Sensitive Skin - Hypoallergenic - Changing & Grooming - Made in France | Hypoallergénique - Change & Toilette - Fabriqués en France",
+      "url": "https://www.amazon.fr/dp/B0DXFVSWVJ",
+      "canonical_brand": null,
+      "brand": "CARRYBOO"
+    },
+    {
+      "rank": 15,
+      "asin": "B071914GGL",
+      "title": "The Ordinary Tonique Exfoliant à l'Acide Glycolique 7%",
+      "url": "https://www.amazon.fr/dp/B071914GGL",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 16,
+      "asin": "B00T0C9XRK",
+      "title": "essence Lash PRINCESS false lash effect mascara (12 ml) | Volumizing Mascara with Conical Fibre Brush, False Eyelashes Effect, Vegan Cosmetic Fragrance Free 12ml",
+      "url": "https://www.amazon.fr/dp/B00T0C9XRK",
+      "canonical_brand": null,
+      "brand": "Essence"
+    },
+    {
+      "rank": 17,
+      "asin": "B0DDCHNPBR",
+      "title": "BaByliss Smooth Finish 1200 4-in-1 Blower Brush, 1200 W, Pink | Ceramic Ionic Heating Brush, 4 Accessories for Drying, Smoothing, Volume and Styling AS122E",
+      "url": "https://www.amazon.fr/dp/B0DDCHNPBR",
+      "canonical_brand": null,
+      "brand": "BaByliss"
+    },
+    {
+      "rank": 18,
+      "asin": "B0B6CL1QHM",
+      "title": "UNA GELLA Short American Almond Nail Capsule, 216 Pieces 12 Sizes Pre-Shaped Nail Capsules for Acrylic Extensions DIY for Salon at Home",
+      "url": "https://www.amazon.fr/dp/B0B6CL1QHM",
+      "canonical_brand": null,
+      "brand": "UNA GELLA"
+    },
+    {
+      "rank": 19,
+      "asin": "B0GTMZYTXC",
+      "title": "Maybelline New York Eyelash Sensationnel Mascara Body Brick Brown 95ml | Double helix curved brush, 24-hour hold without transfer, ophthalmologically tested sensitive eyes, 93% lifted eyelashes",
+      "url": "https://www.amazon.fr/dp/B0GTMZYTXC",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 20,
+      "asin": "B0B7RQ46LD",
+      "title": "CeraVe - Gel Moussant Anti-Imperfections - Purifie la Peau en douceur et Réduit les Imperfections - Acide Salicylique, Argile Blanche, Céramides et Niacinamide - Peau à Tendance Acnéique",
+      "url": "https://www.amazon.fr/dp/B0B7RQ46LD",
+      "canonical_brand": null,
+      "brand": "CeraVe"
+    },
+    {
+      "rank": 21,
+      "asin": "B07DBS1RV9",
+      "title": "KIKO Milano 3D Hydra Lipgloss - Shade 17 Pearly Mauve | Moisturising | 3D Volume Effect | Non-Sticky | Flocked Applicator | Long Lasting",
+      "url": "https://www.amazon.fr/dp/B07DBS1RV9",
+      "canonical_brand": null,
+      "brand": "KIKO Milano"
+    },
+    {
+      "rank": 22,
+      "asin": "B0BZT18Y7J",
+      "title": "KIKO Milano Long Lasting Eyeshadow Stick - Shade 14 Rosy Brown | Stick Format | Creamy | Argan Oil | 24 Hour Hold | No Transfer",
+      "url": "https://www.amazon.fr/dp/B0BZT18Y7J",
+      "canonical_brand": null,
+      "brand": "KIKO Milano"
+    },
+    {
+      "rank": 23,
+      "asin": "B0CZ5VPJ81",
+      "title": "NYX Professional Makeup Buttermelt Blush Powder Melting Feeling Butta | Cream-powder melting texture, 12-hour hold without transfer, soft matte or glowy finish, 12 shades",
+      "url": "https://www.amazon.fr/dp/B0CZ5VPJ81",
+      "canonical_brand": null,
+      "brand": "NYX Professional Makeup"
+    },
+    {
+      "rank": 24,
+      "asin": "B00AI7COA4",
+      "title": "REXONA Maximum Protection Women's Deodorant Stick Clean Scent 45 ml | Anti-perspirant, 96 hours of effectiveness anti-perspiration and anti-odour, 3x more effective, dermatologically tested",
+      "url": "https://www.amazon.fr/dp/B00AI7COA4",
+      "canonical_brand": null,
+      "brand": "Rexona"
+    },
+    {
+      "rank": 25,
+      "asin": "B0BLCZX6XP",
+      "title": "Maybelline New York Instant Anti-Age Eraser Concealer 01 Beige Rosé 6.8 ml | Antioxidant goji berry, patented micro-applicator, adjustable coverage, sculpts and illuminates, vegan",
+      "url": "https://www.amazon.fr/dp/B0BLCZX6XP",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 26,
+      "asin": "B00JWVCHKE",
+      "title": "Garnier Olia Permanent Hair Colour, Ammonia-Free, 4.15 Ice Brown | 60% natural flower oils, ODS technology, long-lasting rich vibrant colour, silk and shine conditioner included",
+      "url": "https://www.amazon.fr/dp/B00JWVCHKE",
+      "canonical_brand": null,
+      "brand": "Garnier"
+    },
+    {
+      "rank": 27,
+      "asin": "B0038E8OOO",
+      "title": "essence LONG-LASTING eye pencil crayon yeux longue tenue, black, longlasting, defining (0.28g) | Longue tenue, Regard mis en valeur, Eyeliner, Mécanisme rotatif, Regard intense",
+      "url": "https://www.amazon.fr/dp/B0038E8OOO",
+      "canonical_brand": null,
+      "brand": "Essence"
+    },
+    {
+      "rank": 28,
+      "asin": "B0GHMZXX8Y",
+      "title": "medicube Stick Balm Multi Volume PDRN Pink Collagen Face & Body | Volufilin, PDRN, NAD, Collagen, Eye, Neck, Forehead & Lip Care, Plumping Effect, Radiance, K-Beauty",
+      "url": "https://www.amazon.fr/dp/B0GHMZXX8Y",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 29,
+      "asin": "B0D1G7XF9X",
+      "title": "medicube Zero Pore Mask Clay Blackheads Pore Care | AHA BHA PHA Clay Mask, Pore Care, Blackheads, Fresh Effect, Quick Dry 3 Minutes, Korean Care, 100g",
+      "url": "https://www.amazon.fr/dp/B0D1G7XF9X",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 30,
+      "asin": "B0748GK317",
+      "title": "WONDERBOX Moments en Duo pour 2 Personnes - Plus de 3000 Activités : Gastronomie, Bien-être, Sport, Loisirs - Idée Cadeau Couple",
+      "url": "https://www.amazon.fr/dp/B0748GK317",
+      "canonical_brand": null,
+      "brand": "WONDERBOX",
+      "store_brand": "WONDERBOX",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Wonderbox/page/FFFFF57B-8D46-4A5C-BF07-5A30FFDCA147?lp_asin=B0748GK317&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    {
+      "rank": 31,
+      "asin": "B0BRMYHMS5",
+      "title": "medicube Mask Wrapping Collagen Peel Off Night 75 ml | Hydration & elasticity care with hydrolyzed collagen, For a radiant complexion, Korean care",
+      "url": "https://www.amazon.fr/dp/B0BRMYHMS5",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 32,
+      "asin": "B0G38FGSKL",
+      "title": "PDRN Pink Caffeine Collagen Eye Patch (60 Patches)",
+      "url": "https://www.amazon.fr/dp/B0G38FGSKL",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 33,
+      "asin": "B0GCC2JV65",
+      "title": "medicube NAD EGF Firming Serum Face & Neck 1 fl oz | Anti-Aging Serum, Peptide EGF, NAD, Collagen, For Skin Elasticity, Pore Appearance, Fine Lines, Korean Care",
+      "url": "https://www.amazon.fr/dp/B0GCC2JV65",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 34,
+      "asin": "B09YRQ49PZ",
+      "title": "essence 8h Matte Comfort Lipliner, No. 04 Rosy Nude, matte, 0.3 g | Waterproof, Lasts up to 8 hours, Instant result, Vegan, Microplastic particle free, Cruelty free, Built-in sharpener",
+      "url": "https://www.amazon.fr/dp/B09YRQ49PZ",
+      "canonical_brand": null,
+      "brand": "Essence Cosmetics"
+    },
+    {
+      "rank": 35,
+      "asin": "B00M9B66BU",
+      "title": "Pack of 2 150 ml | Soin sans rinçage aux dix bienfaits qui protège de la chaleur et soigne tous types de cheveux, formule vegan",
+      "url": "https://www.amazon.fr/dp/B00M9B66BU",
+      "canonical_brand": null,
+      "brand": "REVLON PROFESSIONAL"
+    },
+    {
+      "rank": 36,
+      "asin": "B076NHCZTN",
+      "title": "Demeliss Saint Algae Titanium Steam Straightener – Titanium Plates – Ultra Powerful Steam – Integrated XL Tank 40 ml – Removable Comb – Smoothing All Hair Types – 5 Temperatures – Professional",
+      "url": "https://www.amazon.fr/dp/B076NHCZTN",
+      "canonical_brand": null,
+      "brand": "Demeliss"
+    },
+    {
+      "rank": 37,
+      "asin": "B0D1VX25QB",
+      "title": "Taft 2-in-1 Styling Powder 10g Instant Volume Mattifying Residus Free | Mattifying Effect, No Residus, No Glue, Light Hair, Root Application, 10g",
+      "url": "https://www.amazon.fr/dp/B0D1VX25QB",
+      "canonical_brand": null,
+      "brand": "Taft"
+    },
+    {
+      "rank": 38,
+      "asin": "B007BJEKIQ",
+      "title": "BaByliss C332E 32 mm Curling Tong, Satin Touch, 10 Heat Settings | Loose curls, 110-180 °C, 60-second heat-up, insulated tip, integrated stand, 1.8 m swivel cord, black and pink",
+      "url": "https://www.amazon.fr/dp/B007BJEKIQ",
+      "canonical_brand": null,
+      "brand": "BaByliss"
+    },
+    {
+      "rank": 39,
+      "asin": "B0FVG27N2W",
+      "title": "Garnier Fructis Curls Method Jelly 100H Hydration & Definition 370ml | Styling & moisturising hair jelly, hyaluronic acid + shaping agent, fixed without freezing, no cardboard effect",
+      "url": "https://www.amazon.fr/dp/B0FVG27N2W",
+      "canonical_brand": null,
+      "brand": "Garnier"
+    },
+    {
+      "rank": 40,
+      "asin": "B00QJQ7SDQ",
+      "title": "Maybelline New York Sensational Volume Eyelash Mascara Very Black 9.4ml | Brush 6 sizes with rose oil enriched with silky soft eyelashes, no bundles or cardboard effect",
+      "url": "https://www.amazon.fr/dp/B00QJQ7SDQ",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 41,
+      "asin": "B07P9TJL9V",
+      "title": "Lotus Organic Paper and Cotton Swabs - Bag of 160 Sticks | 100% Organic Cotton - Multi-purpose - Minigrip Resealable Bag - Recyclable Paper Rod",
+      "url": "https://www.amazon.fr/dp/B07P9TJL9V",
+      "canonical_brand": null,
+      "brand": "Lotus"
+    },
+    {
+      "rank": 42,
+      "asin": "B0F99MLPQN",
+      "title": "DESSANGE Morphose Keratin Leave-In Treatment for Damaged Hair 50 ml | Seals & waterproofs hair fiber, Mirror shine, Semi-permanent Resurfacing, Keratin Morphose range",
+      "url": "https://www.amazon.fr/dp/B0F99MLPQN",
+      "canonical_brand": null,
+      "brand": "DESSANGE"
+    },
+    {
+      "rank": 43,
+      "asin": "B07KGT94LB",
+      "title": "Maybelline New York Tattoo Liner Gel Pencil, 900 Deep Onyx, Waterproof | Long-lasting tattoo effect, up to 36 hours of intense colour, smudge-proof gel formula, sharpenable with built-in sharpener",
+      "url": "https://www.amazon.fr/dp/B07KGT94LB",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 44,
+      "asin": "B07S9JFN7W",
+      "title": "KIKO Milano Lip Volume Tutu Pink - Pink Tutu Shade | Lip Care | Volume Effect | Natural Colour | Long-Lasting",
+      "url": "https://www.amazon.fr/dp/B07S9JFN7W",
+      "canonical_brand": null,
+      "brand": "KIKO Milano"
+    },
+    {
+      "rank": 45,
+      "asin": "B09716YCGX",
+      "title": "L'OREAL PROFESSIONNEL - Masque Metal Detox - Cheveux Secs & Abîmés | Cheveux Lisses & Bouclés à Frisés, Naturels & Colorés - Hydratation 1000H - Casse -97% - Douceur +96% - Soin Protecteur",
+      "url": "https://www.amazon.fr/dp/B09716YCGX",
+      "canonical_brand": null,
+      "brand": "L'Oréal Professionnel"
+    },
+    {
+      "rank": 46,
+      "asin": "B07RB9GXGR",
+      "title": "BIONOBLE Organic Jojoba Oil - Hair, Face, Body, Skin, Beard - 50 ml | Cold Pressed, 100% Pure - Balances Sebum, Softens, Anti-Acne - Vegan Jojoba Oil - Glass Bottle, Pipette, Pump",
+      "url": "https://www.amazon.fr/dp/B07RB9GXGR",
+      "canonical_brand": null,
+      "brand": "BIONOBLE"
+    },
+    {
+      "rank": 47,
+      "asin": "B09NQH1P4S",
+      "title": "Maybelline New York SuperStay Vinyl Ink Liquid Lipstick Coy 20 | Lasts 16 hours without transfer, ultra-glossy vinyl finish, Comfortable elastic ink, Highly concentrated pigments",
+      "url": "https://www.amazon.fr/dp/B09NQH1P4S",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 48,
+      "asin": "B0FPX87BRC",
+      "title": "L'Oréal Paris Telescopic Extensionist Mascara | Magnetic pigments lengthening fibres, 300 sculpting nubs, 24-hour hold, sensitive eyes lenses",
+      "url": "https://www.amazon.fr/dp/B0FPX87BRC",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 49,
+      "asin": "B0967HYR5M",
+      "title": "ZealSea Natural Face Masks for Women Girls Kids Spa Gift | Care before make-up, after school, teen sleepovers and family spa – 7 assorted face masks, hydration and glow",
+      "url": "https://www.amazon.fr/dp/B0967HYR5M",
+      "canonical_brand": null,
+      "brand": "ZealSea",
+      "store_brand": "ZealSea",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.co.uk/stores/ZealSea/page/812A96C4-6D19-426F-A547-311159066F73?lp_asin=B0967HYR5M&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    {
+      "rank": 50,
+      "asin": "B0DTKCN3Z4",
+      "title": "medicube Cream Capsule PDRN Pink Collagen Salmon DNA | Light Radiance Cream, PDRN, Niacinamide, Hydration, Uniform Complexion Care, Korean Care, 55g",
+      "url": "https://www.amazon.fr/dp/B0DTKCN3Z4",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 51,
+      "asin": "B07LGCGG6R",
+      "title": "Erborian - Crème Teintée Anti-Rougeur CC Red Correct | Soin du Visage Perfecteur Automatique de Teint avec Correction Colorielle - Teint Unifié - SPF 25 - Cosmétique Coréen",
+      "url": "https://www.amazon.fr/dp/B07LGCGG6R",
+      "canonical_brand": null,
+      "brand": "Erborian"
+    },
+    {
+      "rank": 52,
+      "asin": "B083YFNLXW",
+      "title": "L'Oréal Paris Revitalift Filler Hyaluronic Acid & Vegan PDRN Serum 30 ml | Plumps in 1 hour, -60% fine lines in 6 weeks, 3 types of hydrating molecules, inspired by Korean science, all skin types",
+      "url": "https://www.amazon.fr/dp/B083YFNLXW",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 53,
+      "asin": "B0DBF65JYY",
+      "title": "medicube PDRN Pink Peptide Serum with Salmon DNA, 30 ml | Pink glow serum, peptides and niacinamide, hydration, firm-looking skin, uneven tone care, Korean skincare",
+      "url": "https://www.amazon.fr/dp/B0DBF65JYY",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 54,
+      "asin": "B0DWMSM6Y9",
+      "title": "medicube Salmon & Pink Peptides PDRN DNA Eye Contour Serum | Retinol 99%, PDRN, Niacinamide, Hydration, Fine Line, Uniform Complexion, Korean Care, 30 ml",
+      "url": "https://www.amazon.fr/dp/B0DWMSM6Y9",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 55,
+      "asin": "B0041FXETY",
+      "title": "Guess Seductive for Women Eau de Toilette",
+      "url": "https://www.amazon.fr/dp/B0041FXETY",
+      "canonical_brand": null,
+      "brand": "GUESS",
+      "store_brand": "GUESS",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/Guess/page/5317BEFB-3D5B-4136-AEA8-6B839AE8C3B5?lp_asin=B0041FXETY&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    {
+      "rank": 56,
+      "asin": "B0F3P3X66C",
+      "title": "Garnier Good Ammonia-Free Permanent Hair Colour Light Brown Coffee 5.0 | 90% ingredients of natural origin, nourishing shea butter care, 100% grey hair coverage, vegan formula, 1 x 160 g",
+      "url": "https://www.amazon.fr/dp/B0F3P3X66C",
+      "canonical_brand": null,
+      "brand": "Garnier"
+    },
+    {
+      "rank": 57,
+      "asin": "B018B2YHUM",
+      "title": "L'Oréal Paris Magic Retouch Instant Root Touch, Dark Brown | Camouflage visible roots and white hair in 3 seconds until the next shampoo, with a natural result.",
+      "url": "https://www.amazon.fr/dp/B018B2YHUM",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 58,
+      "asin": "B097YXF931",
+      "title": "Magic Hair Brush - Instant Detangling - Boar Bristles & Nylon - Anti-Breakage & Anti-Static - For Curly, Smooth, Thick or Thin Hair - Men, Women, Kids",
+      "url": "https://www.amazon.fr/dp/B097YXF931",
+      "canonical_brand": null,
+      "brand": "Sakkal"
+    },
+    {
+      "rank": 59,
+      "asin": "B0F99M3N8L",
+      "title": "L'Oreal Paris Revitalift Laser Anti-Puffiness Eye Contour Cream 15 ml | Gel-lifting technology, resistant to facial movements, Ophthalmological tested, all skin types",
+      "url": "https://www.amazon.fr/dp/B0F99M3N8L",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 60,
+      "asin": "B0CXJ5BQM6",
+      "title": "Sularpek 2pcs False Nail Glue, 10ml Extra Strong Nail Glue with Brush, Quick Drying Professional Glues for False Nails Glued, Repairs Broken Nails",
+      "url": "https://www.amazon.fr/dp/B0CXJ5BQM6",
+      "canonical_brand": null,
+      "brand": "Sularpek"
+    },
+    {
+      "rank": 61,
+      "asin": "B0DGTMR754",
+      "title": "medicube PDRN Pink Collagen Salmon DNA Gel Mask x4 | Night Mask, Glass Skin Effect, Hydration, Elasticity, Firmness, Collagen, Korean Care, 28g x 4",
+      "url": "https://www.amazon.fr/dp/B0DGTMR754",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 62,
+      "asin": "B0CVVNX9LC",
+      "title": "CANNI UV Gel Nail Polish Set, 6 Colours, Glitter Red and Deep Red, 9 ml | Semi-permanent soak-off colour gel, HEMA free, chip-resistant, high gloss, long lasting, DIY manicure and nail art",
+      "url": "https://www.amazon.fr/dp/B0CVVNX9LC",
+      "canonical_brand": null,
+      "brand": "CANNI"
+    },
+    {
+      "rank": 63,
+      "asin": "B07W4X74JC",
+      "title": "BaByliss Turbo Smooth Hair Dryer 2200W with Diffuser, Black | D572DE Wide Diffuser, Ionic Anti-Frizz Technology, 3 Temperatures and 2 Speed, Hair Dryer Diffuser Curl, D572DE",
+      "url": "https://www.amazon.fr/dp/B07W4X74JC",
+      "canonical_brand": null,
+      "brand": "BaByliss"
+    },
+    {
+      "rank": 64,
+      "asin": "B0CGM4J3S1",
+      "title": "Manucurist Green Dark Pansy Burgundy Nail Polish, Quick Dry, 15 ml | Long-lasting vegan nail varnish, 9-free, plant-based, classic manicure effect, no lamp needed, made in France",
+      "url": "https://www.amazon.fr/dp/B0CGM4J3S1",
+      "canonical_brand": null,
+      "brand": "Manucurist"
+    },
+    {
+      "rank": 65,
+      "asin": "B0HHJJCTCY",
+      "title": "Loly's Secrets Christmas Gift Set - Volume Definition Curls | Christmas Gift: Set of 3 curls styling products. Volume foam, jelly definition, moisturizing spray for daily refresh.",
+      "url": "https://www.amazon.fr/dp/B0HHJJCTCY",
+      "canonical_brand": null,
+      "brand": "Les Secrets de Loly",
+      "store_brand": "LES SECRETS DE LOLY",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/LesSecretsdeLoly/page/78188123-1A66-4A20-A37A-64A637D0C059?lp_asin=B0HHJJCTCY&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    {
+      "rank": 66,
+      "asin": "B01F36JBDM",
+      "title": "BEAKEY Make-Up Brushes, Kit of 10 Brushes, 2 Sponges for Face and Eyes | Soft synthetic bristles, foundation brush, powder brush, blush brush, tanning brush, eye brushes, daily make-up",
+      "url": "https://www.amazon.fr/dp/B01F36JBDM",
+      "canonical_brand": null,
+      "brand": "BEAKEY",
+      "store_brand": "BEAKEY",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/BEAKEY/page/2CEC8A03-E706-4D0C-B186-795814E19AD5?lp_asin=B01F36JBDM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    {
+      "rank": 67,
+      "asin": "B0GHP8HH5X",
+      "title": "Mixa Moisturising Anti-Greyness Cream, Cocoa & Shea Butter, 400 ml | Intensely nourishes 48 hours, Revives radiance for matte to dark skin, Hypoallergenic, Non-sticky texture, Medical control",
+      "url": "https://www.amazon.fr/dp/B0GHP8HH5X",
+      "canonical_brand": null,
+      "brand": "Mixa"
+    },
+    {
+      "rank": 68,
+      "asin": "B0B8ZG7PR5",
+      "title": "Essence Cosmetics Juicy Bomb Shiny Lipgloss 104 Poppin' Pomegranate, 10 ml | High-gloss finish, fruity fragrance, vegan, non-sticky texture, suitable for all skin tones, bevelled applicator tip",
+      "url": "https://www.amazon.fr/dp/B0B8ZG7PR5",
+      "canonical_brand": null,
+      "brand": "Essence Cosmetics"
+    },
+    {
+      "rank": 69,
+      "asin": "B0HDQ7PF95",
+      "title": "CUSHION Silky Essence, Foundation, No. 50, Long Lasting, Vegan (12 g)",
+      "url": "https://www.amazon.fr/dp/B0HDQ7PF95",
+      "canonical_brand": null,
+      "brand": "Essence Cosmetics",
+      "store_brand": "Essence Cosmetics",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.fr/-/en/stores/essence/page/35AA190E-5005-4BB5-8145-5FB5F9B49274?lp_asin=B0HDQ7PF95&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    {
+      "rank": 70,
+      "asin": "B0BV35SSR3",
+      "title": "Erborian BB Crème au Ginseng, Crème Teintée SPF 20 | Cosmétique coréen, soin 5-en-1, effet peau de bébé, unifie et hydrate, floute les imperfections, fini naturel",
+      "url": "https://www.amazon.fr/dp/B0BV35SSR3",
+      "canonical_brand": null,
+      "brand": "Erborian"
+    },
+    {
+      "rank": 71,
+      "asin": "B074Y8LM6T",
+      "title": "NYX Professional Makeup - Felt eyeliner - Waterproof - Precise line | Precise soft felt tip, flexible fine or thick line, long lasting hold",
+      "url": "https://www.amazon.fr/dp/B074Y8LM6T",
+      "canonical_brand": null,
+      "brand": "NYX Professional Makeup"
+    },
+    {
+      "rank": 72,
+      "asin": "B0C3PCJ6SD",
+      "title": "The Ordinary Salicylic Acid 2% Solution, Exfoliating Serum, 30 ml | Blemish-fighting, for blemish-prone skin, water-based, fragrance free, vegan",
+      "url": "https://www.amazon.fr/dp/B0C3PCJ6SD",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 73,
+      "asin": "B0FKC1S2KT",
+      "title": "Essence Jelly Jewels Glitter Stick Long Lasting Glitter Stick (0.2 g) | Radiant, Long Lasting, Glitter Finish, Multichrome Finish",
+      "url": "https://www.amazon.fr/dp/B0FKC1S2KT",
+      "canonical_brand": null,
+      "brand": "Essence"
+    },
+    {
+      "rank": 74,
+      "asin": "B01FTBDBJ6",
+      "title": "Revlon Equave 2 Hydro Detangling Conditioner",
+      "url": "https://www.amazon.fr/dp/B01FTBDBJ6",
+      "canonical_brand": null,
+      "brand": "Revlon"
+    },
+    {
+      "rank": 75,
+      "asin": "B07C5XYT19",
+      "title": "CeraVe PM Facial Moisturising Lotion for Normal to Dry Skin, 52 ml | With 3 essential ceramides, hyaluronic acid and niacinamide, MVE technology for 24-hour hydration, non-comedogenic",
+      "url": "https://www.amazon.fr/dp/B07C5XYT19",
+      "canonical_brand": null,
+      "brand": "CeraVe"
+    },
+    {
+      "rank": 76,
+      "asin": "B0FLQ253LZ",
+      "title": "essence CAMOUFLAGE+ MATTE Concealer 70, long-lasting, mattifying (8 ml) | Full coverage, matte finish, waterproof, vegan, oil-free, paraben-free, suitable for all skin types",
+      "url": "https://www.amazon.fr/dp/B0FLQ253LZ",
+      "canonical_brand": null,
+      "brand": "Essence"
+    },
+    {
+      "rank": 77,
+      "asin": "B0FY7675PG",
+      "title": "L'Oreal Paris Hydrogel Radiance Glass Skin Mask Official Box of 4 | Centella Asiatica & Panthenol, Korean Skincare Inspired, Transparent in 90 min, Plumped Radiant Skin",
+      "url": "https://www.amazon.fr/dp/B0FY7675PG",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 78,
+      "asin": "B07RNH35K4",
+      "title": "L'Oréal Paris Magic CC Cream 5-in-1 Anti-Redness, Universal 00, 30 ml | 24H Hydration, Evens, Smoothes, Brightens and Protects, Vitamins B5 and E, Micro-encapsulated Pigments, Sensitive Skin",
+      "url": "https://www.amazon.fr/dp/B07RNH35K4",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 79,
+      "asin": "B0CJ5GW8RY",
+      "title": "L'Oréal Paris Panorama Volume Mascara Lashes Expanded Black | Stretch-Flex Technology, Multi-level bristle brush, 1.4x larger look, No packages",
+      "url": "https://www.amazon.fr/dp/B0CJ5GW8RY",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 80,
+      "asin": "B082DGJQCL",
+      "title": "Tangle Teezer The Ultimate Detangler Hairbrush, Raspberry Rouge | Two-tiered teeth reduce breakage, eliminates knots, for wet and dry hair, all hair types, straight to curly",
+      "url": "https://www.amazon.fr/dp/B082DGJQCL",
+      "canonical_brand": null,
+      "brand": "Tangle Teezer"
+    },
+    {
+      "rank": 81,
+      "asin": "B0B5RDHJLR",
+      "title": "essence Baby Got Blush Cream Blush Stick, 30 Rosé All Day, 5.5 g | Silky soft, easy to blend, buildable natural dewy finish, vegan, cruelty free, paraben free, travel-friendly",
+      "url": "https://www.amazon.fr/dp/B0B5RDHJLR",
+      "canonical_brand": null,
+      "brand": "Essence"
+    },
+    {
+      "rank": 82,
+      "asin": "B0BVZ8D4F6",
+      "title": "Surker Men's Beard Trimmer Professional Hair Trimmer with T-Blade Bald Hair Cutting 0.01mm Electric Razor Precision Body Trimmer for Nose 7 in 1",
+      "url": "https://www.amazon.fr/dp/B0BVZ8D4F6",
+      "canonical_brand": null,
+      "brand": "미분류 후보"
+    },
+    {
+      "rank": 83,
+      "asin": "B0DHY9JSNV",
+      "title": "NYX Professional Makeup 24H Waterproof Makeup Fixing Spray 2 fl oz | Uniform fine mist, moisturizes skin, minimizes shine",
+      "url": "https://www.amazon.fr/dp/B0DHY9JSNV",
+      "canonical_brand": null,
+      "brand": "NYX Professional Makeup"
+    },
+    {
+      "rank": 84,
+      "asin": "B0FQC3MF3Q",
+      "title": "VEGCOO 640 Pieces Individual False Eyelashes, 30-40-50-60D, Eyelash Extension Kit, Natural False Eyelashes Curved, Cluster Lashes 8-16 mm for Personal and Home Use",
+      "url": "https://www.amazon.fr/dp/B0FQC3MF3Q",
+      "canonical_brand": null,
+      "brand": "VEGCOO"
+    },
+    {
+      "rank": 85,
+      "asin": "B0078MF1PC",
+      "title": "L'Oréal Paris Telescopic Lengthening Mascara, Black, 8 ml | Patented flexible multi-comb brush, precise lash separation, false lash effect, up to 60% longer lashes",
+      "url": "https://www.amazon.fr/dp/B0078MF1PC",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 86,
+      "asin": "B017KGU646",
+      "title": "Les Secrets de Loly Boost Curl Hair Jelly 250 ml | Hydration and curl definition, wavy, curly and coily hair (2C to 4C), 99.2% natural origin, silicone and sulphate free",
+      "url": "https://www.amazon.fr/dp/B017KGU646",
+      "canonical_brand": null,
+      "brand": "Les Secrets de Loly"
+    },
+    {
+      "rank": 87,
+      "asin": "B0GHYDJKFX",
+      "title": "Maybelline New York Grippy Makeup Fixing Mist 24H 100ml | Gel-to-Mist Technology, 2% Niacinamide, No Transfer, Brightens Complexion, All Skin Types",
+      "url": "https://www.amazon.fr/dp/B0GHYDJKFX",
+      "canonical_brand": null,
+      "brand": "Maybelline New York"
+    },
+    {
+      "rank": 88,
+      "asin": "B0CCYPDLCQ",
+      "title": "ghd - Lisseur cheveux ghd Gold - Fer à lisser professionnel",
+      "url": "https://www.amazon.fr/dp/B0CCYPDLCQ",
+      "canonical_brand": null,
+      "brand": "ghd"
+    },
+    {
+      "rank": 89,
+      "asin": "B0FZT1MWT8",
+      "title": "Pofibo Professional Cordless Nail Drill 12 in 1 Manicure Kit | Electric Nail File 35000 RPM Rechargeable Silent for Acrylic Gel Nail Manicure Pedicure Kit (Pink)",
+      "url": "https://www.amazon.fr/dp/B0FZT1MWT8",
+      "canonical_brand": null,
+      "brand": "POFIBO"
+    },
+    {
+      "rank": 90,
+      "asin": "B0H9B2DH72",
+      "title": "essence milky GLAZED LIQUID PRIMER Liquid Makeup Base, 50 ml | Fresh and Translucent Radiance, Luminous Finish, Fluid Serum Texture, Rice Extract, Glycerin and Ceramides",
+      "url": "https://www.amazon.fr/dp/B0H9B2DH72",
+      "canonical_brand": null,
+      "brand": "Essence"
+    },
+    {
+      "rank": 91,
+      "asin": "B08WR5G8SN",
+      "title": "Miss So...? Mini Galore Fragrance Mist Gift Set for Women (4 x 50 ml)",
+      "url": "https://www.amazon.fr/dp/B08WR5G8SN",
+      "canonical_brand": null,
+      "brand": "SO…?",
+      "store_brand": "SO…?",
+      "brand_source": "amazon_store_link",
+      "store_brand_source_url": "https://www.amazon.co.uk/stores/So/page/8BE8D2C6-79FD-4D21-9037-A8C5EB9CAA06?lp_asin=B08WR5G8SN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    {
+      "rank": 92,
+      "asin": "B01MYEZPC8",
+      "title": "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), Multi-Depth Hydration Serum for Plumper, Smoother Skin, 30ml",
+      "url": "https://www.amazon.fr/dp/B01MYEZPC8",
+      "canonical_brand": null,
+      "brand": "The Ordinary"
+    },
+    {
+      "rank": 93,
+      "asin": "B0GHPF82QQ",
+      "title": "Mixa Niacinamide Anti-Stain Correction Cream for Face and Body 400 ml | Shea butter and vitamin C, 48h hydration, hypoallergenic, anti-stain body care",
+      "url": "https://www.amazon.fr/dp/B0GHPF82QQ",
+      "canonical_brand": null,
+      "brand": "Mixa"
+    },
+    {
+      "rank": 94,
+      "asin": "B081QH4M68",
+      "title": "Mixa Cica Intense Repair Hand Cream | Fills micro-cracks, Glycerin & Panthenol, Non-greasy texture, Clinically tested, Mixa Cica-Hands range",
+      "url": "https://www.amazon.fr/dp/B081QH4M68",
+      "canonical_brand": null,
+      "brand": "Mixa"
+    },
+    {
+      "rank": 95,
+      "asin": "B0CPT5TB7K",
+      "title": "L'Oreal Paris Lumi Glotion Hydrating Highlighter Fluid Shade 903 40 ml | Enriched Shea Butter, Brightens Complexion 24h, Multi-purpose Single Blended Foundation, Touch Radiance Highlighter",
+      "url": "https://www.amazon.fr/dp/B0CPT5TB7K",
+      "canonical_brand": null,
+      "brand": "L'Oréal Paris"
+    },
+    {
+      "rank": 96,
+      "asin": "B0BFQ9RD5B",
+      "title": "d'alba Piedmont Italian White Truffle First Spray Serum (100 ml) | Vegan Care, Moisturizing Mist, Radiant Skin, Korean Care",
+      "url": "https://www.amazon.fr/dp/B0BFQ9RD5B",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    },
+    {
+      "rank": 97,
+      "asin": "B006DUPURO",
+      "title": "Le Petit Marseillais Lip Care Nutrition, 2 tubes of balm of 4.9 g | Lip Balm for Dry Lips, Shea Butter, Sweet Almond and Argan Oil Lip Stick",
+      "url": "https://www.amazon.fr/dp/B006DUPURO",
+      "canonical_brand": null,
+      "brand": "Le Petit Marseillais"
+    },
+    {
+      "rank": 98,
+      "asin": "B0CS6MXF5Q",
+      "title": "L'OREAL PROFESSIONNEL - Metal Detox - Cheveux Secs et Abîmés, Raides à Bouclés, Naturels à Colorés - Sans Sulfate - Anti-Casse - +67% de Nutrition - 2x Plus de Brillance",
+      "url": "https://www.amazon.fr/dp/B0CS6MXF5Q",
+      "canonical_brand": null,
+      "brand": "L'Oréal Professionnel"
+    },
+    {
+      "rank": 99,
+      "asin": "B087KRN9VW",
+      "title": "Pantene Pro-V Keratin Repair & Protect Hair Mask, 300 ml | For fragile, dry and damaged hair, helps repair 6 months of damage in 1 application, Pro-V and Active Nutri-Plex technology",
+      "url": "https://www.amazon.fr/dp/B087KRN9VW",
+      "canonical_brand": null,
+      "brand": "Pantene"
+    },
+    {
+      "rank": 100,
+      "asin": "B017OF39W4",
+      "title": "NYX Professional Makeup Micro Brow Pencil Pencil, Ultra-Fine Double-Ended | Ultra Fine Retractable Lead, Integrated Brush, Long Lasting, Light Ash Brown",
+      "url": "https://www.amazon.fr/dp/B017OF39W4",
+      "canonical_brand": null,
+      "brand": "NYX Professional Makeup"
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "asin": "B0B2RM68G2",
+      "title": "BIODANCE Bio-Collagen Real Deep Mask, Overnight Hydrogel, 4 x 34 g | Pore minimising, elasticity improvement, hydrating, glass skin, Korean skincare, travel essentials, gifts for women",
+      "url": "https://www.amazon.fr/dp/B0B2RM68G2",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 4,
+      "asin": "B0GD6R7CFJ",
+      "title": "BIODANCE Collagen Peptide Under Eye Patches, Hydrogel Eye Patches with Collagen Peptides, For Dark Circles, Bags and Fine Lines, K-Beauty Korean, 60 Patches",
+      "url": "https://www.amazon.fr/dp/B0GD6R7CFJ",
+      "canonical_brand": "바이오던스",
+      "brand": "바이오던스"
+    },
+    {
+      "rank": 5,
+      "asin": "B09V7Z4TJG",
+      "title": "medicube Zero Pore Pad 2.0 Pore Care Exfoliating Pads | Pad double texture AHA 4.5% & BHA 0.45%, Lactic and salicylic acids, Exfoliation, All skin types, 70 pcs",
+      "url": "https://www.amazon.fr/dp/B09V7Z4TJG",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 6,
+      "asin": "B0DGPSZVW3",
+      "title": "medicube Jelly Collagen & Niacinamide Cream 50ml | Hydrolyzed Collagen Freeze Dried Skin Barrier, Glow 24H & Lift Effect, Korean Care, 50ml",
+      "url": "https://www.amazon.fr/dp/B0DGPSZVW3",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 7,
+      "asin": "B0DK4Y2YP3",
+      "title": "celimax The Vita A Retinal Shot Tightening Booster | 0.1% Retinal, 3% Matryxyl, High Power Retinoid, Anti-Aging, Pore Tightening, Fine Lines, Skin Firming",
+      "url": "https://www.amazon.fr/dp/B0DK4Y2YP3",
+      "canonical_brand": "셀리맥스",
+      "brand": "셀리맥스"
+    },
+    {
+      "rank": 28,
+      "asin": "B0GHMZXX8Y",
+      "title": "medicube Stick Balm Multi Volume PDRN Pink Collagen Face & Body | Volufilin, PDRN, NAD, Collagen, Eye, Neck, Forehead & Lip Care, Plumping Effect, Radiance, K-Beauty",
+      "url": "https://www.amazon.fr/dp/B0GHMZXX8Y",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 29,
+      "asin": "B0D1G7XF9X",
+      "title": "medicube Zero Pore Mask Clay Blackheads Pore Care | AHA BHA PHA Clay Mask, Pore Care, Blackheads, Fresh Effect, Quick Dry 3 Minutes, Korean Care, 100g",
+      "url": "https://www.amazon.fr/dp/B0D1G7XF9X",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 31,
+      "asin": "B0BRMYHMS5",
+      "title": "medicube Mask Wrapping Collagen Peel Off Night 75 ml | Hydration & elasticity care with hydrolyzed collagen, For a radiant complexion, Korean care",
+      "url": "https://www.amazon.fr/dp/B0BRMYHMS5",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 32,
+      "asin": "B0G38FGSKL",
+      "title": "PDRN Pink Caffeine Collagen Eye Patch (60 Patches)",
+      "url": "https://www.amazon.fr/dp/B0G38FGSKL",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 33,
+      "asin": "B0GCC2JV65",
+      "title": "medicube NAD EGF Firming Serum Face & Neck 1 fl oz | Anti-Aging Serum, Peptide EGF, NAD, Collagen, For Skin Elasticity, Pore Appearance, Fine Lines, Korean Care",
+      "url": "https://www.amazon.fr/dp/B0GCC2JV65",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 50,
+      "asin": "B0DTKCN3Z4",
+      "title": "medicube Cream Capsule PDRN Pink Collagen Salmon DNA | Light Radiance Cream, PDRN, Niacinamide, Hydration, Uniform Complexion Care, Korean Care, 55g",
+      "url": "https://www.amazon.fr/dp/B0DTKCN3Z4",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 53,
+      "asin": "B0DBF65JYY",
+      "title": "medicube PDRN Pink Peptide Serum with Salmon DNA, 30 ml | Pink glow serum, peptides and niacinamide, hydration, firm-looking skin, uneven tone care, Korean skincare",
+      "url": "https://www.amazon.fr/dp/B0DBF65JYY",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 54,
+      "asin": "B0DWMSM6Y9",
+      "title": "medicube Salmon & Pink Peptides PDRN DNA Eye Contour Serum | Retinol 99%, PDRN, Niacinamide, Hydration, Fine Line, Uniform Complexion, Korean Care, 30 ml",
+      "url": "https://www.amazon.fr/dp/B0DWMSM6Y9",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 61,
+      "asin": "B0DGTMR754",
+      "title": "medicube PDRN Pink Collagen Salmon DNA Gel Mask x4 | Night Mask, Glass Skin Effect, Hydration, Elasticity, Firmness, Collagen, Korean Care, 28g x 4",
+      "url": "https://www.amazon.fr/dp/B0DGTMR754",
+      "canonical_brand": "메디큐브",
+      "brand": "메디큐브"
+    },
+    {
+      "rank": 96,
+      "asin": "B0BFQ9RD5B",
+      "title": "d'alba Piedmont Italian White Truffle First Spray Serum (100 ml) | Vegan Care, Moisturizing Mist, Radiant Skin, Korean Care",
+      "url": "https://www.amazon.fr/dp/B0BFQ9RD5B",
+      "canonical_brand": "달바",
+      "brand": "달바"
+    }
+  ]
+}
