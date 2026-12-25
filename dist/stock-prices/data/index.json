@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:46:34.406Z",
+  "updatedAt": "2026-12-25T02:39:32.096Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -250,8 +250,8 @@
       "timezone": "America/New_York",
       "sourceName": "The Estée Lauder Companies Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-23",
-      "count": 1297
+      "lastDate": "2026-12-24",
+      "count": 1298
     },
     {
       "symbol": "COTY",
@@ -264,8 +264,8 @@
       "timezone": "America/New_York",
       "sourceName": "Coty Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-23",
-      "count": 1297
+      "lastDate": "2026-12-24",
+      "count": 1298
     },
     {
       "symbol": "ELF",
@@ -278,8 +278,8 @@
       "timezone": "America/New_York",
       "sourceName": "e.l.f. Beauty, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-23",
-      "count": 1297
+      "lastDate": "2026-12-24",
+      "count": 1298
     },
     {
       "symbol": "ULTA",
@@ -292,8 +292,8 @@
       "timezone": "America/New_York",
       "sourceName": "Ulta Beauty, Inc.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-23",
-      "count": 1297
+      "lastDate": "2026-12-24",
+      "count": 1298
     },
     {
       "symbol": "OR.PA",
