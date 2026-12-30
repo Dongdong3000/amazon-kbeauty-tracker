@@ -68,7 +68,51 @@
     .sku-matrix .asin { display:block; margin-top:2px; font-size:11px; color:var(--muted); }
     .sku-matrix .rank-link { font-weight:750; white-space:nowrap; }
     @media (max-width:650px) { header { flex-direction:column; } h1 { font-size:23px; } main { padding:20px 12px 40px; } }
-  </style>
+  /* Small screens: keep the page within the viewport and make ranking rows readable. */
+@media (max-width: 650px) {
+  body { font-size: 14px; }
+  main { width: 100%; padding: 16px 12px 36px; }
+  header { gap: 12px; }
+  h1 { font-size: 21px; line-height: 1.25; }
+  h2 { font-size: 17px; line-height: 1.35; }
+  .panel, .card, .market-card, .breakdown-card, .brand-chart-card { min-width: 0; }
+  .panel { padding: 14px 12px; }
+  .section { margin-top: 14px; }
+  .grid, .market-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .breakdown-grid, .trend-grid { grid-template-columns: minmax(0, 1fr); }
+  .card { padding: 12px; }
+  .card .value { font-size: 22px; overflow-wrap: anywhere; }
+  .archive-tile { grid-column: 1 / -1; }
+  #captureNotice a { color: #205da3; }
+  .toolbar { gap: 8px; }
+  button, select { min-height: 44px; font-size: 16px; max-width: 100%; }
+  #archiveStatus { flex-basis: 100%; }
+  .archive-market-title { flex-wrap: wrap; gap: 4px; }
+  .archive-market-section .table-wrap { border: 0; overflow: visible; }
+  .archive-market-section table, .archive-market-section tbody { display: block; min-width: 0; width: 100%; }
+  .archive-market-section thead { display: none; }
+  .archive-market-section tr { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: baseline; gap: 3px 8px; padding: 10px 0; border-bottom: 1px solid #e5ebf3; }
+  .archive-market-section td, .archive-market-section td:nth-child(1), .archive-market-section td:nth-child(2) { display: block; width: auto; padding: 0; border: 0; min-width: 0; }
+  .archive-market-section td:nth-child(3) { grid-column: 2; overflow-wrap: anywhere; line-height: 1.45; }
+  .archive-market-section td[colspan] { grid-column: 1 / -1; }
+  .archive-market-section td a { color: #205da3; }
+  .sku-matrix .table-wrap, .chart-wrap, .brand-chart-card { -webkit-overflow-scrolling: touch; }
+  .sku-matrix:has(.table-wrap)::before { content: '표를 좌우로 밀어 국가별 순위를 확인하세요'; display: block; margin: 6px 0; color: #52677e; font-size: 12px; }
+  .sku-matrix table { min-width: 760px; }
+  .sku-matrix th:nth-child(1), .sku-matrix td:nth-child(1) { width: 105px; }
+  .sku-matrix th:nth-child(2), .sku-matrix td:nth-child(2) { width: 230px; }
+  .sku-matrix th:nth-child(n+3), .sku-matrix td:nth-child(n+3) { width: 70px; }
+  .chart-wrap { padding: 8px; }
+  .chart-wrap::before { content: '차트를 좌우로 밀어 전체 기간 보기'; display: block; color: #52677e; font-size: 12px; margin-bottom: 6px; }
+  .sku-chart { min-width: 600px; }
+  .brand-chart { min-width: 500px; }
+  .chart-legend { gap: 8px 12px; line-height: 1.45; }
+}
+@media (max-width: 340px) {
+  .grid, .market-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+</style>
 </head>
 <body><main>
   <header><div><h1>📊 Amazon K-Beauty Tracker</h1><div class="sub">미국·영국·독일·프랑스·스페인·이탈리아 Beauty Top 100</div></div><button id="refresh">새로고침</button></header>
