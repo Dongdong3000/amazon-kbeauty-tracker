@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:50:49.878Z",
+  "updatedAt": "2026-12-31T16:32:23.071Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -306,8 +306,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "L'Oréal S.A.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-29",
-      "count": 1327
+      "lastDate": "2026-12-30",
+      "count": 1328
     },
     {
       "symbol": "MC.PA",
@@ -320,8 +320,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-29",
-      "count": 1327
+      "lastDate": "2026-12-30",
+      "count": 1328
     },
     {
       "symbol": "BEI.DE",
@@ -334,8 +334,8 @@
       "timezone": "Europe/Berlin",
       "sourceName": "Beiersdorf Aktiengesellschaft",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-29",
-      "count": 1320
+      "lastDate": "2026-12-30",
+      "count": 1321
     },
     {
       "symbol": "ICOS.MI",
@@ -348,8 +348,8 @@
       "timezone": "Europe/Rome",
       "sourceName": "Intercos S.p.A.",
       "firstDate": "2021-11-11",
-      "lastDate": "2026-12-29",
-      "count": 1303
+      "lastDate": "2026-12-30",
+      "count": 1304
     },
     {
       "symbol": "4911.T",
@@ -418,8 +418,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Proya Cosmetics Co.,Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-30",
-      "count": 1259
+      "lastDate": "2026-12-31",
+      "count": 1260
     },
     {
       "symbol": "600315.SS",
@@ -432,8 +432,8 @@
       "timezone": "Asia/Shanghai",
       "sourceName": "Shanghai Jahwa United Co., Ltd.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-30",
-      "count": 1259
+      "lastDate": "2026-12-31",
+      "count": 1260
     }
   ]
 }
