@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:54:48.963Z",
+  "updatedAt": "2027-01-01T16:49:19.592Z",
   "stocks": [
     {
       "symbol": "192820.KS",
@@ -306,8 +306,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "L'Oréal S.A.",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-30",
-      "count": 1328
+      "lastDate": "2026-12-31",
+      "count": 1329
     },
     {
       "symbol": "MC.PA",
@@ -320,8 +320,8 @@
       "timezone": "Europe/Paris",
       "sourceName": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
       "firstDate": "2021-10-25",
-      "lastDate": "2026-12-30",
-      "count": 1328
+      "lastDate": "2026-12-31",
+      "count": 1329
     },
     {
       "symbol": "BEI.DE",
